@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T11:30:27.052Z",
+  "updated_at": "2026-11-29T11:40:14.666Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,8 +7,8 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 30,
-      "hype_score": 30,
+      "news_count_24h": 29,
+      "hype_score": 31,
       "buzz_rank": 1
     },
     {
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 11,
+      "news_count_24h": 10,
       "hype_score": 0,
       "buzz_rank": 3
     },
@@ -133,7 +133,7 @@
       "symbol": "BNB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 15,
+      "news_count_24h": 14,
       "hype_score": 0,
       "buzz_rank": 2
     },
@@ -300,6 +300,11 @@
       "category": "セキュリティ"
     },
     {
+      "word": "MONEY",
+      "count": 11,
+      "category": null
+    },
+    {
       "word": "FUND",
       "count": 11,
       "category": null
@@ -328,11 +333,6 @@
       "word": "ETF",
       "count": 11,
       "category": "ETF"
-    },
-    {
-      "word": "WHAT",
-      "count": 11,
-      "category": null
     }
   ],
   "stats": {
