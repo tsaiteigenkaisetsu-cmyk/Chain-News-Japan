@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T23:13:59.207Z",
+  "updated_at": "2026-11-29T23:21:24.410Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,8 +7,8 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 29,
-      "hype_score": 31,
+      "news_count_24h": 30,
+      "hype_score": 30,
       "buzz_rank": 1
     },
     {
@@ -54,7 +54,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 2,
       "hype_score": 0,
-      "buzz_rank": 10
+      "buzz_rank": 9
     },
     {
       "coin_id": "avalanche-2",
@@ -88,9 +88,9 @@
       "symbol": "LINK",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 3,
+      "news_count_24h": 2,
       "hype_score": 0,
-      "buzz_rank": 8
+      "buzz_rank": 10
     },
     {
       "coin_id": "uniswap",
@@ -99,7 +99,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 3,
       "hype_score": 0,
-      "buzz_rank": 9
+      "buzz_rank": 8
     },
     {
       "coin_id": "litecoin",
@@ -250,6 +250,11 @@
       "category": null
     },
     {
+      "word": "PRICE",
+      "count": 11,
+      "category": "価格"
+    },
+    {
       "word": "RECORD",
       "count": 11,
       "category": null
@@ -263,6 +268,11 @@
       "word": "BANK",
       "count": 11,
       "category": null
+    },
+    {
+      "word": "ETF",
+      "count": 10,
+      "category": "ETF"
     },
     {
       "word": "CHIP",
@@ -295,9 +305,9 @@
       "category": null
     },
     {
-      "word": "PRICE",
-      "count": 10,
-      "category": "価格"
+      "word": "ANTHROPIC",
+      "count": 9,
+      "category": null
     },
     {
       "word": "HUANG",
@@ -315,11 +325,6 @@
       "category": null
     },
     {
-      "word": "ANTHROPIC",
-      "count": 9,
-      "category": null
-    },
-    {
       "word": "NOVEMBER",
       "count": 9,
       "category": null
@@ -328,11 +333,6 @@
       "word": "WHAT",
       "count": 9,
       "category": null
-    },
-    {
-      "word": "ETF",
-      "count": 9,
-      "category": "ETF"
     }
   ],
   "stats": {
