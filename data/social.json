@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T12:40:25.793Z",
+  "updated_at": "2026-11-29T12:50:34.434Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -43,9 +43,9 @@
       "symbol": "DOGE",
       "reddit_posts_24h": 2,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 1,
+      "news_count_24h": 0,
       "hype_score": 200,
-      "buzz_rank": 9
+      "buzz_rank": 11
     },
     {
       "coin_id": "cardano",
@@ -54,7 +54,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 1,
       "hype_score": 0,
-      "buzz_rank": 10
+      "buzz_rank": 9
     },
     {
       "coin_id": "avalanche-2",
@@ -99,7 +99,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 1,
       "hype_score": 0,
-      "buzz_rank": 11
+      "buzz_rank": 10
     },
     {
       "coin_id": "litecoin",
@@ -133,7 +133,7 @@
       "symbol": "BNB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 11,
+      "news_count_24h": 12,
       "hype_score": 0,
       "buzz_rank": 2
     },
@@ -191,7 +191,7 @@
     },
     {
       "word": "BINANCE",
-      "count": 27,
+      "count": 28,
       "category": null
     },
     {
@@ -201,12 +201,17 @@
     },
     {
       "word": "STOCK",
-      "count": 21,
+      "count": 22,
+      "category": null
+    },
+    {
+      "word": "NVIDIA",
+      "count": 19,
       "category": null
     },
     {
       "word": "PRICE",
-      "count": 20,
+      "count": 19,
       "category": "価格"
     },
     {
@@ -215,23 +220,18 @@
       "category": null
     },
     {
-      "word": "NVIDIA",
-      "count": 18,
-      "category": null
-    },
-    {
       "word": "MARKET",
       "count": 17,
       "category": "相場"
     },
     {
-      "word": "DATA",
+      "word": "ANTHROPIC",
       "count": 16,
       "category": null
     },
     {
-      "word": "ANTHROPIC",
-      "count": 16,
+      "word": "DATA",
+      "count": 15,
       "category": null
     },
     {
@@ -240,12 +240,12 @@
       "category": null
     },
     {
-      "word": "CHIP",
-      "count": 13,
+      "word": "WEEK",
+      "count": 14,
       "category": null
     },
     {
-      "word": "WEEK",
+      "word": "CHIP",
       "count": 13,
       "category": null
     },
@@ -258,11 +258,6 @@
       "word": "ETF",
       "count": 12,
       "category": "ETF"
-    },
-    {
-      "word": "FUND",
-      "count": 12,
-      "category": null
     },
     {
       "word": "WALLET",
@@ -293,6 +288,16 @@
       "word": "HACK",
       "count": 12,
       "category": "セキュリティ"
+    },
+    {
+      "word": "FUND",
+      "count": 11,
+      "category": null
+    },
+    {
+      "word": "FACES",
+      "count": 11,
+      "category": null
     },
     {
       "word": "MONEY",
@@ -326,11 +331,6 @@
     },
     {
       "word": "CHAIN",
-      "count": 10,
-      "category": null
-    },
-    {
-      "word": "AMID",
       "count": 10,
       "category": null
     }
