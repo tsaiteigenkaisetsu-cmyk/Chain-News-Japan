@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T13:50:13.968Z",
+  "updated_at": "2026-11-29T14:00:01.772Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,8 +7,8 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 27,
-      "hype_score": 33,
+      "news_count_24h": 28,
+      "hype_score": 32,
       "buzz_rank": 1
     },
     {
@@ -52,9 +52,9 @@
       "symbol": "ADA",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 1,
+      "news_count_24h": 2,
       "hype_score": 0,
-      "buzz_rank": 9
+      "buzz_rank": 8
     },
     {
       "coin_id": "avalanche-2",
@@ -72,7 +72,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 2,
       "hype_score": 0,
-      "buzz_rank": 8
+      "buzz_rank": 9
     },
     {
       "coin_id": "polkadot",
@@ -186,28 +186,23 @@
   "trend_words": [
     {
       "word": "MILLION",
-      "count": 28,
+      "count": 27,
       "category": null
     },
     {
       "word": "BILLION",
-      "count": 26,
-      "category": null
-    },
-    {
-      "word": "BINANCE",
       "count": 25,
       "category": null
     },
     {
-      "word": "STOCK",
-      "count": 21,
+      "word": "BINANCE",
+      "count": 24,
       "category": null
     },
     {
-      "word": "PRICE",
-      "count": 18,
-      "category": "価格"
+      "word": "STOCK",
+      "count": 19,
+      "category": null
     },
     {
       "word": "BANK",
@@ -218,6 +213,11 @@
       "word": "NVIDIA",
       "count": 17,
       "category": null
+    },
+    {
+      "word": "PRICE",
+      "count": 17,
+      "category": "価格"
     },
     {
       "word": "ANTHROPIC",
@@ -270,11 +270,6 @@
       "category": null
     },
     {
-      "word": "TOKENIZED",
-      "count": 12,
-      "category": null
-    },
-    {
       "word": "AMID",
       "count": 11,
       "category": null
@@ -290,22 +285,12 @@
       "category": null
     },
     {
-      "word": "TECH",
-      "count": 11,
-      "category": null
-    },
-    {
       "word": "RECORD",
       "count": 11,
       "category": null
     },
     {
       "word": "TRUMP",
-      "count": 11,
-      "category": null
-    },
-    {
-      "word": "WARNS",
       "count": 11,
       "category": null
     },
@@ -320,9 +305,9 @@
       "category": null
     },
     {
-      "word": "HACK",
+      "word": "TOKENIZED",
       "count": 11,
-      "category": "セキュリティ"
+      "category": null
     },
     {
       "word": "TETHER",
@@ -331,6 +316,21 @@
     },
     {
       "word": "COINBASE",
+      "count": 10,
+      "category": null
+    },
+    {
+      "word": "CHAIN",
+      "count": 10,
+      "category": null
+    },
+    {
+      "word": "TECH",
+      "count": 10,
+      "category": null
+    },
+    {
+      "word": "TRADING",
       "count": 10,
       "category": null
     }
