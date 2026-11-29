@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T10:50:24.839Z",
+  "updated_at": "2026-11-29T11:00:00.007Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -25,8 +25,8 @@
       "symbol": "XRP",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 10,
-      "hype_score": 10,
+      "news_count_24h": 11,
+      "hype_score": 9,
       "buzz_rank": 4
     },
     {
@@ -201,13 +201,18 @@
     },
     {
       "word": "STOCK",
-      "count": 27,
+      "count": 26,
       "category": null
     },
     {
       "word": "BANK",
       "count": 22,
       "category": null
+    },
+    {
+      "word": "PRICE",
+      "count": 21,
+      "category": "価格"
     },
     {
       "word": "MARKET",
@@ -218,11 +223,6 @@
       "word": "NVIDIA",
       "count": 21,
       "category": null
-    },
-    {
-      "word": "PRICE",
-      "count": 20,
-      "category": "価格"
     },
     {
       "word": "TOKENIZED",
@@ -250,12 +250,12 @@
       "category": null
     },
     {
-      "word": "TRADING",
-      "count": 14,
+      "word": "CHIP",
+      "count": 13,
       "category": null
     },
     {
-      "word": "CHIP",
+      "word": "TRADING",
       "count": 13,
       "category": null
     },
@@ -270,18 +270,8 @@
       "category": null
     },
     {
-      "word": "STABLECOIN",
-      "count": 13,
-      "category": null
-    },
-    {
       "word": "WALLET",
       "count": 13,
-      "category": null
-    },
-    {
-      "word": "LAUNCH",
-      "count": 12,
       "category": null
     },
     {
@@ -305,6 +295,11 @@
       "category": null
     },
     {
+      "word": "STABLECOIN",
+      "count": 12,
+      "category": null
+    },
+    {
       "word": "HACK",
       "count": 12,
       "category": "セキュリティ"
@@ -321,6 +316,11 @@
     },
     {
       "word": "TECH",
+      "count": 11,
+      "category": null
+    },
+    {
+      "word": "LAUNCH",
       "count": 11,
       "category": null
     },
