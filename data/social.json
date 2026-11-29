@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:29:59.115Z",
+  "updated_at": "2026-11-29T17:40:22.651Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,8 +7,8 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 31,
-      "hype_score": 29,
+      "news_count_24h": 30,
+      "hype_score": 30,
       "buzz_rank": 1
     },
     {
@@ -18,7 +18,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 9,
       "hype_score": 0,
-      "buzz_rank": 3
+      "buzz_rank": 2
     },
     {
       "coin_id": "ripple",
@@ -133,9 +133,9 @@
       "symbol": "BNB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 10,
+      "news_count_24h": 9,
       "hype_score": 0,
-      "buzz_rank": 2
+      "buzz_rank": 3
     },
     {
       "coin_id": "tron",
@@ -201,8 +201,13 @@
     },
     {
       "word": "NVIDIA",
-      "count": 15,
+      "count": 16,
       "category": null
+    },
+    {
+      "word": "MARKET",
+      "count": 15,
+      "category": "相場"
     },
     {
       "word": "WLFI",
@@ -230,11 +235,6 @@
       "category": null
     },
     {
-      "word": "MARKET",
-      "count": 13,
-      "category": "相場"
-    },
-    {
       "word": "BANK",
       "count": 13,
       "category": null
@@ -255,7 +255,12 @@
       "category": null
     },
     {
-      "word": "RECORD",
+      "word": "FACES",
+      "count": 11,
+      "category": null
+    },
+    {
+      "word": "CEO",
       "count": 11,
       "category": null
     },
@@ -265,17 +270,12 @@
       "category": null
     },
     {
-      "word": "CEO",
+      "word": "RECORD",
       "count": 10,
       "category": null
     },
     {
       "word": "WHAT",
-      "count": 10,
-      "category": null
-    },
-    {
-      "word": "FACES",
       "count": 10,
       "category": null
     },
@@ -305,17 +305,17 @@
       "category": "セキュリティ"
     },
     {
+      "word": "REVENUE",
+      "count": 9,
+      "category": null
+    },
+    {
       "word": "NOVEMBER",
       "count": 9,
       "category": null
     },
     {
       "word": "OPENAI",
-      "count": 9,
-      "category": null
-    },
-    {
-      "word": "TRADING",
       "count": 9,
       "category": null
     },
@@ -330,7 +330,7 @@
       "category": null
     },
     {
-      "word": "SPACEX",
+      "word": "HUANG",
       "count": 8,
       "category": null
     }
