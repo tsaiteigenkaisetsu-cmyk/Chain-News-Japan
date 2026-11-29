@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T12:33:02.663Z",
+  "updated_at": "2026-11-29T12:40:25.793Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,8 +7,8 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 27,
-      "hype_score": 33,
+      "news_count_24h": 28,
+      "hype_score": 32,
       "buzz_rank": 1
     },
     {
@@ -201,11 +201,6 @@
     },
     {
       "word": "STOCK",
-      "count": 22,
-      "category": null
-    },
-    {
-      "word": "BANK",
       "count": 21,
       "category": null
     },
@@ -215,13 +210,23 @@
       "category": "価格"
     },
     {
-      "word": "MARKET",
-      "count": 18,
-      "category": "相場"
+      "word": "BANK",
+      "count": 19,
+      "category": null
     },
     {
       "word": "NVIDIA",
       "count": 18,
+      "category": null
+    },
+    {
+      "word": "MARKET",
+      "count": 17,
+      "category": "相場"
+    },
+    {
+      "word": "DATA",
+      "count": 16,
       "category": null
     },
     {
@@ -231,11 +236,6 @@
     },
     {
       "word": "TOKENIZED",
-      "count": 16,
-      "category": null
-    },
-    {
-      "word": "DATA",
       "count": 15,
       "category": null
     },
@@ -255,7 +255,12 @@
       "category": null
     },
     {
-      "word": "MONEY",
+      "word": "ETF",
+      "count": 12,
+      "category": "ETF"
+    },
+    {
+      "word": "FUND",
       "count": 12,
       "category": null
     },
@@ -290,22 +295,12 @@
       "category": "セキュリティ"
     },
     {
-      "word": "FUND",
+      "word": "MONEY",
       "count": 11,
       "category": null
     },
     {
       "word": "TECH",
-      "count": 11,
-      "category": null
-    },
-    {
-      "word": "TRADING",
-      "count": 11,
-      "category": null
-    },
-    {
-      "word": "LAUNCH",
       "count": 11,
       "category": null
     },
@@ -325,12 +320,17 @@
       "category": null
     },
     {
-      "word": "ETF",
-      "count": 11,
-      "category": "ETF"
+      "word": "COINBASE",
+      "count": 10,
+      "category": null
     },
     {
       "word": "CHAIN",
+      "count": 10,
+      "category": null
+    },
+    {
+      "word": "AMID",
       "count": 10,
       "category": null
     }
