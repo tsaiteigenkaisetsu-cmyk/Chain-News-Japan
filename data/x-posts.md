@@ -1,7 +1,7 @@
 # X 投稿下書き
 
-- 生成時刻: 2026/11/29 08:39 JST
-- ソーシャル更新: 2026/11/29 08:30 JST
+- 生成時刻: 2026/11/29 12:38 JST
+- ソーシャル更新: 2026/11/29 12:36 JST
 - 総ニュース件数: 2000件
 - Reddit モード: cached
 
@@ -12,9 +12,9 @@
 ```text
 【朝の注目通貨】
 直近24時間で特に注目が集まっている通貨をまとめました。
-1位 BTC ニュース29件 / SNS0
-2位 BNB ニュース20件 / SNS0
-3位 ETH ニュース13件 / SNS0
+1位 BTC ニュース31件 / SNS0
+2位 BNB ニュース18件 / SNS0
+3位 ETH ニュース11件 / SNS0
 
 総収集件数は 2000件。サイトは10分ごとに更新しています。
 市場の温度感をざっと確認したいときにどうぞ。
@@ -28,10 +28,10 @@ https://chain-news-japan-webappjp.vercel.app
 
 ```text
 【昼の市場テーマ】
-いま強いテーマは MILLION / BINANCE / BILLION。
+いま強いテーマは BILLION / BINANCE / MILLION。
 注目通貨は BTC / BNB / ETH。
 
-現時点では BTC が先頭で、ニュース29件 / SNS0です。
+現時点では BTC が先頭で、ニュース31件 / SNS0です。
 https://chain-news-japan-webappjp.vercel.app
 #仮想通貨ニュース
 ```
