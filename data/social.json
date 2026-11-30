@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T14:00:08.834Z",
+  "updated_at": "2026-11-30T14:17:27.090Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 81,
+      "news_count_24h": 83,
       "hype_score": 11,
       "buzz_rank": 1
     },
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 6,
+      "news_count_24h": 7,
       "hype_score": 0,
       "buzz_rank": 6
     },
@@ -25,7 +25,7 @@
       "symbol": "XRP",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 17,
+      "news_count_24h": 16,
       "hype_score": 6,
       "buzz_rank": 2
     },
@@ -63,16 +63,16 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 0,
       "hype_score": 0,
-      "buzz_rank": 15
+      "buzz_rank": 14
     },
     {
       "coin_id": "shiba-inu",
       "symbol": "SHIB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 3,
+      "news_count_24h": 2,
       "hype_score": 0,
-      "buzz_rank": 8
+      "buzz_rank": 10
     },
     {
       "coin_id": "polkadot",
@@ -81,7 +81,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 0,
       "hype_score": 300,
-      "buzz_rank": 16
+      "buzz_rank": 15
     },
     {
       "coin_id": "chainlink",
@@ -90,7 +90,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 3,
       "hype_score": 0,
-      "buzz_rank": 9
+      "buzz_rank": 8
     },
     {
       "coin_id": "uniswap",
@@ -99,7 +99,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 3,
       "hype_score": 0,
-      "buzz_rank": 10
+      "buzz_rank": 9
     },
     {
       "coin_id": "litecoin",
@@ -124,9 +124,9 @@
       "symbol": "MATIC",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 1,
+      "news_count_24h": 0,
       "hype_score": 0,
-      "buzz_rank": 14
+      "buzz_rank": 16
     },
     {
       "coin_id": "binancecoin",
@@ -186,12 +186,12 @@
   "trend_words": [
     {
       "word": "NVIDIA",
-      "count": 29,
+      "count": 34,
       "category": null
     },
     {
       "word": "MILLION",
-      "count": 27,
+      "count": 28,
       "category": null
     },
     {
@@ -201,18 +201,23 @@
     },
     {
       "word": "CEO",
+      "count": 22,
+      "category": null
+    },
+    {
+      "word": "DATA",
       "count": 21,
+      "category": null
+    },
+    {
+      "word": "FACES",
+      "count": 20,
       "category": null
     },
     {
       "word": "MARKET",
       "count": 20,
       "category": "相場"
-    },
-    {
-      "word": "DATA",
-      "count": 20,
-      "category": null
     },
     {
       "word": "NOVEMBER",
@@ -225,8 +230,13 @@
       "category": null
     },
     {
-      "word": "FACES",
-      "count": 19,
+      "word": "FUND",
+      "count": 18,
+      "category": null
+    },
+    {
+      "word": "ANTHROPIC",
+      "count": 18,
       "category": null
     },
     {
@@ -235,13 +245,8 @@
       "category": null
     },
     {
-      "word": "FUND",
-      "count": 17,
-      "category": null
-    },
-    {
       "word": "STRATEGY",
-      "count": 16,
+      "count": 17,
       "category": null
     },
     {
@@ -255,7 +260,7 @@
       "category": "価格"
     },
     {
-      "word": "ANTHROPIC",
+      "word": "CHIP",
       "count": 15,
       "category": null
     },
@@ -265,22 +270,22 @@
       "category": null
     },
     {
+      "word": "MSCI",
+      "count": 13,
+      "category": null
+    },
+    {
+      "word": "BANK",
+      "count": 13,
+      "category": null
+    },
+    {
       "word": "STOCKS",
       "count": 13,
       "category": null
     },
     {
-      "word": "MSCI",
-      "count": 12,
-      "category": null
-    },
-    {
-      "word": "CHIP",
-      "count": 12,
-      "category": null
-    },
-    {
-      "word": "BANK",
+      "word": "ADDS",
       "count": 12,
       "category": null
     },
@@ -310,11 +315,6 @@
       "category": null
     },
     {
-      "word": "ADDS",
-      "count": 11,
-      "category": null
-    },
-    {
       "word": "TOKENIZED",
       "count": 11,
       "category": null
@@ -330,7 +330,7 @@
       "category": null
     },
     {
-      "word": "COINBASE",
+      "word": "BUYS",
       "count": 10,
       "category": null
     }
