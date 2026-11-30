@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T17:14:31.006Z",
+  "updated_at": "2026-11-30T17:21:45.554Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 104,
+      "news_count_24h": 105,
       "hype_score": 9,
       "buzz_rank": 1
     },
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 16,
+      "news_count_24h": 17,
       "hype_score": 0,
       "buzz_rank": 4
     },
@@ -34,8 +34,8 @@
       "symbol": "SOL",
       "reddit_posts_24h": 3,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 14,
-      "hype_score": 21,
+      "news_count_24h": 16,
+      "hype_score": 19,
       "buzz_rank": 5
     },
     {
@@ -54,7 +54,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 5,
       "hype_score": 0,
-      "buzz_rank": 7
+      "buzz_rank": 8
     },
     {
       "coin_id": "avalanche-2",
@@ -88,9 +88,9 @@
       "symbol": "LINK",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 4,
+      "news_count_24h": 6,
       "hype_score": 0,
-      "buzz_rank": 8
+      "buzz_rank": 7
     },
     {
       "coin_id": "uniswap",
@@ -196,17 +196,17 @@
     },
     {
       "word": "ANTHROPIC",
-      "count": 32,
+      "count": 33,
+      "category": null
+    },
+    {
+      "word": "BILLION",
+      "count": 28,
       "category": null
     },
     {
       "word": "CEO",
       "count": 28,
-      "category": null
-    },
-    {
-      "word": "BILLION",
-      "count": 27,
       "category": null
     },
     {
@@ -260,6 +260,11 @@
       "category": null
     },
     {
+      "word": "TRADING",
+      "count": 16,
+      "category": null
+    },
+    {
       "word": "BINANCE",
       "count": 16,
       "category": null
@@ -270,13 +275,18 @@
       "category": null
     },
     {
-      "word": "TRADING",
+      "word": "CHIP",
       "count": 15,
       "category": null
     },
     {
-      "word": "CHIP",
-      "count": 15,
+      "word": "WEEK",
+      "count": 14,
+      "category": null
+    },
+    {
+      "word": "BANK",
+      "count": 14,
       "category": null
     },
     {
@@ -295,22 +305,12 @@
       "category": null
     },
     {
-      "word": "BANK",
-      "count": 13,
-      "category": null
-    },
-    {
       "word": "WHAT",
       "count": 13,
       "category": null
     },
     {
       "word": "REVENUE",
-      "count": 13,
-      "category": null
-    },
-    {
-      "word": "WEEK",
       "count": 13,
       "category": null
     },
@@ -325,12 +325,12 @@
       "category": null
     },
     {
-      "word": "HUANG",
+      "word": "WLFI",
       "count": 12,
       "category": null
     },
     {
-      "word": "COINBASE",
+      "word": "SOLANA",
       "count": 12,
       "category": null
     }
