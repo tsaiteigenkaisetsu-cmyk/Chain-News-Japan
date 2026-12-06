@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T17:09:43.463Z",
+  "updated_at": "2026-12-06T23:22:17.900Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 68,
+      "news_count_24h": 67,
       "hype_score": 13,
       "buzz_rank": 1
     },
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 15,
+      "news_count_24h": 23,
       "hype_score": 0,
       "buzz_rank": 2
     },
@@ -27,16 +27,16 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 9,
       "hype_score": 11,
-      "buzz_rank": 3
+      "buzz_rank": 4
     },
     {
       "coin_id": "solana",
       "symbol": "SOL",
       "reddit_posts_24h": 3,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 6,
-      "hype_score": 50,
-      "buzz_rank": 5
+      "news_count_24h": 4,
+      "hype_score": 75,
+      "buzz_rank": 6
     },
     {
       "coin_id": "dogecoin",
@@ -52,9 +52,9 @@
       "symbol": "ADA",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 3,
+      "news_count_24h": 1,
       "hype_score": 0,
-      "buzz_rank": 9
+      "buzz_rank": 11
     },
     {
       "coin_id": "avalanche-2",
@@ -72,7 +72,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 3,
       "hype_score": 0,
-      "buzz_rank": 10
+      "buzz_rank": 9
     },
     {
       "coin_id": "polkadot",
@@ -88,7 +88,7 @@
       "symbol": "LINK",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 5,
+      "news_count_24h": 4,
       "hype_score": 0,
       "buzz_rank": 7
     },
@@ -99,7 +99,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 5,
       "hype_score": 0,
-      "buzz_rank": 8
+      "buzz_rank": 5
     },
     {
       "coin_id": "litecoin",
@@ -115,9 +115,9 @@
       "symbol": "NEAR",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 9,
+      "news_count_24h": 10,
       "hype_score": 0,
-      "buzz_rank": 4
+      "buzz_rank": 3
     },
     {
       "coin_id": "matic-network",
@@ -133,18 +133,18 @@
       "symbol": "BNB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 6,
+      "news_count_24h": 4,
       "hype_score": 0,
-      "buzz_rank": 6
+      "buzz_rank": 8
     },
     {
       "coin_id": "tron",
       "symbol": "TRX",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 2,
+      "news_count_24h": 3,
       "hype_score": 0,
-      "buzz_rank": 11
+      "buzz_rank": 10
     },
     {
       "coin_id": "tether",
@@ -186,31 +186,21 @@
   "trend_words": [
     {
       "word": "QUANTUM",
-      "count": 72,
+      "count": 66,
       "category": null
     },
     {
       "word": "MILLION",
-      "count": 33,
-      "category": null
-    },
-    {
-      "word": "BILLION",
-      "count": 26,
+      "count": 31,
       "category": null
     },
     {
       "word": "ANTHROPIC",
-      "count": 24,
+      "count": 25,
       "category": null
     },
     {
-      "word": "MARKET",
-      "count": 24,
-      "category": "相場"
-    },
-    {
-      "word": "POST",
+      "word": "BILLION",
       "count": 23,
       "category": null
     },
@@ -220,19 +210,29 @@
       "category": null
     },
     {
+      "word": "MARKET",
+      "count": 22,
+      "category": "相場"
+    },
+    {
       "word": "OPENAI",
-      "count": 20,
+      "count": 22,
       "category": null
     },
     {
-      "word": "BELOW",
-      "count": 20,
+      "word": "POST",
+      "count": 22,
       "category": null
     },
     {
-      "word": "PRICE",
+      "word": "CRYPTOGRAPHY",
+      "count": 21,
+      "category": null
+    },
+    {
+      "word": "SECURITY",
       "count": 18,
-      "category": "価格"
+      "category": "セキュリティ"
     },
     {
       "word": "TRUMP",
@@ -240,27 +240,12 @@
       "category": null
     },
     {
-      "word": "SECURITY",
+      "word": "PRICE",
       "count": 16,
-      "category": "セキュリティ"
+      "category": "価格"
     },
     {
-      "word": "SINCE",
-      "count": 16,
-      "category": null
-    },
-    {
-      "word": "CEO",
-      "count": 15,
-      "category": null
-    },
-    {
-      "word": "MEDIA",
-      "count": 14,
-      "category": null
-    },
-    {
-      "word": "STOCK",
+      "word": "ENCRYPTION",
       "count": 14,
       "category": null
     },
@@ -270,8 +255,18 @@
       "category": null
     },
     {
-      "word": "CRYPTOGRAPHY",
+      "word": "BELOW",
       "count": 14,
+      "category": null
+    },
+    {
+      "word": "CEO",
+      "count": 13,
+      "category": null
+    },
+    {
+      "word": "MEDIA",
+      "count": 13,
       "category": null
     },
     {
@@ -280,32 +275,7 @@
       "category": null
     },
     {
-      "word": "LOAN",
-      "count": 12,
-      "category": null
-    },
-    {
-      "word": "ENCRYPTION",
-      "count": 12,
-      "category": null
-    },
-    {
-      "word": "THREAT",
-      "count": 12,
-      "category": null
-    },
-    {
-      "word": "HITS",
-      "count": 12,
-      "category": null
-    },
-    {
-      "word": "RECORD",
-      "count": 12,
-      "category": null
-    },
-    {
-      "word": "MARGIN",
+      "word": "FEARS",
       "count": 11,
       "category": null
     },
@@ -315,23 +285,53 @@
       "category": null
     },
     {
-      "word": "BANK",
-      "count": 11,
-      "category": null
-    },
-    {
-      "word": "MOVES",
-      "count": 11,
-      "category": null
-    },
-    {
       "word": "HIT",
       "count": 11,
       "category": null
     },
     {
-      "word": "FALLS",
-      "count": 11,
+      "word": "JENSEN",
+      "count": 10,
+      "category": null
+    },
+    {
+      "word": "NSA",
+      "count": 10,
+      "category": null
+    },
+    {
+      "word": "SAFE",
+      "count": 10,
+      "category": null
+    },
+    {
+      "word": "RISK",
+      "count": 10,
+      "category": null
+    },
+    {
+      "word": "NEARLY",
+      "count": 10,
+      "category": null
+    },
+    {
+      "word": "STOCK",
+      "count": 10,
+      "category": null
+    },
+    {
+      "word": "MARGIN",
+      "count": 10,
+      "category": null
+    },
+    {
+      "word": "CALL",
+      "count": 10,
+      "category": null
+    },
+    {
+      "word": "LOAN",
+      "count": 10,
       "category": null
     }
   ],
