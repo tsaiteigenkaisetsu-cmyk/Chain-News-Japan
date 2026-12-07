@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T23:22:17.900Z",
+  "updated_at": "2026-12-07T04:22:59.427Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,8 +7,8 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 67,
-      "hype_score": 13,
+      "news_count_24h": 78,
+      "hype_score": 12,
       "buzz_rank": 1
     },
     {
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 23,
+      "news_count_24h": 25,
       "hype_score": 0,
       "buzz_rank": 2
     },
@@ -25,36 +25,36 @@
       "symbol": "XRP",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 9,
-      "hype_score": 11,
-      "buzz_rank": 4
+      "news_count_24h": 10,
+      "hype_score": 10,
+      "buzz_rank": 3
     },
     {
       "coin_id": "solana",
       "symbol": "SOL",
       "reddit_posts_24h": 3,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 4,
-      "hype_score": 75,
-      "buzz_rank": 6
+      "news_count_24h": 5,
+      "hype_score": 60,
+      "buzz_rank": 5
     },
     {
       "coin_id": "dogecoin",
       "symbol": "DOGE",
       "reddit_posts_24h": 2,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 0,
+      "news_count_24h": 1,
       "hype_score": 200,
-      "buzz_rank": 12
+      "buzz_rank": 11
     },
     {
       "coin_id": "cardano",
       "symbol": "ADA",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 1,
+      "news_count_24h": 0,
       "hype_score": 0,
-      "buzz_rank": 11
+      "buzz_rank": 12
     },
     {
       "coin_id": "avalanche-2",
@@ -72,7 +72,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 3,
       "hype_score": 0,
-      "buzz_rank": 9
+      "buzz_rank": 8
     },
     {
       "coin_id": "polkadot",
@@ -97,9 +97,9 @@
       "symbol": "UNI",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 5,
+      "news_count_24h": 2,
       "hype_score": 0,
-      "buzz_rank": 5
+      "buzz_rank": 9
     },
     {
       "coin_id": "litecoin",
@@ -115,9 +115,9 @@
       "symbol": "NEAR",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 10,
+      "news_count_24h": 8,
       "hype_score": 0,
-      "buzz_rank": 3
+      "buzz_rank": 4
     },
     {
       "coin_id": "matic-network",
@@ -133,16 +133,16 @@
       "symbol": "BNB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 4,
+      "news_count_24h": 5,
       "hype_score": 0,
-      "buzz_rank": 8
+      "buzz_rank": 6
     },
     {
       "coin_id": "tron",
       "symbol": "TRX",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 3,
+      "news_count_24h": 2,
       "hype_score": 0,
       "buzz_rank": 10
     },
@@ -186,21 +186,31 @@
   "trend_words": [
     {
       "word": "QUANTUM",
-      "count": 66,
+      "count": 65,
       "category": null
     },
     {
       "word": "MILLION",
-      "count": 31,
+      "count": 28,
       "category": null
     },
     {
       "word": "ANTHROPIC",
-      "count": 25,
+      "count": 27,
       "category": null
     },
     {
-      "word": "BILLION",
+      "word": "CRYPTOGRAPHY",
+      "count": 24,
+      "category": null
+    },
+    {
+      "word": "OPENAI",
+      "count": 23,
+      "category": null
+    },
+    {
+      "word": "POST",
       "count": 23,
       "category": null
     },
@@ -211,33 +221,18 @@
     },
     {
       "word": "MARKET",
-      "count": 22,
+      "count": 21,
       "category": "相場"
     },
     {
-      "word": "OPENAI",
-      "count": 22,
-      "category": null
-    },
-    {
-      "word": "POST",
-      "count": 22,
-      "category": null
-    },
-    {
-      "word": "CRYPTOGRAPHY",
-      "count": 21,
+      "word": "BILLION",
+      "count": 20,
       "category": null
     },
     {
       "word": "SECURITY",
-      "count": 18,
+      "count": 19,
       "category": "セキュリティ"
-    },
-    {
-      "word": "TRUMP",
-      "count": 17,
-      "category": null
     },
     {
       "word": "PRICE",
@@ -250,37 +245,42 @@
       "category": null
     },
     {
+      "word": "CHINA",
+      "count": 13,
+      "category": null
+    },
+    {
       "word": "AMID",
-      "count": 14,
+      "count": 13,
       "category": null
     },
     {
       "word": "BELOW",
-      "count": 14,
-      "category": null
-    },
-    {
-      "word": "CEO",
       "count": 13,
       "category": null
     },
     {
-      "word": "MEDIA",
-      "count": 13,
-      "category": null
-    },
-    {
-      "word": "REVENUE",
+      "word": "NSA",
       "count": 12,
       "category": null
     },
     {
       "word": "FEARS",
+      "count": 12,
+      "category": null
+    },
+    {
+      "word": "CEO",
+      "count": 12,
+      "category": null
+    },
+    {
+      "word": "RISK",
       "count": 11,
       "category": null
     },
     {
-      "word": "DATA",
+      "word": "REVENUE",
       "count": 11,
       "category": null
     },
@@ -290,12 +290,12 @@
       "category": null
     },
     {
-      "word": "JENSEN",
-      "count": 10,
+      "word": "TRUMP",
+      "count": 11,
       "category": null
     },
     {
-      "word": "NSA",
+      "word": "BINANCE",
       "count": 10,
       "category": null
     },
@@ -305,7 +305,7 @@
       "category": null
     },
     {
-      "word": "RISK",
+      "word": "DATA",
       "count": 10,
       "category": null
     },
@@ -315,23 +315,23 @@
       "category": null
     },
     {
+      "word": "WALLETS",
+      "count": 9,
+      "category": null
+    },
+    {
+      "word": "RECORD",
+      "count": 9,
+      "category": null
+    },
+    {
+      "word": "ETHER",
+      "count": 9,
+      "category": null
+    },
+    {
       "word": "STOCK",
-      "count": 10,
-      "category": null
-    },
-    {
-      "word": "MARGIN",
-      "count": 10,
-      "category": null
-    },
-    {
-      "word": "CALL",
-      "count": 10,
-      "category": null
-    },
-    {
-      "word": "LOAN",
-      "count": 10,
+      "count": 9,
       "category": null
     }
   ],
