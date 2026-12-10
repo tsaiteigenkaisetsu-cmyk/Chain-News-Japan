@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T13:43:40.370Z",
+  "updated_at": "2026-12-10T04:38:04.997Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 118,
+      "news_count_24h": 111,
       "hype_score": 8,
       "buzz_rank": 1
     },
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 17,
+      "news_count_24h": 25,
       "hype_score": 0,
       "buzz_rank": 2
     },
@@ -25,25 +25,25 @@
       "symbol": "XRP",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 9,
-      "hype_score": 11,
-      "buzz_rank": 5
+      "news_count_24h": 12,
+      "hype_score": 8,
+      "buzz_rank": 3
     },
     {
       "coin_id": "solana",
       "symbol": "SOL",
       "reddit_posts_24h": 3,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 16,
-      "hype_score": 19,
-      "buzz_rank": 3
+      "news_count_24h": 11,
+      "hype_score": 27,
+      "buzz_rank": 4
     },
     {
       "coin_id": "dogecoin",
       "symbol": "DOGE",
       "reddit_posts_24h": 2,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 1,
+      "news_count_24h": 0,
       "hype_score": 200,
       "buzz_rank": 12
     },
@@ -52,16 +52,16 @@
       "symbol": "ADA",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 2,
+      "news_count_24h": 3,
       "hype_score": 0,
-      "buzz_rank": 9
+      "buzz_rank": 7
     },
     {
       "coin_id": "avalanche-2",
       "symbol": "AVAX",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 1,
+      "news_count_24h": 0,
       "hype_score": 0,
       "buzz_rank": 13
     },
@@ -79,18 +79,18 @@
       "symbol": "DOT",
       "reddit_posts_24h": 3,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 2,
-      "hype_score": 150,
-      "buzz_rank": 10
+      "news_count_24h": 0,
+      "hype_score": 300,
+      "buzz_rank": 14
     },
     {
       "coin_id": "chainlink",
       "symbol": "LINK",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 5,
+      "news_count_24h": 1,
       "hype_score": 0,
-      "buzz_rank": 7
+      "buzz_rank": 11
     },
     {
       "coin_id": "uniswap",
@@ -99,7 +99,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 2,
       "hype_score": 0,
-      "buzz_rank": 11
+      "buzz_rank": 9
     },
     {
       "coin_id": "litecoin",
@@ -108,32 +108,32 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 0,
       "hype_score": 100,
-      "buzz_rank": 16
+      "buzz_rank": 15
     },
     {
       "coin_id": "near",
       "symbol": "NEAR",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 16,
+      "news_count_24h": 11,
       "hype_score": 0,
-      "buzz_rank": 4
+      "buzz_rank": 5
     },
     {
       "coin_id": "matic-network",
       "symbol": "MATIC",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 1,
+      "news_count_24h": 0,
       "hype_score": 0,
-      "buzz_rank": 14
+      "buzz_rank": 16
     },
     {
       "coin_id": "binancecoin",
       "symbol": "BNB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 6,
+      "news_count_24h": 8,
       "hype_score": 0,
       "buzz_rank": 6
     },
@@ -142,9 +142,9 @@
       "symbol": "TRX",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 1,
+      "news_count_24h": 2,
       "hype_score": 0,
-      "buzz_rank": 15
+      "buzz_rank": 10
     },
     {
       "coin_id": "tether",
@@ -186,47 +186,57 @@
   "trend_words": [
     {
       "word": "QUANTUM",
-      "count": 132,
+      "count": 107,
       "category": null
     },
     {
       "word": "MILLION",
-      "count": 44,
+      "count": 36,
       "category": null
     },
     {
       "word": "SECURITY",
-      "count": 37,
+      "count": 33,
       "category": "セキュリティ"
     },
     {
-      "word": "POST",
-      "count": 34,
+      "word": "FED",
+      "count": 29,
       "category": null
     },
     {
       "word": "BILLION",
+      "count": 29,
+      "category": null
+    },
+    {
+      "word": "POST",
       "count": 28,
       "category": null
     },
     {
-      "word": "CEO",
-      "count": 26,
-      "category": null
+      "word": "SEC",
+      "count": 23,
+      "category": "規制"
     },
     {
       "word": "ANTHROPIC",
-      "count": 26,
+      "count": 22,
       "category": null
     },
     {
-      "word": "COINBASE",
-      "count": 24,
-      "category": null
-    },
-    {
-      "word": "NVIDIA",
+      "word": "CEO",
       "count": 21,
+      "category": null
+    },
+    {
+      "word": "ETFS",
+      "count": 21,
+      "category": null
+    },
+    {
+      "word": "CLAUDE",
+      "count": 20,
       "category": null
     },
     {
@@ -235,103 +245,93 @@
       "category": "価格"
     },
     {
-      "word": "FED",
-      "count": 19,
-      "category": null
-    },
-    {
-      "word": "CLAUDE",
-      "count": 19,
-      "category": null
-    },
-    {
-      "word": "MARKET",
-      "count": 19,
-      "category": "相場"
-    },
-    {
-      "word": "CRYPTOGRAPHY",
-      "count": 19,
-      "category": null
-    },
-    {
-      "word": "SEC",
-      "count": 19,
-      "category": "規制"
-    },
-    {
-      "word": "TOKENIZED",
-      "count": 18,
-      "category": null
-    },
-    {
       "word": "UPGRADE",
+      "count": 20,
+      "category": null
+    },
+    {
+      "word": "WHY",
+      "count": 19,
+      "category": null
+    },
+    {
+      "word": "GOOGLE",
       "count": 17,
-      "category": null
-    },
-    {
-      "word": "STOCK",
-      "count": 17,
-      "category": null
-    },
-    {
-      "word": "PLAN",
-      "count": 16,
-      "category": null
-    },
-    {
-      "word": "STRATEGY",
-      "count": 16,
-      "category": null
-    },
-    {
-      "word": "TREASURY",
-      "count": 16,
-      "category": null
-    },
-    {
-      "word": "WARNS",
-      "count": 15,
-      "category": null
-    },
-    {
-      "word": "DEVELOPERS",
-      "count": 15,
-      "category": null
-    },
-    {
-      "word": "BINANCE",
-      "count": 15,
-      "category": null
-    },
-    {
-      "word": "MOVES",
-      "count": 15,
       "category": null
     },
     {
       "word": "MARKETS",
-      "count": 15,
+      "count": 17,
       "category": null
     },
     {
-      "word": "LOSSES",
-      "count": 15,
-      "category": null
-    },
-    {
-      "word": "CRASH",
-      "count": 15,
+      "word": "MARKET",
+      "count": 17,
       "category": "相場"
     },
     {
-      "word": "GOOGLE",
+      "word": "COINBASE",
+      "count": 17,
+      "category": null
+    },
+    {
+      "word": "SOLANA",
+      "count": 16,
+      "category": null
+    },
+    {
+      "word": "NVIDIA",
+      "count": 16,
+      "category": null
+    },
+    {
+      "word": "STOCK",
+      "count": 16,
+      "category": null
+    },
+    {
+      "word": "RATES",
+      "count": 16,
+      "category": null
+    },
+    {
+      "word": "RAISES",
+      "count": 15,
+      "category": null
+    },
+    {
+      "word": "DIGITAL",
+      "count": 15,
+      "category": null
+    },
+    {
+      "word": "TOKENIZED",
+      "count": 15,
+      "category": null
+    },
+    {
+      "word": "ETF",
+      "count": 14,
+      "category": "ETF"
+    },
+    {
+      "word": "TEST",
       "count": 14,
       "category": null
     },
     {
-      "word": "PUSH",
+      "word": "CRYPTOGRAPHY",
       "count": 14,
+      "category": null
+    },
+    {
+      "word": "PROPOSES",
+      "count": 14,
+      "category": null
+    },
+    {
+      "word": "NEXT",
+      "count": 13,
       "category": null
     }
   ],
