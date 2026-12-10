@@ -23,6 +23,7 @@ export default function Header() {
               { href: '/ranking',   label: 'ランキング' },
               { href: '/news',      label: 'ニュース' },
               { href: '/heatmap',   label: 'ヒートマップ' },
+              { href: '/study',     label: '学習ゲーム' },
             ].map(({ href, label }) => (
               <Link
                 key={href}
