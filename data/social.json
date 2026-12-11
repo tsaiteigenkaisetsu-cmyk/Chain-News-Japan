@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T20:09:50.022Z",
+  "updated_at": "2026-12-11T10:15:16.175Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 100,
+      "news_count_24h": 104,
       "hype_score": 9,
       "buzz_rank": 1
     },
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 22,
+      "news_count_24h": 20,
       "hype_score": 0,
       "buzz_rank": 2
     },
@@ -43,27 +43,27 @@
       "symbol": "DOGE",
       "reddit_posts_24h": 2,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 3,
-      "hype_score": 67,
-      "buzz_rank": 8
+      "news_count_24h": 2,
+      "hype_score": 100,
+      "buzz_rank": 12
     },
     {
       "coin_id": "cardano",
       "symbol": "ADA",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 5,
+      "news_count_24h": 4,
       "hype_score": 0,
-      "buzz_rank": 7
+      "buzz_rank": 8
     },
     {
       "coin_id": "avalanche-2",
       "symbol": "AVAX",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 1,
+      "news_count_24h": 3,
       "hype_score": 0,
-      "buzz_rank": 13
+      "buzz_rank": 9
     },
     {
       "coin_id": "shiba-inu",
@@ -72,7 +72,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 2,
       "hype_score": 0,
-      "buzz_rank": 11
+      "buzz_rank": 13
     },
     {
       "coin_id": "polkadot",
@@ -81,7 +81,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 0,
       "hype_score": 300,
-      "buzz_rank": 15
+      "buzz_rank": 16
     },
     {
       "coin_id": "chainlink",
@@ -90,25 +90,25 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 3,
       "hype_score": 0,
-      "buzz_rank": 9
+      "buzz_rank": 10
     },
     {
       "coin_id": "uniswap",
       "symbol": "UNI",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 2,
+      "news_count_24h": 5,
       "hype_score": 0,
-      "buzz_rank": 12
+      "buzz_rank": 7
     },
     {
       "coin_id": "litecoin",
       "symbol": "LTC",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 0,
+      "news_count_24h": 1,
       "hype_score": 100,
-      "buzz_rank": 16
+      "buzz_rank": 14
     },
     {
       "coin_id": "near",
@@ -117,7 +117,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 8,
       "hype_score": 0,
-      "buzz_rank": 4
+      "buzz_rank": 5
     },
     {
       "coin_id": "matic-network",
@@ -126,16 +126,16 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 1,
       "hype_score": 0,
-      "buzz_rank": 14
+      "buzz_rank": 15
     },
     {
       "coin_id": "binancecoin",
       "symbol": "BNB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 8,
+      "news_count_24h": 11,
       "hype_score": 0,
-      "buzz_rank": 5
+      "buzz_rank": 4
     },
     {
       "coin_id": "tron",
@@ -144,7 +144,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 3,
       "hype_score": 0,
-      "buzz_rank": 10
+      "buzz_rank": 11
     },
     {
       "coin_id": "tether",
@@ -186,83 +186,68 @@
   "trend_words": [
     {
       "word": "QUANTUM",
-      "count": 106,
-      "category": null
-    },
-    {
-      "word": "MILLION",
-      "count": 35,
+      "count": 96,
       "category": null
     },
     {
       "word": "FED",
-      "count": 32,
+      "count": 35,
       "category": null
     },
     {
-      "word": "BILLION",
-      "count": 28,
+      "word": "MILLION",
+      "count": 34,
+      "category": null
+    },
+    {
+      "word": "COINBASE",
+      "count": 31,
       "category": null
     },
     {
       "word": "SECURITY",
-      "count": 27,
+      "count": 28,
       "category": "セキュリティ"
     },
     {
-      "word": "COINBASE",
-      "count": 24,
-      "category": null
-    },
-    {
-      "word": "NVIDIA",
-      "count": 23,
-      "category": null
-    },
-    {
-      "word": "ANTHROPIC",
-      "count": 22,
-      "category": null
-    },
-    {
-      "word": "POST",
-      "count": 22,
-      "category": null
-    },
-    {
-      "word": "PRICE",
-      "count": 22,
-      "category": "価格"
-    },
-    {
-      "word": "TOKENIZED",
-      "count": 21,
+      "word": "BILLION",
+      "count": 26,
       "category": null
     },
     {
       "word": "STOCK",
+      "count": 25,
+      "category": null
+    },
+    {
+      "word": "ANTHROPIC",
+      "count": 25,
+      "category": null
+    },
+    {
+      "word": "PRICE",
+      "count": 24,
+      "category": "価格"
+    },
+    {
+      "word": "POST",
       "count": 21,
       "category": null
     },
     {
       "word": "MARKETS",
-      "count": 19,
+      "count": 20,
       "category": null
     },
     {
-      "word": "ETFS",
-      "count": 19,
+      "word": "NVIDIA",
+      "count": 20,
       "category": null
     },
     {
-      "word": "GOOGLE",
+      "word": "MARKET",
       "count": 19,
-      "category": null
-    },
-    {
-      "word": "PLANS",
-      "count": 18,
-      "category": null
+      "category": "相場"
     },
     {
       "word": "RAISES",
@@ -270,22 +255,22 @@
       "category": null
     },
     {
-      "word": "WHY",
+      "word": "GOOGLE",
       "count": 18,
       "category": null
     },
     {
-      "word": "DIGITAL",
+      "word": "PLANS",
       "count": 17,
       "category": null
     },
     {
-      "word": "BELOW",
+      "word": "TOKENIZED",
       "count": 17,
       "category": null
     },
     {
-      "word": "UPGRADE",
+      "word": "DATA",
       "count": 17,
       "category": null
     },
@@ -295,42 +280,57 @@
       "category": null
     },
     {
-      "word": "MARKET",
+      "word": "DIGITAL",
+      "count": 16,
+      "category": null
+    },
+    {
+      "word": "AMID",
       "count": 15,
-      "category": "相場"
+      "category": null
+    },
+    {
+      "word": "BINANCE",
+      "count": 15,
+      "category": null
+    },
+    {
+      "word": "BELOW",
+      "count": 14,
+      "category": null
+    },
+    {
+      "word": "WHY",
+      "count": 14,
+      "category": null
+    },
+    {
+      "word": "UPGRADE",
+      "count": 14,
+      "category": null
+    },
+    {
+      "word": "ETFS",
+      "count": 14,
+      "category": null
+    },
+    {
+      "word": "INFLATION",
+      "count": 13,
+      "category": null
     },
     {
       "word": "RATE",
-      "count": 14,
+      "count": 13,
       "category": null
     },
     {
-      "word": "ADDS",
-      "count": 14,
-      "category": null
-    },
-    {
-      "word": "TRADING",
-      "count": 14,
+      "word": "HIT",
+      "count": 12,
       "category": null
     },
     {
       "word": "CEO",
-      "count": 14,
-      "category": null
-    },
-    {
-      "word": "DATA",
-      "count": 13,
-      "category": null
-    },
-    {
-      "word": "GAMESTOP",
-      "count": 13,
-      "category": null
-    },
-    {
-      "word": "CLAUDE",
       "count": 12,
       "category": null
     }
