@@ -1,7 +1,7 @@
 # X 投稿下書き
 
-- 生成時刻: 2026/12/13 12:15 JST
-- ソーシャル更新: 2026/12/13 03:37 JST
+- 生成時刻: 2026/12/13 19:14 JST
+- ソーシャル更新: 2026/12/13 16:44 JST
 - 総ニュース件数: 2000件
 - Reddit モード: cached
 
@@ -12,8 +12,8 @@
 ```text
 【朝の注目通貨】
 直近24時間で特に注目が集まっている通貨をまとめました。
-1位 BTC ニュース57件 / SNS0
-2位 SOL ニュース6件 / SNS0
+1位 BTC ニュース51件 / SNS0
+2位 ETH ニュース5件 / SNS0
 3位 XRP ニュース5件 / SNS0
 
 総収集件数は 2000件。サイトは10分ごとに更新しています。
@@ -29,9 +29,9 @@ https://chain-news-japan-webappjp.vercel.app
 ```text
 【昼の市場テーマ】
 いま強いテーマは QUANTUM / MILLION / LEDGER。
-注目通貨は BTC / SOL / XRP。
+注目通貨は BTC / ETH / XRP。
 
-現時点では BTC が先頭で、ニュース57件 / SNS0です。
+現時点では BTC が先頭で、ニュース51件 / SNS0です。
 https://chain-news-japan-webappjp.vercel.app
 #仮想通貨ニュース
 ```
@@ -43,7 +43,7 @@ https://chain-news-japan-webappjp.vercel.app
 ```text
 【夜のまとめ】
 きょう伸びた通貨を Hype スコア順で振り返ります。
-1位 DOT Hype 300 / ニュース1件
+1位 DOT Hype 300 / ニュース0件
 2位 DOGE Hype 200 / ニュース0件
 3位 USDC Hype 200 / ニュース0件
 
