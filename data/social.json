@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T07:44:00.198Z",
+  "updated_at": "2026-12-13T23:10:25.635Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,8 +7,8 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 51,
-      "hype_score": 18,
+      "news_count_24h": 48,
+      "hype_score": 19,
       "buzz_rank": 1
     },
     {
@@ -16,27 +16,27 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 5,
+      "news_count_24h": 8,
       "hype_score": 0,
-      "buzz_rank": 2
+      "buzz_rank": 3
     },
     {
       "coin_id": "ripple",
       "symbol": "XRP",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 5,
-      "hype_score": 20,
-      "buzz_rank": 3
+      "news_count_24h": 9,
+      "hype_score": 11,
+      "buzz_rank": 2
     },
     {
       "coin_id": "solana",
       "symbol": "SOL",
       "reddit_posts_24h": 3,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 5,
-      "hype_score": 60,
-      "buzz_rank": 4
+      "news_count_24h": 4,
+      "hype_score": 75,
+      "buzz_rank": 7
     },
     {
       "coin_id": "dogecoin",
@@ -45,16 +45,16 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 0,
       "hype_score": 200,
-      "buzz_rank": 13
+      "buzz_rank": 12
     },
     {
       "coin_id": "cardano",
       "symbol": "ADA",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 3,
+      "news_count_24h": 0,
       "hype_score": 0,
-      "buzz_rank": 8
+      "buzz_rank": 13
     },
     {
       "coin_id": "avalanche-2",
@@ -70,9 +70,9 @@
       "symbol": "SHIB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 2,
+      "news_count_24h": 3,
       "hype_score": 0,
-      "buzz_rank": 10
+      "buzz_rank": 8
     },
     {
       "coin_id": "polkadot",
@@ -88,18 +88,18 @@
       "symbol": "LINK",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 2,
+      "news_count_24h": 6,
       "hype_score": 0,
-      "buzz_rank": 11
+      "buzz_rank": 4
     },
     {
       "coin_id": "uniswap",
       "symbol": "UNI",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 4,
+      "news_count_24h": 3,
       "hype_score": 0,
-      "buzz_rank": 6
+      "buzz_rank": 9
     },
     {
       "coin_id": "litecoin",
@@ -108,16 +108,16 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 1,
       "hype_score": 100,
-      "buzz_rank": 12
+      "buzz_rank": 10
     },
     {
       "coin_id": "near",
       "symbol": "NEAR",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 4,
+      "news_count_24h": 6,
       "hype_score": 0,
-      "buzz_rank": 7
+      "buzz_rank": 5
     },
     {
       "coin_id": "matic-network",
@@ -133,18 +133,18 @@
       "symbol": "BNB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 5,
+      "news_count_24h": 6,
       "hype_score": 0,
-      "buzz_rank": 5
+      "buzz_rank": 6
     },
     {
       "coin_id": "tron",
       "symbol": "TRX",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 3,
+      "news_count_24h": 1,
       "hype_score": 0,
-      "buzz_rank": 9
+      "buzz_rank": 11
     },
     {
       "coin_id": "tether",
@@ -186,68 +186,28 @@
   "trend_words": [
     {
       "word": "QUANTUM",
-      "count": 34,
+      "count": 21,
       "category": null
     },
     {
       "word": "MILLION",
-      "count": 25,
-      "category": null
-    },
-    {
-      "word": "LEDGER",
-      "count": 22,
+      "count": 21,
       "category": null
     },
     {
       "word": "BILLION",
-      "count": 19,
+      "count": 18,
       "category": null
     },
     {
-      "word": "POST",
+      "word": "LEDGER",
       "count": 14,
       "category": null
     },
     {
-      "word": "OPENAI",
-      "count": 14,
-      "category": null
-    },
-    {
-      "word": "STOCKS",
-      "count": 14,
-      "category": null
-    },
-    {
-      "word": "WHY",
-      "count": 13,
-      "category": null
-    },
-    {
-      "word": "MARKET",
-      "count": 13,
-      "category": "相場"
-    },
-    {
-      "word": "TAPROOT",
-      "count": 13,
-      "category": null
-    },
-    {
-      "word": "WHAT",
+      "word": "PRICE",
       "count": 11,
-      "category": null
-    },
-    {
-      "word": "BINANCE",
-      "count": 10,
-      "category": null
-    },
-    {
-      "word": "COINBASE",
-      "count": 10,
-      "category": null
+      "category": "価格"
     },
     {
       "word": "FED",
@@ -255,53 +215,48 @@
       "category": null
     },
     {
-      "word": "FUNDS",
-      "count": 9,
+      "word": "POST",
+      "count": 10,
       "category": null
     },
     {
-      "word": "SOLANA",
-      "count": 9,
-      "category": null
-    },
-    {
-      "word": "HIT",
-      "count": 9,
+      "word": "WHY",
+      "count": 10,
       "category": null
     },
     {
       "word": "REPORTEDLY",
-      "count": 9,
+      "count": 10,
       "category": null
     },
     {
-      "word": "ETFS",
+      "word": "MARKET",
       "count": 9,
+      "category": "相場"
+    },
+    {
+      "word": "WHAT",
+      "count": 8,
       "category": null
     },
     {
-      "word": "PRICE",
-      "count": 9,
-      "category": "価格"
-    },
-    {
-      "word": "NOVEMBER",
-      "count": 9,
+      "word": "DROP",
+      "count": 8,
       "category": null
     },
     {
-      "word": "GPT",
-      "count": 9,
+      "word": "PLANS",
+      "count": 8,
       "category": null
     },
     {
-      "word": "APP",
-      "count": 9,
+      "word": "WALLET",
+      "count": 8,
       "category": null
     },
     {
-      "word": "FLAW",
-      "count": 9,
+      "word": "KASPA",
+      "count": 8,
       "category": null
     },
     {
@@ -310,29 +265,74 @@
       "category": null
     },
     {
-      "word": "AGENTS",
+      "word": "ETFS",
       "count": 8,
       "category": null
     },
     {
-      "word": "TRUMP",
-      "count": 8,
+      "word": "FINDS",
+      "count": 7,
       "category": null
     },
     {
-      "word": "HOW",
-      "count": 8,
+      "word": "CASE",
+      "count": 7,
       "category": null
     },
     {
-      "word": "BELOW",
-      "count": 8,
+      "word": "CEO",
+      "count": 7,
       "category": null
     },
     {
-      "word": "STAKING",
-      "count": 8,
-      "category": "ステーキング"
+      "word": "NVIDIA",
+      "count": 7,
+      "category": null
+    },
+    {
+      "word": "STOCK",
+      "count": 7,
+      "category": null
+    },
+    {
+      "word": "HYLO",
+      "count": 7,
+      "category": null
+    },
+    {
+      "word": "COINBASE",
+      "count": 7,
+      "category": null
+    },
+    {
+      "word": "OPENAI",
+      "count": 7,
+      "category": null
+    },
+    {
+      "word": "REPORT",
+      "count": 7,
+      "category": null
+    },
+    {
+      "word": "OPEN",
+      "count": 6,
+      "category": null
+    },
+    {
+      "word": "VOLUME",
+      "count": 6,
+      "category": null
+    },
+    {
+      "word": "RECORD",
+      "count": 6,
+      "category": null
+    },
+    {
+      "word": "SELLING",
+      "count": 6,
+      "category": null
     }
   ],
   "stats": {
