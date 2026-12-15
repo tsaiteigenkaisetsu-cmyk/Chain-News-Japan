@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T13:01:11.182Z",
+  "updated_at": "2026-12-15T13:18:49.438Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,8 +7,8 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 73,
-      "hype_score": 12,
+      "news_count_24h": 72,
+      "hype_score": 13,
       "buzz_rank": 1
     },
     {
@@ -45,7 +45,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 1,
       "hype_score": 200,
-      "buzz_rank": 11
+      "buzz_rank": 12
     },
     {
       "coin_id": "cardano",
@@ -63,7 +63,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 0,
       "hype_score": 0,
-      "buzz_rank": 16
+      "buzz_rank": 15
     },
     {
       "coin_id": "shiba-inu",
@@ -72,23 +72,23 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 1,
       "hype_score": 0,
-      "buzz_rank": 12
+      "buzz_rank": 13
     },
     {
       "coin_id": "polkadot",
       "symbol": "DOT",
       "reddit_posts_24h": 3,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 1,
+      "news_count_24h": 0,
       "hype_score": 300,
-      "buzz_rank": 13
+      "buzz_rank": 16
     },
     {
       "coin_id": "chainlink",
       "symbol": "LINK",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 5,
+      "news_count_24h": 6,
       "hype_score": 0,
       "buzz_rank": 7
     },
@@ -97,9 +97,9 @@
       "symbol": "UNI",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 1,
+      "news_count_24h": 2,
       "hype_score": 0,
-      "buzz_rank": 14
+      "buzz_rank": 11
     },
     {
       "coin_id": "litecoin",
@@ -126,7 +126,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 1,
       "hype_score": 0,
-      "buzz_rank": 15
+      "buzz_rank": 14
     },
     {
       "coin_id": "binancecoin",
@@ -185,34 +185,39 @@
   ],
   "trend_words": [
     {
+      "word": "BILLION",
+      "count": 32,
+      "category": null
+    },
+    {
       "word": "QUANTUM",
       "count": 32,
       "category": null
     },
     {
-      "word": "BILLION",
-      "count": 30,
-      "category": null
-    },
-    {
       "word": "MILLION",
-      "count": 27,
+      "count": 28,
       "category": null
     },
     {
       "word": "WEEK",
-      "count": 24,
-      "category": null
-    },
-    {
-      "word": "BELOW",
-      "count": 22,
+      "count": 23,
       "category": null
     },
     {
       "word": "MARKET",
       "count": 21,
       "category": "相場"
+    },
+    {
+      "word": "BELOW",
+      "count": 21,
+      "category": null
+    },
+    {
+      "word": "BANK",
+      "count": 20,
+      "category": null
     },
     {
       "word": "PRICE",
@@ -225,7 +230,7 @@
       "category": null
     },
     {
-      "word": "BANK",
+      "word": "STABLECOIN",
       "count": 17,
       "category": null
     },
@@ -233,11 +238,6 @@
       "word": "SECURITY",
       "count": 16,
       "category": "セキュリティ"
-    },
-    {
-      "word": "STABLECOIN",
-      "count": 15,
-      "category": null
     },
     {
       "word": "VITALIK",
@@ -255,6 +255,16 @@
       "category": null
     },
     {
+      "word": "POST",
+      "count": 14,
+      "category": null
+    },
+    {
+      "word": "TOKENIZED",
+      "count": 14,
+      "category": null
+    },
+    {
       "word": "ANTHROPIC",
       "count": 14,
       "category": null
@@ -267,21 +277,6 @@
     {
       "word": "NVIDIA",
       "count": 14,
-      "category": null
-    },
-    {
-      "word": "POST",
-      "count": 13,
-      "category": null
-    },
-    {
-      "word": "TOKENIZED",
-      "count": 13,
-      "category": null
-    },
-    {
-      "word": "WALLET",
-      "count": 12,
       "category": null
     },
     {
@@ -310,6 +305,11 @@
       "category": null
     },
     {
+      "word": "OPENS",
+      "count": 11,
+      "category": null
+    },
+    {
       "word": "SHARES",
       "count": 11,
       "category": null
@@ -320,19 +320,19 @@
       "category": null
     },
     {
+      "word": "WALLET",
+      "count": 11,
+      "category": null
+    },
+    {
       "word": "THAN",
       "count": 11,
       "category": null
     },
     {
-      "word": "SOLANA",
+      "word": "EXCHANGE",
       "count": 10,
-      "category": null
-    },
-    {
-      "word": "LAUNCHES",
-      "count": 10,
-      "category": null
+      "category": "取引所"
     }
   ],
   "stats": {
