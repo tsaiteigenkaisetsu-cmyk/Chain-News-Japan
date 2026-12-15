@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T11:17:22.627Z",
+  "updated_at": "2026-12-15T11:27:45.323Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 67,
+      "news_count_24h": 68,
       "hype_score": 13,
       "buzz_rank": 1
     },
@@ -43,16 +43,16 @@
       "symbol": "DOGE",
       "reddit_posts_24h": 2,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 2,
-      "hype_score": 100,
-      "buzz_rank": 10
+      "news_count_24h": 1,
+      "hype_score": 200,
+      "buzz_rank": 13
     },
     {
       "coin_id": "cardano",
       "symbol": "ADA",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 3,
+      "news_count_24h": 4,
       "hype_score": 0,
       "buzz_rank": 8
     },
@@ -72,7 +72,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 2,
       "hype_score": 0,
-      "buzz_rank": 11
+      "buzz_rank": 10
     },
     {
       "coin_id": "polkadot",
@@ -99,7 +99,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 2,
       "hype_score": 0,
-      "buzz_rank": 12
+      "buzz_rank": 11
     },
     {
       "coin_id": "litecoin",
@@ -144,7 +144,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 2,
       "hype_score": 0,
-      "buzz_rank": 13
+      "buzz_rank": 12
     },
     {
       "coin_id": "tether",
@@ -185,12 +185,12 @@
   ],
   "trend_words": [
     {
-      "word": "BILLION",
-      "count": 26,
+      "word": "QUANTUM",
+      "count": 27,
       "category": null
     },
     {
-      "word": "QUANTUM",
+      "word": "BILLION",
       "count": 26,
       "category": null
     },
@@ -201,7 +201,7 @@
     },
     {
       "word": "MILLION",
-      "count": 22,
+      "count": 23,
       "category": null
     },
     {
@@ -210,14 +210,14 @@
       "category": null
     },
     {
+      "word": "STOCK",
+      "count": 18,
+      "category": null
+    },
+    {
       "word": "MARKET",
       "count": 17,
       "category": "相場"
-    },
-    {
-      "word": "STOCK",
-      "count": 17,
-      "category": null
     },
     {
       "word": "PRICE",
@@ -230,13 +230,13 @@
       "category": null
     },
     {
-      "word": "DATA",
+      "word": "BANK",
       "count": 15,
       "category": null
     },
     {
-      "word": "BANK",
-      "count": 14,
+      "word": "DATA",
+      "count": 15,
       "category": null
     },
     {
@@ -260,6 +260,16 @@
       "category": null
     },
     {
+      "word": "CEO",
+      "count": 13,
+      "category": null
+    },
+    {
+      "word": "SECURITY",
+      "count": 12,
+      "category": "セキュリティ"
+    },
+    {
       "word": "OPENAI",
       "count": 12,
       "category": null
@@ -278,16 +288,6 @@
       "word": "OFF",
       "count": 12,
       "category": null
-    },
-    {
-      "word": "CEO",
-      "count": 12,
-      "category": null
-    },
-    {
-      "word": "SECURITY",
-      "count": 11,
-      "category": "セキュリティ"
     },
     {
       "word": "TOKENIZED",
