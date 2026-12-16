@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T11:30:10.460Z",
+  "updated_at": "2026-12-16T11:40:20.637Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -34,9 +34,9 @@
       "symbol": "SOL",
       "reddit_posts_24h": 3,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 14,
-      "hype_score": 21,
-      "buzz_rank": 4
+      "news_count_24h": 13,
+      "hype_score": 23,
+      "buzz_rank": 5
     },
     {
       "coin_id": "dogecoin",
@@ -135,14 +135,14 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 14,
       "hype_score": 0,
-      "buzz_rank": 5
+      "buzz_rank": 4
     },
     {
       "coin_id": "tron",
       "symbol": "TRX",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 4,
+      "news_count_24h": 5,
       "hype_score": 0,
       "buzz_rank": 10
     },
@@ -220,6 +220,11 @@
       "category": null
     },
     {
+      "word": "MARKET",
+      "count": 28,
+      "category": "相場"
+    },
+    {
       "word": "BELOW",
       "count": 28,
       "category": null
@@ -228,11 +233,6 @@
       "word": "STABLECOIN",
       "count": 27,
       "category": null
-    },
-    {
-      "word": "MARKET",
-      "count": 27,
-      "category": "相場"
     },
     {
       "word": "BANK",
@@ -255,17 +255,17 @@
       "category": null
     },
     {
+      "word": "TOKENIZED",
+      "count": 22,
+      "category": null
+    },
+    {
       "word": "PRICE",
       "count": 22,
       "category": "価格"
     },
     {
       "word": "SHARES",
-      "count": 21,
-      "category": null
-    },
-    {
-      "word": "TOKENIZED",
       "count": 21,
       "category": null
     },
@@ -290,17 +290,27 @@
       "category": null
     },
     {
+      "word": "LAUNCHES",
+      "count": 18,
+      "category": null
+    },
+    {
       "word": "CHIP",
       "count": 18,
       "category": null
     },
     {
-      "word": "HIT",
+      "word": "HITS",
       "count": 17,
       "category": null
     },
     {
-      "word": "LAUNCHES",
+      "word": "SECURITY",
+      "count": 17,
+      "category": "セキュリティ"
+    },
+    {
+      "word": "HIT",
       "count": 17,
       "category": null
     },
@@ -310,28 +320,18 @@
       "category": null
     },
     {
-      "word": "TRUMP",
+      "word": "FUND",
       "count": 16,
       "category": null
     },
     {
-      "word": "HITS",
+      "word": "TRUMP",
       "count": 16,
       "category": null
     },
     {
       "word": "ORACLE",
       "count": 16,
-      "category": null
-    },
-    {
-      "word": "SECURITY",
-      "count": 16,
-      "category": "セキュリティ"
-    },
-    {
-      "word": "NEXT",
-      "count": 15,
       "category": null
     }
   ],
