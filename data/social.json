@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:23:19.861Z",
+  "updated_at": "2026-12-16T14:30:22.150Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,8 +7,8 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 105,
-      "hype_score": 9,
+      "news_count_24h": 106,
+      "hype_score": 8,
       "buzz_rank": 1
     },
     {
@@ -124,7 +124,7 @@
       "symbol": "MATIC",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 0,
+      "news_count_24h": 1,
       "hype_score": 0,
       "buzz_rank": 16
     },
@@ -186,12 +186,12 @@
   "trend_words": [
     {
       "word": "BILLION",
-      "count": 55,
+      "count": 56,
       "category": null
     },
     {
       "word": "QUANTUM",
-      "count": 54,
+      "count": 55,
       "category": null
     },
     {
@@ -201,7 +201,7 @@
     },
     {
       "word": "DATA",
-      "count": 43,
+      "count": 42,
       "category": null
     },
     {
@@ -240,6 +240,11 @@
       "category": null
     },
     {
+      "word": "BANK",
+      "count": 27,
+      "category": null
+    },
+    {
       "word": "TOKENIZED",
       "count": 27,
       "category": null
@@ -250,13 +255,13 @@
       "category": null
     },
     {
-      "word": "BANK",
-      "count": 26,
+      "word": "SHARES",
+      "count": 23,
       "category": null
     },
     {
-      "word": "SHARES",
-      "count": 24,
+      "word": "CHIP",
+      "count": 22,
       "category": null
     },
     {
@@ -267,11 +272,6 @@
     {
       "word": "POST",
       "count": 22,
-      "category": null
-    },
-    {
-      "word": "CHIP",
-      "count": 21,
       "category": null
     },
     {
@@ -305,17 +305,12 @@
       "category": null
     },
     {
-      "word": "FUND",
-      "count": 18,
-      "category": null
-    },
-    {
       "word": "HIT",
       "count": 18,
       "category": null
     },
     {
-      "word": "TRUMP",
+      "word": "FUND",
       "count": 17,
       "category": null
     },
@@ -328,6 +323,11 @@
       "word": "SECURITY",
       "count": 17,
       "category": "セキュリティ"
+    },
+    {
+      "word": "GOOGLE",
+      "count": 16,
+      "category": null
     },
     {
       "word": "ADDS",
