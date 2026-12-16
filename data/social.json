@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T12:28:54.522Z",
+  "updated_at": "2026-12-16T12:40:15.471Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 108,
+      "news_count_24h": 110,
       "hype_score": 8,
       "buzz_rank": 1
     },
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 36,
+      "news_count_24h": 37,
       "hype_score": 0,
       "buzz_rank": 2
     },
@@ -25,9 +25,9 @@
       "symbol": "XRP",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 11,
-      "hype_score": 9,
-      "buzz_rank": 6
+      "news_count_24h": 14,
+      "hype_score": 7,
+      "buzz_rank": 5
     },
     {
       "coin_id": "solana",
@@ -43,9 +43,9 @@
       "symbol": "DOGE",
       "reddit_posts_24h": 2,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 1,
-      "hype_score": 200,
-      "buzz_rank": 13
+      "news_count_24h": 3,
+      "hype_score": 67,
+      "buzz_rank": 12
     },
     {
       "coin_id": "cardano",
@@ -61,18 +61,18 @@
       "symbol": "AVAX",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 2,
+      "news_count_24h": 3,
       "hype_score": 0,
-      "buzz_rank": 11
+      "buzz_rank": 13
     },
     {
       "coin_id": "shiba-inu",
       "symbol": "SHIB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 2,
+      "news_count_24h": 4,
       "hype_score": 0,
-      "buzz_rank": 12
+      "buzz_rank": 11
     },
     {
       "coin_id": "polkadot",
@@ -90,7 +90,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 14,
       "hype_score": 0,
-      "buzz_rank": 5
+      "buzz_rank": 6
     },
     {
       "coin_id": "uniswap",
@@ -115,7 +115,7 @@
       "symbol": "NEAR",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 18,
+      "news_count_24h": 19,
       "hype_score": 0,
       "buzz_rank": 3
     },
@@ -142,7 +142,7 @@
       "symbol": "TRX",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 5,
+      "news_count_24h": 6,
       "hype_score": 0,
       "buzz_rank": 10
     },
@@ -186,12 +186,12 @@
   "trend_words": [
     {
       "word": "QUANTUM",
-      "count": 54,
+      "count": 55,
       "category": null
     },
     {
       "word": "BILLION",
-      "count": 49,
+      "count": 48,
       "category": null
     },
     {
@@ -206,7 +206,7 @@
     },
     {
       "word": "ANTHROPIC",
-      "count": 38,
+      "count": 37,
       "category": null
     },
     {
@@ -220,6 +220,11 @@
       "category": null
     },
     {
+      "word": "MARKET",
+      "count": 29,
+      "category": "相場"
+    },
+    {
       "word": "BELOW",
       "count": 28,
       "category": null
@@ -228,11 +233,6 @@
       "word": "STABLECOIN",
       "count": 27,
       "category": null
-    },
-    {
-      "word": "MARKET",
-      "count": 27,
-      "category": "相場"
     },
     {
       "word": "OPENAI",
@@ -245,6 +245,11 @@
       "category": null
     },
     {
+      "word": "PRICE",
+      "count": 25,
+      "category": "価格"
+    },
+    {
       "word": "STRATEGY",
       "count": 24,
       "category": null
@@ -253,11 +258,6 @@
       "word": "POST",
       "count": 24,
       "category": null
-    },
-    {
-      "word": "PRICE",
-      "count": 23,
-      "category": "価格"
     },
     {
       "word": "TOKENIZED",
@@ -330,7 +330,7 @@
       "category": "セキュリティ"
     },
     {
-      "word": "ORACLE",
+      "word": "COINBASE",
       "count": 16,
       "category": null
     }
