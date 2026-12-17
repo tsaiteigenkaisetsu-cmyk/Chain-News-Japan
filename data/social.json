@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T10:20:40.174Z",
+  "updated_at": "2026-12-17T10:30:21.024Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 98,
+      "news_count_24h": 99,
       "hype_score": 9,
       "buzz_rank": 1
     },
@@ -115,7 +115,7 @@
       "symbol": "NEAR",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 11,
+      "news_count_24h": 12,
       "hype_score": 0,
       "buzz_rank": 6
     },
@@ -211,7 +211,7 @@
     },
     {
       "word": "NVIDIA",
-      "count": 46,
+      "count": 44,
       "category": null
     },
     {
@@ -250,23 +250,18 @@
       "category": null
     },
     {
+      "word": "PRICE",
+      "count": 30,
+      "category": "価格"
+    },
+    {
       "word": "MARKET",
       "count": 30,
       "category": "相場"
     },
     {
-      "word": "PRICE",
-      "count": 29,
-      "category": "価格"
-    },
-    {
       "word": "TOKENIZED",
       "count": 28,
-      "category": null
-    },
-    {
-      "word": "HIT",
-      "count": 27,
       "category": null
     },
     {
@@ -277,6 +272,11 @@
     {
       "word": "RECORD",
       "count": 27,
+      "category": null
+    },
+    {
+      "word": "HIT",
+      "count": 26,
       "category": null
     },
     {
@@ -305,11 +305,6 @@
       "category": null
     },
     {
-      "word": "SHARES",
-      "count": 23,
-      "category": null
-    },
-    {
       "word": "STABLECOIN",
       "count": 23,
       "category": null
@@ -325,14 +320,19 @@
       "category": null
     },
     {
-      "word": "FLAW",
-      "count": 21,
+      "word": "SHARES",
+      "count": 22,
       "category": null
     },
     {
       "word": "SECURITY",
       "count": 21,
       "category": "セキュリティ"
+    },
+    {
+      "word": "ADDS",
+      "count": 21,
+      "category": null
     }
   ],
   "stats": {
