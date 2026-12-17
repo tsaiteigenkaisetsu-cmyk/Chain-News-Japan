@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T09:40:14.311Z",
+  "updated_at": "2026-12-17T09:50:10.781Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -81,7 +81,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 0,
       "hype_score": 300,
-      "buzz_rank": 15
+      "buzz_rank": 16
     },
     {
       "coin_id": "chainlink",
@@ -106,9 +106,9 @@
       "symbol": "LTC",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 0,
+      "news_count_24h": 1,
       "hype_score": 100,
-      "buzz_rank": 16
+      "buzz_rank": 15
     },
     {
       "coin_id": "near",
@@ -275,22 +275,17 @@
       "category": null
     },
     {
-      "word": "SOLANA",
-      "count": 27,
-      "category": null
-    },
-    {
       "word": "HIT",
       "count": 26,
       "category": null
     },
     {
-      "word": "BINANCE",
-      "count": 25,
+      "word": "SOLANA",
+      "count": 26,
       "category": null
     },
     {
-      "word": "BELOW",
+      "word": "BINANCE",
       "count": 25,
       "category": null
     },
@@ -305,9 +300,9 @@
       "category": null
     },
     {
-      "word": "SECURITY",
-      "count": 23,
-      "category": "セキュリティ"
+      "word": "BELOW",
+      "count": 24,
+      "category": null
     },
     {
       "word": "SHARES",
@@ -320,9 +315,9 @@
       "category": null
     },
     {
-      "word": "FLAW",
+      "word": "SECURITY",
       "count": 22,
-      "category": null
+      "category": "セキュリティ"
     },
     {
       "word": "USERS",
@@ -331,6 +326,11 @@
     },
     {
       "word": "LAUNCHES",
+      "count": 22,
+      "category": null
+    },
+    {
+      "word": "REPORTS",
       "count": 22,
       "category": null
     }
