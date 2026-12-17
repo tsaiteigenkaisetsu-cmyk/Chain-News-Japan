@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T21:40:11.624Z",
+  "updated_at": "2026-12-17T21:50:05.505Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 103,
+      "news_count_24h": 102,
       "hype_score": 9,
       "buzz_rank": 1
     },
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 40,
+      "news_count_24h": 42,
       "hype_score": 0,
       "buzz_rank": 2
     },
@@ -52,9 +52,9 @@
       "symbol": "ADA",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 6,
+      "news_count_24h": 5,
       "hype_score": 0,
-      "buzz_rank": 7
+      "buzz_rank": 9
     },
     {
       "coin_id": "avalanche-2",
@@ -90,7 +90,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 6,
       "hype_score": 0,
-      "buzz_rank": 8
+      "buzz_rank": 7
     },
     {
       "coin_id": "uniswap",
@@ -99,7 +99,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 6,
       "hype_score": 0,
-      "buzz_rank": 9
+      "buzz_rank": 8
     },
     {
       "coin_id": "litecoin",
@@ -191,7 +191,7 @@
     },
     {
       "word": "BILLION",
-      "count": 65,
+      "count": 66,
       "category": null
     },
     {
@@ -215,18 +215,23 @@
       "category": null
     },
     {
+      "word": "REPORTEDLY",
+      "count": 43,
+      "category": null
+    },
+    {
+      "word": "CHIP",
+      "count": 42,
+      "category": null
+    },
+    {
       "word": "POST",
       "count": 42,
       "category": null
     },
     {
-      "word": "REPORTEDLY",
-      "count": 42,
-      "category": null
-    },
-    {
-      "word": "CHIP",
-      "count": 41,
+      "word": "CEO",
+      "count": 35,
       "category": null
     },
     {
@@ -235,12 +240,7 @@
       "category": null
     },
     {
-      "word": "CEO",
-      "count": 34,
-      "category": null
-    },
-    {
-      "word": "STOCK",
+      "word": "OPENAI",
       "count": 33,
       "category": null
     },
@@ -250,7 +250,7 @@
       "category": null
     },
     {
-      "word": "OPENAI",
+      "word": "STOCK",
       "count": 32,
       "category": null
     },
@@ -275,6 +275,21 @@
       "category": null
     },
     {
+      "word": "BANK",
+      "count": 26,
+      "category": null
+    },
+    {
+      "word": "CHINA",
+      "count": 26,
+      "category": null
+    },
+    {
+      "word": "SENATE",
+      "count": 25,
+      "category": null
+    },
+    {
       "word": "MARKET",
       "count": 25,
       "category": "相場"
@@ -285,13 +300,13 @@
       "category": null
     },
     {
-      "word": "CHINA",
-      "count": 25,
+      "word": "THAN",
+      "count": 24,
       "category": null
     },
     {
-      "word": "BANK",
-      "count": 25,
+      "word": "REPORT",
+      "count": 24,
       "category": null
     },
     {
@@ -300,23 +315,8 @@
       "category": "セキュリティ"
     },
     {
-      "word": "TOKENIZED",
-      "count": 24,
-      "category": null
-    },
-    {
       "word": "SOLANA",
       "count": 24,
-      "category": null
-    },
-    {
-      "word": "SENATE",
-      "count": 24,
-      "category": null
-    },
-    {
-      "word": "REPORT",
-      "count": 23,
       "category": null
     },
     {
@@ -325,14 +325,14 @@
       "category": null
     },
     {
-      "word": "THAN",
-      "count": 23,
+      "word": "MICRON",
+      "count": 22,
       "category": null
     },
     {
-      "word": "SEC",
+      "word": "RECORD",
       "count": 22,
-      "category": "規制"
+      "category": null
     }
   ],
   "stats": {
