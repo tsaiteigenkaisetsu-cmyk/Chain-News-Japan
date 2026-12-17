@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:50:25.260Z",
+  "updated_at": "2026-12-17T12:00:05.568Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 98,
+      "news_count_24h": 100,
       "hype_score": 9,
       "buzz_rank": 1
     },
@@ -25,8 +25,8 @@
       "symbol": "XRP",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 11,
-      "hype_score": 9,
+      "news_count_24h": 13,
+      "hype_score": 8,
       "buzz_rank": 5
     },
     {
@@ -45,7 +45,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 0,
       "hype_score": 200,
-      "buzz_rank": 15
+      "buzz_rank": 14
     },
     {
       "coin_id": "cardano",
@@ -61,9 +61,9 @@
       "symbol": "AVAX",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 1,
+      "news_count_24h": 0,
       "hype_score": 0,
-      "buzz_rank": 13
+      "buzz_rank": 15
     },
     {
       "coin_id": "shiba-inu",
@@ -108,7 +108,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 1,
       "hype_score": 100,
-      "buzz_rank": 14
+      "buzz_rank": 13
     },
     {
       "coin_id": "near",
@@ -186,12 +186,12 @@
   "trend_words": [
     {
       "word": "QUANTUM",
-      "count": 76,
+      "count": 75,
       "category": null
     },
     {
       "word": "BILLION",
-      "count": 70,
+      "count": 71,
       "category": null
     },
     {
@@ -230,13 +230,13 @@
       "category": null
     },
     {
-      "word": "POST",
+      "word": "COINBASE",
       "count": 32,
       "category": null
     },
     {
-      "word": "COINBASE",
-      "count": 32,
+      "word": "POST",
+      "count": 31,
       "category": null
     },
     {
@@ -270,18 +270,18 @@
       "category": null
     },
     {
-      "word": "SOLANA",
+      "word": "TOKENIZED",
       "count": 27,
+      "category": null
+    },
+    {
+      "word": "SOLANA",
+      "count": 26,
       "category": null
     },
     {
       "word": "HIT",
-      "count": 27,
-      "category": null
-    },
-    {
-      "word": "TOKENIZED",
-      "count": 27,
+      "count": 26,
       "category": null
     },
     {
@@ -296,7 +296,7 @@
     },
     {
       "word": "CEO",
-      "count": 23,
+      "count": 24,
       "category": null
     },
     {
@@ -308,6 +308,11 @@
       "word": "LAUNCHES",
       "count": 21,
       "category": null
+    },
+    {
+      "word": "SEC",
+      "count": 21,
+      "category": "規制"
     },
     {
       "word": "ADDS",
@@ -328,11 +333,6 @@
       "word": "STABLECOIN",
       "count": 21,
       "category": null
-    },
-    {
-      "word": "SEC",
-      "count": 20,
-      "category": "規制"
     }
   ],
   "stats": {
