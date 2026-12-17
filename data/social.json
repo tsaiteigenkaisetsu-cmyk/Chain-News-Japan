@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T14:50:33.877Z",
+  "updated_at": "2026-12-17T15:00:32.277Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 100,
+      "news_count_24h": 103,
       "hype_score": 9,
       "buzz_rank": 1
     },
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 25,
+      "news_count_24h": 24,
       "hype_score": 0,
       "buzz_rank": 3
     },
@@ -34,7 +34,7 @@
       "symbol": "SOL",
       "reddit_posts_24h": 3,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 30,
+      "news_count_24h": 29,
       "hype_score": 10,
       "buzz_rank": 2
     },
@@ -63,7 +63,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 4,
       "hype_score": 0,
-      "buzz_rank": 9
+      "buzz_rank": 10
     },
     {
       "coin_id": "shiba-inu",
@@ -97,9 +97,9 @@
       "symbol": "UNI",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 4,
+      "news_count_24h": 5,
       "hype_score": 0,
-      "buzz_rank": 10
+      "buzz_rank": 8
     },
     {
       "coin_id": "litecoin",
@@ -133,7 +133,7 @@
       "symbol": "BNB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 18,
+      "news_count_24h": 17,
       "hype_score": 0,
       "buzz_rank": 4
     },
@@ -144,7 +144,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 5,
       "hype_score": 0,
-      "buzz_rank": 8
+      "buzz_rank": 9
     },
     {
       "coin_id": "tether",
@@ -195,6 +195,11 @@
       "category": null
     },
     {
+      "word": "NVIDIA",
+      "count": 57,
+      "category": null
+    },
+    {
       "word": "DATA",
       "count": 57,
       "category": null
@@ -205,27 +210,22 @@
       "category": null
     },
     {
-      "word": "NVIDIA",
-      "count": 54,
-      "category": null
-    },
-    {
       "word": "MILLION",
-      "count": 53,
+      "count": 52,
       "category": null
     },
     {
       "word": "REPORTEDLY",
+      "count": 38,
+      "category": null
+    },
+    {
+      "word": "CHIP",
       "count": 37,
       "category": null
     },
     {
       "word": "STOCK",
-      "count": 36,
-      "category": null
-    },
-    {
-      "word": "CHIP",
       "count": 36,
       "category": null
     },
@@ -245,14 +245,14 @@
       "category": null
     },
     {
-      "word": "PRICE",
-      "count": 30,
-      "category": "価格"
+      "word": "BANK",
+      "count": 29,
+      "category": null
     },
     {
-      "word": "BANK",
-      "count": 28,
-      "category": null
+      "word": "PRICE",
+      "count": 29,
+      "category": "価格"
     },
     {
       "word": "CEO",
@@ -271,13 +271,13 @@
     },
     {
       "word": "RECORD",
-      "count": 26,
+      "count": 25,
       "category": null
     },
     {
-      "word": "SOLANA",
-      "count": 25,
-      "category": null
+      "word": "SEC",
+      "count": 24,
+      "category": "規制"
     },
     {
       "word": "BINANCE",
@@ -285,9 +285,9 @@
       "category": null
     },
     {
-      "word": "ETF",
+      "word": "SOLANA",
       "count": 24,
-      "category": "ETF"
+      "category": null
     },
     {
       "word": "MARKET",
@@ -295,7 +295,7 @@
       "category": "相場"
     },
     {
-      "word": "STABLECOIN",
+      "word": "LAUNCHES",
       "count": 23,
       "category": null
     },
@@ -305,9 +305,9 @@
       "category": null
     },
     {
-      "word": "SEC",
+      "word": "ETF",
       "count": 23,
-      "category": "規制"
+      "category": "ETF"
     },
     {
       "word": "REPORTS",
@@ -315,22 +315,22 @@
       "category": null
     },
     {
-      "word": "LAUNCHES",
+      "word": "SENATE",
       "count": 22,
       "category": null
     },
     {
-      "word": "SENATE",
-      "count": 21,
+      "word": "STABLECOIN",
+      "count": 22,
       "category": null
+    },
+    {
+      "word": "SECURITY",
+      "count": 20,
+      "category": "セキュリティ"
     },
     {
       "word": "ADDS",
-      "count": 20,
-      "category": null
-    },
-    {
-      "word": "ETFS",
       "count": 20,
       "category": null
     }
