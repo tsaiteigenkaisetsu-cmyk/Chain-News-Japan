@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T12:50:38.271Z",
+  "updated_at": "2026-12-17T12:59:57.114Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 98,
+      "news_count_24h": 99,
       "hype_score": 9,
       "buzz_rank": 1
     },
@@ -25,7 +25,7 @@
       "symbol": "XRP",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 13,
+      "news_count_24h": 12,
       "hype_score": 8,
       "buzz_rank": 5
     },
@@ -52,7 +52,7 @@
       "symbol": "ADA",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 6,
+      "news_count_24h": 5,
       "hype_score": 0,
       "buzz_rank": 7
     },
@@ -97,9 +97,9 @@
       "symbol": "UNI",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 5,
+      "news_count_24h": 4,
       "hype_score": 0,
-      "buzz_rank": 8
+      "buzz_rank": 9
     },
     {
       "coin_id": "litecoin",
@@ -115,7 +115,7 @@
       "symbol": "NEAR",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 10,
+      "news_count_24h": 11,
       "hype_score": 0,
       "buzz_rank": 6
     },
@@ -133,7 +133,7 @@
       "symbol": "BNB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 15,
+      "news_count_24h": 16,
       "hype_score": 0,
       "buzz_rank": 4
     },
@@ -144,7 +144,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 5,
       "hype_score": 0,
-      "buzz_rank": 9
+      "buzz_rank": 8
     },
     {
       "coin_id": "tether",
@@ -265,6 +265,11 @@
       "category": null
     },
     {
+      "word": "BINANCE",
+      "count": 26,
+      "category": null
+    },
+    {
       "word": "HIT",
       "count": 26,
       "category": null
@@ -291,23 +296,18 @@
     },
     {
       "word": "MARKET",
-      "count": 25,
+      "count": 24,
       "category": "相場"
-    },
-    {
-      "word": "BINANCE",
-      "count": 25,
-      "category": null
-    },
-    {
-      "word": "STABLECOIN",
-      "count": 22,
-      "category": null
     },
     {
       "word": "SEC",
       "count": 22,
       "category": "規制"
+    },
+    {
+      "word": "STABLECOIN",
+      "count": 21,
+      "category": null
     },
     {
       "word": "BELOW",
@@ -325,13 +325,13 @@
       "category": null
     },
     {
-      "word": "AGENTS",
-      "count": 20,
+      "word": "USERS",
+      "count": 19,
       "category": null
     },
     {
-      "word": "ADDS",
-      "count": 20,
+      "word": "REPORT",
+      "count": 19,
       "category": null
     }
   ],
