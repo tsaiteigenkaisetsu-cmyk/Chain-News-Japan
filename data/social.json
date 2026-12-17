@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:50:22.837Z",
+  "updated_at": "2026-12-17T17:00:10.949Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 97,
+      "news_count_24h": 98,
       "hype_score": 9,
       "buzz_rank": 1
     },
@@ -43,9 +43,9 @@
       "symbol": "DOGE",
       "reddit_posts_24h": 2,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 0,
+      "news_count_24h": 1,
       "hype_score": 200,
-      "buzz_rank": 15
+      "buzz_rank": 13
     },
     {
       "coin_id": "cardano",
@@ -108,7 +108,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 1,
       "hype_score": 100,
-      "buzz_rank": 13
+      "buzz_rank": 14
     },
     {
       "coin_id": "near",
@@ -126,14 +126,14 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 1,
       "hype_score": 0,
-      "buzz_rank": 14
+      "buzz_rank": 15
     },
     {
       "coin_id": "binancecoin",
       "symbol": "BNB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 19,
+      "news_count_24h": 20,
       "hype_score": 0,
       "buzz_rank": 4
     },
@@ -186,12 +186,17 @@
   "trend_words": [
     {
       "word": "QUANTUM",
-      "count": 79,
+      "count": 80,
       "category": null
     },
     {
       "word": "BILLION",
-      "count": 68,
+      "count": 67,
+      "category": null
+    },
+    {
+      "word": "NVIDIA",
+      "count": 60,
       "category": null
     },
     {
@@ -200,13 +205,8 @@
       "category": null
     },
     {
-      "word": "NVIDIA",
-      "count": 58,
-      "category": null
-    },
-    {
       "word": "ANTHROPIC",
-      "count": 53,
+      "count": 52,
       "category": null
     },
     {
@@ -216,12 +216,12 @@
     },
     {
       "word": "REPORTEDLY",
-      "count": 39,
+      "count": 40,
       "category": null
     },
     {
       "word": "CHIP",
-      "count": 38,
+      "count": 37,
       "category": null
     },
     {
@@ -231,6 +231,16 @@
     },
     {
       "word": "POST",
+      "count": 31,
+      "category": null
+    },
+    {
+      "word": "LUTNICK",
+      "count": 30,
+      "category": null
+    },
+    {
+      "word": "CEO",
       "count": 30,
       "category": null
     },
@@ -240,7 +250,7 @@
       "category": "価格"
     },
     {
-      "word": "CEO",
+      "word": "BINANCE",
       "count": 29,
       "category": null
     },
@@ -250,7 +260,7 @@
       "category": null
     },
     {
-      "word": "LUTNICK",
+      "word": "BANK",
       "count": 28,
       "category": null
     },
@@ -260,19 +270,14 @@
       "category": null
     },
     {
-      "word": "BINANCE",
-      "count": 28,
-      "category": null
-    },
-    {
       "word": "THAN",
       "count": 26,
       "category": null
     },
     {
-      "word": "BANK",
-      "count": 26,
-      "category": null
+      "word": "MARKET",
+      "count": 25,
+      "category": "相場"
     },
     {
       "word": "LAUNCHES",
@@ -285,11 +290,6 @@
       "category": null
     },
     {
-      "word": "MARKET",
-      "count": 24,
-      "category": "相場"
-    },
-    {
       "word": "ADDS",
       "count": 23,
       "category": null
@@ -300,13 +300,13 @@
       "category": null
     },
     {
-      "word": "HIT",
+      "word": "SOLANA",
       "count": 23,
       "category": null
     },
     {
-      "word": "SOLANA",
-      "count": 23,
+      "word": "SENATE",
+      "count": 22,
       "category": null
     },
     {
@@ -325,14 +325,14 @@
       "category": "規制"
     },
     {
-      "word": "UPGRADE",
-      "count": 21,
+      "word": "HIT",
+      "count": 22,
       "category": null
     },
     {
-      "word": "TRADING",
+      "word": "SECURITY",
       "count": 21,
-      "category": null
+      "category": "セキュリティ"
     }
   ],
   "stats": {
