@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T15:00:32.277Z",
+  "updated_at": "2026-12-17T15:13:53.163Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 103,
+      "news_count_24h": 100,
       "hype_score": 9,
       "buzz_rank": 1
     },
@@ -25,8 +25,8 @@
       "symbol": "XRP",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 12,
-      "hype_score": 8,
+      "news_count_24h": 11,
+      "hype_score": 9,
       "buzz_rank": 5
     },
     {
@@ -63,7 +63,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 4,
       "hype_score": 0,
-      "buzz_rank": 10
+      "buzz_rank": 9
     },
     {
       "coin_id": "shiba-inu",
@@ -133,7 +133,7 @@
       "symbol": "BNB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 17,
+      "news_count_24h": 16,
       "hype_score": 0,
       "buzz_rank": 4
     },
@@ -142,9 +142,9 @@
       "symbol": "TRX",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 5,
+      "news_count_24h": 4,
       "hype_score": 0,
-      "buzz_rank": 9
+      "buzz_rank": 10
     },
     {
       "coin_id": "tether",
@@ -191,12 +191,7 @@
     },
     {
       "word": "BILLION",
-      "count": 68,
-      "category": null
-    },
-    {
-      "word": "NVIDIA",
-      "count": 57,
+      "count": 67,
       "category": null
     },
     {
@@ -210,8 +205,13 @@
       "category": null
     },
     {
+      "word": "NVIDIA",
+      "count": 56,
+      "category": null
+    },
+    {
       "word": "MILLION",
-      "count": 52,
+      "count": 50,
       "category": null
     },
     {
@@ -236,17 +236,7 @@
     },
     {
       "word": "OPENAI",
-      "count": 31,
-      "category": null
-    },
-    {
-      "word": "POST",
       "count": 30,
-      "category": null
-    },
-    {
-      "word": "BANK",
-      "count": 29,
       "category": null
     },
     {
@@ -256,12 +246,22 @@
     },
     {
       "word": "CEO",
-      "count": 27,
+      "count": 28,
+      "category": null
+    },
+    {
+      "word": "POST",
+      "count": 28,
+      "category": null
+    },
+    {
+      "word": "BANK",
+      "count": 28,
       "category": null
     },
     {
       "word": "THAN",
-      "count": 26,
+      "count": 27,
       "category": null
     },
     {
@@ -270,14 +270,14 @@
       "category": null
     },
     {
-      "word": "RECORD",
+      "word": "SEC",
       "count": 25,
-      "category": null
+      "category": "規制"
     },
     {
-      "word": "SEC",
+      "word": "LAUNCHES",
       "count": 24,
-      "category": "規制"
+      "category": null
     },
     {
       "word": "BINANCE",
@@ -290,14 +290,14 @@
       "category": null
     },
     {
+      "word": "RECORD",
+      "count": 24,
+      "category": null
+    },
+    {
       "word": "MARKET",
       "count": 24,
       "category": "相場"
-    },
-    {
-      "word": "LAUNCHES",
-      "count": 23,
-      "category": null
     },
     {
       "word": "HIT",
@@ -321,7 +321,7 @@
     },
     {
       "word": "STABLECOIN",
-      "count": 22,
+      "count": 21,
       "category": null
     },
     {
@@ -330,7 +330,7 @@
       "category": "セキュリティ"
     },
     {
-      "word": "ADDS",
+      "word": "CHINA",
       "count": 20,
       "category": null
     }
