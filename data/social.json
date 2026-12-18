@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T16:30:18.850Z",
+  "updated_at": "2026-12-18T16:40:11.149Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 102,
+      "news_count_24h": 101,
       "hype_score": 9,
       "buzz_rank": 1
     },
@@ -36,7 +36,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 17,
       "hype_score": 18,
-      "buzz_rank": 3
+      "buzz_rank": 4
     },
     {
       "coin_id": "dogecoin",
@@ -115,9 +115,9 @@
       "symbol": "NEAR",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 17,
+      "news_count_24h": 18,
       "hype_score": 0,
-      "buzz_rank": 4
+      "buzz_rank": 3
     },
     {
       "coin_id": "matic-network",
@@ -186,17 +186,22 @@
   "trend_words": [
     {
       "word": "QUANTUM",
-      "count": 96,
+      "count": 97,
       "category": null
     },
     {
       "word": "NVIDIA",
-      "count": 63,
+      "count": 62,
       "category": null
     },
     {
       "word": "BILLION",
-      "count": 53,
+      "count": 52,
+      "category": null
+    },
+    {
+      "word": "POST",
+      "count": 48,
       "category": null
     },
     {
@@ -205,13 +210,8 @@
       "category": null
     },
     {
-      "word": "POST",
-      "count": 46,
-      "category": null
-    },
-    {
       "word": "DATA",
-      "count": 44,
+      "count": 45,
       "category": null
     },
     {
@@ -241,12 +241,12 @@
     },
     {
       "word": "STOCK",
-      "count": 31,
+      "count": 30,
       "category": null
     },
     {
       "word": "COINBASE",
-      "count": 28,
+      "count": 29,
       "category": null
     },
     {
@@ -265,11 +265,6 @@
       "category": "セキュリティ"
     },
     {
-      "word": "BINANCE",
-      "count": 25,
-      "category": null
-    },
-    {
       "word": "LAUNCHES",
       "count": 25,
       "category": null
@@ -277,6 +272,11 @@
     {
       "word": "SOLANA",
       "count": 25,
+      "category": null
+    },
+    {
+      "word": "UPGRADE",
+      "count": 24,
       "category": null
     },
     {
@@ -291,6 +291,11 @@
     },
     {
       "word": "REPORTS",
+      "count": 23,
+      "category": null
+    },
+    {
+      "word": "BINANCE",
       "count": 23,
       "category": null
     },
@@ -320,17 +325,12 @@
       "category": null
     },
     {
-      "word": "UPGRADE",
-      "count": 23,
-      "category": null
-    },
-    {
       "word": "CLAUDE",
       "count": 22,
       "category": null
     },
     {
-      "word": "STOCKS",
+      "word": "ADDS",
       "count": 21,
       "category": null
     }
