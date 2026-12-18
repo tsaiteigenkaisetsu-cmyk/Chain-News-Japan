@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T22:00:34.242Z",
+  "updated_at": "2026-12-18T22:11:18.851Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 93,
+      "news_count_24h": 94,
       "hype_score": 10,
       "buzz_rank": 1
     },
@@ -25,18 +25,18 @@
       "symbol": "XRP",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 6,
-      "hype_score": 17,
-      "buzz_rank": 6
+      "news_count_24h": 5,
+      "hype_score": 20,
+      "buzz_rank": 7
     },
     {
       "coin_id": "solana",
       "symbol": "SOL",
       "reddit_posts_24h": 3,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 10,
-      "hype_score": 30,
-      "buzz_rank": 4
+      "news_count_24h": 9,
+      "hype_score": 33,
+      "buzz_rank": 5
     },
     {
       "coin_id": "dogecoin",
@@ -90,7 +90,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 6,
       "hype_score": 0,
-      "buzz_rank": 7
+      "buzz_rank": 6
     },
     {
       "coin_id": "uniswap",
@@ -133,9 +133,9 @@
       "symbol": "BNB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 10,
+      "news_count_24h": 11,
       "hype_score": 0,
-      "buzz_rank": 5
+      "buzz_rank": 4
     },
     {
       "coin_id": "tron",
@@ -186,7 +186,7 @@
   "trend_words": [
     {
       "word": "QUANTUM",
-      "count": 106,
+      "count": 105,
       "category": null
     },
     {
@@ -206,7 +206,7 @@
     },
     {
       "word": "DATA",
-      "count": 47,
+      "count": 46,
       "category": null
     },
     {
@@ -216,7 +216,7 @@
     },
     {
       "word": "ANTHROPIC",
-      "count": 36,
+      "count": 37,
       "category": null
     },
     {
@@ -231,7 +231,7 @@
     },
     {
       "word": "CHIP",
-      "count": 33,
+      "count": 32,
       "category": null
     },
     {
@@ -241,18 +241,23 @@
     },
     {
       "word": "STOCK",
-      "count": 28,
+      "count": 27,
       "category": null
     },
     {
-      "word": "SECURITY",
-      "count": 27,
-      "category": "セキュリティ"
+      "word": "BINANCE",
+      "count": 26,
+      "category": null
     },
     {
       "word": "REPORTS",
       "count": 26,
       "category": null
+    },
+    {
+      "word": "SECURITY",
+      "count": 26,
+      "category": "セキュリティ"
     },
     {
       "word": "COINBASE",
@@ -270,14 +275,14 @@
       "category": null
     },
     {
-      "word": "BINANCE",
-      "count": 25,
-      "category": null
-    },
-    {
       "word": "SEC",
       "count": 24,
       "category": "規制"
+    },
+    {
+      "word": "CLAUDE",
+      "count": 23,
+      "category": null
     },
     {
       "word": "RECORD",
@@ -310,27 +315,22 @@
       "category": null
     },
     {
-      "word": "CLAUDE",
-      "count": 22,
-      "category": null
-    },
-    {
-      "word": "SOLANA",
-      "count": 22,
-      "category": null
-    },
-    {
-      "word": "CHINA",
-      "count": 22,
-      "category": null
-    },
-    {
       "word": "MARKET",
       "count": 21,
       "category": "相場"
     },
     {
+      "word": "SOLANA",
+      "count": 21,
+      "category": null
+    },
+    {
       "word": "THAN",
+      "count": 20,
+      "category": null
+    },
+    {
+      "word": "BANK",
       "count": 20,
       "category": null
     }
