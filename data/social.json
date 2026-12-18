@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:41:06.223Z",
+  "updated_at": "2026-12-18T07:50:27.951Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 100,
+      "news_count_24h": 99,
       "hype_score": 9,
       "buzz_rank": 1
     },
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 47,
+      "news_count_24h": 46,
       "hype_score": 0,
       "buzz_rank": 2
     },
@@ -186,7 +186,7 @@
   "trend_words": [
     {
       "word": "QUANTUM",
-      "count": 93,
+      "count": 92,
       "category": null
     },
     {
@@ -275,6 +275,11 @@
       "category": null
     },
     {
+      "word": "SECURITY",
+      "count": 26,
+      "category": "セキュリティ"
+    },
+    {
       "word": "CHINA",
       "count": 26,
       "category": null
@@ -298,11 +303,6 @@
       "word": "SOLANA",
       "count": 25,
       "category": null
-    },
-    {
-      "word": "SECURITY",
-      "count": 25,
-      "category": "セキュリティ"
     },
     {
       "word": "REPORTS",
@@ -330,9 +330,9 @@
       "category": null
     },
     {
-      "word": "MARKET",
-      "count": 22,
-      "category": "相場"
+      "word": "RISK",
+      "count": 21,
+      "category": null
     }
   ],
   "stats": {
