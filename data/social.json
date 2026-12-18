@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T15:00:24.361Z",
+  "updated_at": "2026-12-18T15:13:30.919Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,8 +7,8 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 105,
-      "hype_score": 9,
+      "news_count_24h": 106,
+      "hype_score": 8,
       "buzz_rank": 1
     },
     {
@@ -186,17 +186,22 @@
   "trend_words": [
     {
       "word": "QUANTUM",
-      "count": 96,
+      "count": 98,
       "category": null
     },
     {
       "word": "NVIDIA",
-      "count": 66,
+      "count": 67,
       "category": null
     },
     {
       "word": "BILLION",
-      "count": 59,
+      "count": 58,
+      "category": null
+    },
+    {
+      "word": "POST",
+      "count": 48,
       "category": null
     },
     {
@@ -207,11 +212,6 @@
     {
       "word": "DATA",
       "count": 47,
-      "category": null
-    },
-    {
-      "word": "POST",
-      "count": 46,
       "category": null
     },
     {
@@ -230,12 +230,12 @@
       "category": null
     },
     {
-      "word": "MICRON",
-      "count": 32,
+      "word": "REPORTEDLY",
+      "count": 33,
       "category": null
     },
     {
-      "word": "REPORTEDLY",
+      "word": "MICRON",
       "count": 32,
       "category": null
     },
@@ -265,9 +265,14 @@
       "category": null
     },
     {
-      "word": "OPENAI",
+      "word": "LAUNCHES",
       "count": 25,
       "category": null
+    },
+    {
+      "word": "SECURITY",
+      "count": 24,
+      "category": "セキュリティ"
     },
     {
       "word": "CHINA",
@@ -285,11 +290,6 @@
       "category": null
     },
     {
-      "word": "LAUNCHES",
-      "count": 24,
-      "category": null
-    },
-    {
       "word": "PLANS",
       "count": 24,
       "category": null
@@ -297,6 +297,21 @@
     {
       "word": "BINANCE",
       "count": 24,
+      "category": null
+    },
+    {
+      "word": "OPENAI",
+      "count": 24,
+      "category": null
+    },
+    {
+      "word": "REPORT",
+      "count": 23,
+      "category": null
+    },
+    {
+      "word": "SENATE",
+      "count": 23,
       "category": null
     },
     {
@@ -310,22 +325,7 @@
       "category": null
     },
     {
-      "word": "SECURITY",
-      "count": 23,
-      "category": "セキュリティ"
-    },
-    {
-      "word": "REPORT",
-      "count": 22,
-      "category": null
-    },
-    {
       "word": "CLAUDE",
-      "count": 22,
-      "category": null
-    },
-    {
-      "word": "SENATE",
       "count": 22,
       "category": null
     },
