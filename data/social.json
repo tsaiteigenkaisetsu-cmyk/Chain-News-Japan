@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T16:00:31.010Z",
+  "updated_at": "2026-12-18T16:14:50.187Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -25,9 +25,9 @@
       "symbol": "XRP",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 9,
-      "hype_score": 11,
-      "buzz_rank": 6
+      "news_count_24h": 7,
+      "hype_score": 14,
+      "buzz_rank": 7
     },
     {
       "coin_id": "solana",
@@ -52,9 +52,9 @@
       "symbol": "ADA",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 4,
+      "news_count_24h": 5,
       "hype_score": 0,
-      "buzz_rank": 10
+      "buzz_rank": 9
     },
     {
       "coin_id": "avalanche-2",
@@ -115,7 +115,7 @@
       "symbol": "NEAR",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 16,
+      "news_count_24h": 17,
       "hype_score": 0,
       "buzz_rank": 4
     },
@@ -135,7 +135,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 9,
       "hype_score": 0,
-      "buzz_rank": 7
+      "buzz_rank": 6
     },
     {
       "coin_id": "tron",
@@ -144,7 +144,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 5,
       "hype_score": 0,
-      "buzz_rank": 9
+      "buzz_rank": 10
     },
     {
       "coin_id": "tether",
@@ -186,22 +186,17 @@
   "trend_words": [
     {
       "word": "QUANTUM",
-      "count": 95,
+      "count": 96,
       "category": null
     },
     {
       "word": "NVIDIA",
-      "count": 65,
+      "count": 64,
       "category": null
     },
     {
       "word": "BILLION",
-      "count": 56,
-      "category": null
-    },
-    {
-      "word": "MILLION",
-      "count": 47,
+      "count": 55,
       "category": null
     },
     {
@@ -210,18 +205,28 @@
       "category": null
     },
     {
-      "word": "DATA",
+      "word": "MILLION",
       "count": 46,
       "category": null
     },
     {
+      "word": "DATA",
+      "count": 45,
+      "category": null
+    },
+    {
       "word": "ANTHROPIC",
-      "count": 42,
+      "count": 39,
       "category": null
     },
     {
       "word": "LUTNICK",
       "count": 37,
+      "category": null
+    },
+    {
+      "word": "REPORTEDLY",
+      "count": 33,
       "category": null
     },
     {
@@ -235,18 +240,13 @@
       "category": null
     },
     {
-      "word": "REPORTEDLY",
-      "count": 32,
-      "category": null
-    },
-    {
       "word": "STOCK",
       "count": 31,
       "category": null
     },
     {
       "word": "CEO",
-      "count": 29,
+      "count": 28,
       "category": null
     },
     {
@@ -255,27 +255,32 @@
       "category": "価格"
     },
     {
+      "word": "LAUNCHES",
+      "count": 27,
+      "category": null
+    },
+    {
       "word": "COINBASE",
       "count": 27,
       "category": null
     },
     {
-      "word": "LAUNCHES",
+      "word": "SOLANA",
       "count": 26,
       "category": null
     },
     {
+      "word": "BINANCE",
+      "count": 25,
+      "category": null
+    },
+    {
+      "word": "OPENAI",
+      "count": 24,
+      "category": null
+    },
+    {
       "word": "BANK",
-      "count": 25,
-      "category": null
-    },
-    {
-      "word": "SOLANA",
-      "count": 25,
-      "category": null
-    },
-    {
-      "word": "THAN",
       "count": 24,
       "category": null
     },
@@ -290,12 +295,12 @@
       "category": null
     },
     {
-      "word": "BINANCE",
-      "count": 24,
+      "word": "REPORTS",
+      "count": 23,
       "category": null
     },
     {
-      "word": "REPORTS",
+      "word": "THAN",
       "count": 23,
       "category": null
     },
@@ -320,19 +325,14 @@
       "category": null
     },
     {
-      "word": "OPENAI",
-      "count": 23,
-      "category": null
-    },
-    {
       "word": "CLAUDE",
       "count": 22,
       "category": null
     },
     {
-      "word": "ADDS",
+      "word": "MARKET",
       "count": 21,
-      "category": null
+      "category": "相場"
     }
   ],
   "stats": {
