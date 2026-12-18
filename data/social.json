@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T15:30:39.079Z",
+  "updated_at": "2026-12-18T15:40:25.430Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 105,
+      "news_count_24h": 104,
       "hype_score": 9,
       "buzz_rank": 1
     },
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 42,
+      "news_count_24h": 41,
       "hype_score": 0,
       "buzz_rank": 2
     },
@@ -25,9 +25,9 @@
       "symbol": "XRP",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 10,
-      "hype_score": 10,
-      "buzz_rank": 6
+      "news_count_24h": 9,
+      "hype_score": 11,
+      "buzz_rank": 7
     },
     {
       "coin_id": "solana",
@@ -36,7 +36,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 16,
       "hype_score": 19,
-      "buzz_rank": 4
+      "buzz_rank": 3
     },
     {
       "coin_id": "dogecoin",
@@ -90,7 +90,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 10,
       "hype_score": 0,
-      "buzz_rank": 7
+      "buzz_rank": 6
     },
     {
       "coin_id": "uniswap",
@@ -115,9 +115,9 @@
       "symbol": "NEAR",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 17,
+      "news_count_24h": 16,
       "hype_score": 0,
-      "buzz_rank": 3
+      "buzz_rank": 4
     },
     {
       "coin_id": "matic-network",
@@ -186,22 +186,17 @@
   "trend_words": [
     {
       "word": "QUANTUM",
-      "count": 96,
+      "count": 95,
       "category": null
     },
     {
       "word": "NVIDIA",
-      "count": 66,
+      "count": 65,
       "category": null
     },
     {
       "word": "BILLION",
-      "count": 57,
-      "category": null
-    },
-    {
-      "word": "POST",
-      "count": 46,
+      "count": 56,
       "category": null
     },
     {
@@ -215,6 +210,11 @@
       "category": null
     },
     {
+      "word": "POST",
+      "count": 45,
+      "category": null
+    },
+    {
       "word": "ANTHROPIC",
       "count": 41,
       "category": null
@@ -225,23 +225,23 @@
       "category": null
     },
     {
-      "word": "CHIP",
-      "count": 34,
-      "category": null
-    },
-    {
-      "word": "MICRON",
-      "count": 33,
-      "category": null
-    },
-    {
       "word": "REPORTEDLY",
       "count": 33,
       "category": null
     },
     {
+      "word": "CHIP",
+      "count": 33,
+      "category": null
+    },
+    {
+      "word": "MICRON",
+      "count": 32,
+      "category": null
+    },
+    {
       "word": "STOCK",
-      "count": 31,
+      "count": 30,
       "category": null
     },
     {
@@ -251,17 +251,12 @@
     },
     {
       "word": "PRICE",
-      "count": 29,
+      "count": 28,
       "category": "価格"
     },
     {
       "word": "COINBASE",
       "count": 26,
-      "category": null
-    },
-    {
-      "word": "THAN",
-      "count": 25,
       "category": null
     },
     {
@@ -272,6 +267,11 @@
     {
       "word": "SOLANA",
       "count": 25,
+      "category": null
+    },
+    {
+      "word": "THAN",
+      "count": 24,
       "category": null
     },
     {
@@ -290,17 +290,7 @@
       "category": null
     },
     {
-      "word": "PLANS",
-      "count": 24,
-      "category": null
-    },
-    {
       "word": "BINANCE",
-      "count": 24,
-      "category": null
-    },
-    {
-      "word": "OPENAI",
       "count": 24,
       "category": null
     },
@@ -315,13 +305,23 @@
       "category": null
     },
     {
-      "word": "REPORTS",
+      "word": "PLANS",
       "count": 23,
       "category": null
     },
     {
       "word": "UPGRADE",
       "count": 23,
+      "category": null
+    },
+    {
+      "word": "OPENAI",
+      "count": 23,
+      "category": null
+    },
+    {
+      "word": "REPORTS",
+      "count": 21,
       "category": null
     },
     {
