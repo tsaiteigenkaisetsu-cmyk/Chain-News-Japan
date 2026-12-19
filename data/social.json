@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T16:40:24.313Z",
+  "updated_at": "2026-12-19T16:51:00.825Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,8 +7,8 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 49,
-      "hype_score": 18,
+      "news_count_24h": 48,
+      "hype_score": 19,
       "buzz_rank": 1
     },
     {
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 21,
+      "news_count_24h": 19,
       "hype_score": 0,
       "buzz_rank": 2
     },
@@ -25,9 +25,9 @@
       "symbol": "XRP",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 6,
-      "hype_score": 17,
-      "buzz_rank": 4
+      "news_count_24h": 5,
+      "hype_score": 20,
+      "buzz_rank": 5
     },
     {
       "coin_id": "solana",
@@ -36,7 +36,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 6,
       "hype_score": 50,
-      "buzz_rank": 5
+      "buzz_rank": 4
     },
     {
       "coin_id": "dogecoin",
@@ -186,7 +186,7 @@
   "trend_words": [
     {
       "word": "QUANTUM",
-      "count": 72,
+      "count": 71,
       "category": null
     },
     {
@@ -201,7 +201,7 @@
     },
     {
       "word": "POST",
-      "count": 41,
+      "count": 40,
       "category": null
     },
     {
@@ -210,13 +210,13 @@
       "category": null
     },
     {
-      "word": "NVIDIA",
-      "count": 35,
+      "word": "ANTHROPIC",
+      "count": 34,
       "category": null
     },
     {
-      "word": "ANTHROPIC",
-      "count": 34,
+      "word": "NVIDIA",
+      "count": 33,
       "category": null
     },
     {
@@ -240,12 +240,12 @@
       "category": "相場"
     },
     {
-      "word": "CLAUDE",
-      "count": 22,
+      "word": "TOKENIZED",
+      "count": 21,
       "category": null
     },
     {
-      "word": "TOKENIZED",
+      "word": "CLAUDE",
       "count": 21,
       "category": null
     },
@@ -256,7 +256,7 @@
     },
     {
       "word": "REPORTEDLY",
-      "count": 20,
+      "count": 19,
       "category": null
     },
     {
@@ -278,11 +278,6 @@
       "word": "CHIP",
       "count": 17,
       "category": null
-    },
-    {
-      "word": "SECURITY",
-      "count": 16,
-      "category": "セキュリティ"
     },
     {
       "word": "TOKEN",
@@ -315,9 +310,9 @@
       "category": null
     },
     {
-      "word": "UPGRADE",
+      "word": "SECURITY",
       "count": 15,
-      "category": null
+      "category": "セキュリティ"
     },
     {
       "word": "BLOCK",
@@ -325,12 +320,17 @@
       "category": null
     },
     {
-      "word": "CEO",
-      "count": 15,
+      "word": "SOLANA",
+      "count": 14,
       "category": null
     },
     {
-      "word": "SOLANA",
+      "word": "TARGET",
+      "count": 14,
+      "category": null
+    },
+    {
+      "word": "UPGRADE",
       "count": 14,
       "category": null
     }
