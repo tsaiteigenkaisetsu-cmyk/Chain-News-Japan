@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T14:30:38.034Z",
+  "updated_at": "2026-12-19T14:40:19.232Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 51,
+      "news_count_24h": 49,
       "hype_score": 18,
       "buzz_rank": 1
     },
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 25,
+      "news_count_24h": 26,
       "hype_score": 0,
       "buzz_rank": 2
     },
@@ -25,9 +25,9 @@
       "symbol": "XRP",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 4,
-      "hype_score": 25,
-      "buzz_rank": 7
+      "news_count_24h": 5,
+      "hype_score": 20,
+      "buzz_rank": 6
     },
     {
       "coin_id": "solana",
@@ -43,8 +43,8 @@
       "symbol": "DOGE",
       "reddit_posts_24h": 2,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 1,
-      "hype_score": 200,
+      "news_count_24h": 2,
+      "hype_score": 100,
       "buzz_rank": 10
     },
     {
@@ -70,9 +70,9 @@
       "symbol": "SHIB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 3,
+      "news_count_24h": 4,
       "hype_score": 0,
-      "buzz_rank": 9
+      "buzz_rank": 7
     },
     {
       "coin_id": "polkadot",
@@ -88,9 +88,9 @@
       "symbol": "LINK",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 5,
+      "news_count_24h": 4,
       "hype_score": 0,
-      "buzz_rank": 6
+      "buzz_rank": 8
     },
     {
       "coin_id": "uniswap",
@@ -99,7 +99,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 4,
       "hype_score": 0,
-      "buzz_rank": 8
+      "buzz_rank": 9
     },
     {
       "coin_id": "litecoin",
@@ -191,12 +191,12 @@
     },
     {
       "word": "NVIDIA",
-      "count": 47,
+      "count": 45,
       "category": null
     },
     {
       "word": "BILLION",
-      "count": 45,
+      "count": 44,
       "category": null
     },
     {
@@ -215,18 +215,18 @@
       "category": null
     },
     {
-      "word": "LUTNICK",
-      "count": 32,
-      "category": null
-    },
-    {
       "word": "ANTHROPIC",
       "count": 31,
       "category": null
     },
     {
-      "word": "MICRON",
+      "word": "LUTNICK",
       "count": 30,
+      "category": null
+    },
+    {
+      "word": "MICRON",
+      "count": 29,
       "category": null
     },
     {
@@ -245,14 +245,19 @@
       "category": null
     },
     {
+      "word": "PRICE",
+      "count": 22,
+      "category": "価格"
+    },
+    {
       "word": "REPORTEDLY",
-      "count": 23,
+      "count": 22,
       "category": null
     },
     {
-      "word": "PRICE",
+      "word": "COINBASE",
       "count": 21,
-      "category": "価格"
+      "category": null
     },
     {
       "word": "CHIP",
@@ -260,9 +265,9 @@
       "category": null
     },
     {
-      "word": "COINBASE",
-      "count": 20,
-      "category": null
+      "word": "MARKET",
+      "count": 19,
+      "category": "相場"
     },
     {
       "word": "SECURITY",
@@ -270,19 +275,14 @@
       "category": "セキュリティ"
     },
     {
-      "word": "PLANS",
-      "count": 19,
-      "category": null
-    },
-    {
       "word": "SEC",
       "count": 18,
       "category": "規制"
     },
     {
-      "word": "MARKET",
+      "word": "PLANS",
       "count": 18,
-      "category": "相場"
+      "category": null
     },
     {
       "word": "CEO",
@@ -291,7 +291,7 @@
     },
     {
       "word": "OPENAI",
-      "count": 18,
+      "count": 17,
       "category": null
     },
     {
@@ -305,17 +305,17 @@
       "category": null
     },
     {
-      "word": "LAUNCHES",
-      "count": 17,
-      "category": null
-    },
-    {
       "word": "APP",
       "count": 17,
       "category": null
     },
     {
       "word": "BINANCE",
+      "count": 16,
+      "category": null
+    },
+    {
+      "word": "LAUNCHES",
       "count": 16,
       "category": null
     },
