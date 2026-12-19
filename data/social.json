@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T04:00:22.548Z",
+  "updated_at": "2026-12-19T04:15:11.682Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,8 +7,8 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 94,
-      "hype_score": 10,
+      "news_count_24h": 95,
+      "hype_score": 9,
       "buzz_rank": 1
     },
     {
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 34,
+      "news_count_24h": 35,
       "hype_score": 0,
       "buzz_rank": 2
     },
@@ -270,6 +270,11 @@
       "category": "セキュリティ"
     },
     {
+      "word": "SEC",
+      "count": 23,
+      "category": "規制"
+    },
+    {
       "word": "CLAUDE",
       "count": 23,
       "category": null
@@ -283,11 +288,6 @@
       "word": "COINBASE",
       "count": 23,
       "category": null
-    },
-    {
-      "word": "SEC",
-      "count": 22,
-      "category": "規制"
     },
     {
       "word": "MARKET",
@@ -320,11 +320,6 @@
       "category": null
     },
     {
-      "word": "SENATE",
-      "count": 19,
-      "category": null
-    },
-    {
       "word": "LAUNCHES",
       "count": 19,
       "category": null
@@ -332,6 +327,11 @@
     {
       "word": "RATES",
       "count": 19,
+      "category": null
+    },
+    {
+      "word": "SENATE",
+      "count": 18,
       "category": null
     }
   ],
