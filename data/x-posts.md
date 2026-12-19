@@ -1,7 +1,7 @@
 # X 投稿下書き
 
-- 生成時刻: 2026/12/19 08:39 JST
-- ソーシャル更新: 2026/12/19 08:30 JST
+- 生成時刻: 2026/12/19 12:37 JST
+- ソーシャル更新: 2026/12/19 12:30 JST
 - 総ニュース件数: 2000件
 - Reddit モード: cached
 
@@ -12,8 +12,8 @@
 ```text
 【朝の注目通貨】
 直近24時間で特に注目が集まっている通貨をまとめました。
-1位 BTC ニュース93件 / SNS0
-2位 ETH ニュース34件 / SNS0
+1位 BTC ニュース94件 / SNS0
+2位 ETH ニュース35件 / SNS0
 3位 NEAR ニュース13件 / SNS0
 
 総収集件数は 2000件。サイトは10分ごとに更新しています。
@@ -24,14 +24,14 @@ https://chain-news-japan-webappjp.vercel.app
 
 ## 昼
 
-文字数目安: 156
+文字数目安: 159
 
 ```text
 【昼の市場テーマ】
-いま強いテーマは QUANTUM / NVIDIA / POST。
+いま強いテーマは QUANTUM / NVIDIA / BILLION。
 注目通貨は BTC / ETH / NEAR。
 
-現時点では BTC が先頭で、ニュース93件 / SNS0です。
+現時点では BTC が先頭で、ニュース94件 / SNS0です。
 https://chain-news-japan-webappjp.vercel.app
 #仮想通貨ニュース
 ```
