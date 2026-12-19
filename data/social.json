@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T17:20:42.825Z",
+  "updated_at": "2026-12-19T17:30:21.032Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -34,8 +34,8 @@
       "symbol": "SOL",
       "reddit_posts_24h": 3,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 6,
-      "hype_score": 50,
+      "news_count_24h": 8,
+      "hype_score": 38,
       "buzz_rank": 4
     },
     {
@@ -45,7 +45,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 2,
       "hype_score": 100,
-      "buzz_rank": 9
+      "buzz_rank": 10
     },
     {
       "coin_id": "cardano",
@@ -54,7 +54,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 2,
       "hype_score": 0,
-      "buzz_rank": 10
+      "buzz_rank": 11
     },
     {
       "coin_id": "avalanche-2",
@@ -70,9 +70,9 @@
       "symbol": "SHIB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 2,
+      "news_count_24h": 3,
       "hype_score": 0,
-      "buzz_rank": 11
+      "buzz_rank": 9
     },
     {
       "coin_id": "polkadot",
@@ -133,7 +133,7 @@
       "symbol": "BNB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 8,
+      "news_count_24h": 9,
       "hype_score": 0,
       "buzz_rank": 3
     },
@@ -201,17 +201,17 @@
     },
     {
       "word": "POST",
-      "count": 38,
+      "count": 40,
       "category": null
     },
     {
       "word": "DATA",
-      "count": 36,
+      "count": 35,
       "category": null
     },
     {
       "word": "ANTHROPIC",
-      "count": 34,
+      "count": 31,
       "category": null
     },
     {
@@ -230,22 +230,22 @@
       "category": null
     },
     {
+      "word": "MARKET",
+      "count": 24,
+      "category": "相場"
+    },
+    {
       "word": "REPORTS",
       "count": 24,
       "category": null
     },
     {
-      "word": "MARKET",
-      "count": 23,
-      "category": "相場"
-    },
-    {
-      "word": "CLAUDE",
+      "word": "TOKENIZED",
       "count": 21,
       "category": null
     },
     {
-      "word": "TOKENIZED",
+      "word": "STOCK",
       "count": 20,
       "category": null
     },
@@ -255,13 +255,13 @@
       "category": "価格"
     },
     {
-      "word": "REPORTEDLY",
+      "word": "CLAUDE",
       "count": 19,
       "category": null
     },
     {
-      "word": "STOCK",
-      "count": 19,
+      "word": "REPORTEDLY",
+      "count": 18,
       "category": null
     },
     {
@@ -287,6 +287,16 @@
     {
       "word": "APP",
       "count": 16,
+      "category": null
+    },
+    {
+      "word": "CEO",
+      "count": 15,
+      "category": null
+    },
+    {
+      "word": "SOLANA",
+      "count": 15,
       "category": null
     },
     {
@@ -321,16 +331,6 @@
     },
     {
       "word": "STABLECOIN",
-      "count": 14,
-      "category": null
-    },
-    {
-      "word": "CEO",
-      "count": 14,
-      "category": null
-    },
-    {
-      "word": "CHIP",
       "count": 14,
       "category": null
     }
