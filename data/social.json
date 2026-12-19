@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T17:40:06.092Z",
+  "updated_at": "2026-12-19T17:50:25.987Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,8 +7,8 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 42,
-      "hype_score": 21,
+      "news_count_24h": 40,
+      "hype_score": 23,
       "buzz_rank": 1
     },
     {
@@ -211,22 +211,17 @@
     },
     {
       "word": "ANTHROPIC",
-      "count": 31,
+      "count": 30,
       "category": null
     },
     {
       "word": "NVIDIA",
-      "count": 31,
+      "count": 30,
       "category": null
     },
     {
       "word": "MICRON",
       "count": 29,
-      "category": null
-    },
-    {
-      "word": "COINBASE",
-      "count": 25,
       "category": null
     },
     {
@@ -240,19 +235,24 @@
       "category": null
     },
     {
-      "word": "TOKENIZED",
-      "count": 21,
+      "word": "COINBASE",
+      "count": 24,
       "category": null
     },
     {
-      "word": "STOCK",
-      "count": 20,
+      "word": "TOKENIZED",
+      "count": 21,
       "category": null
     },
     {
       "word": "PRICE",
       "count": 20,
       "category": "価格"
+    },
+    {
+      "word": "STOCK",
+      "count": 19,
+      "category": null
     },
     {
       "word": "CLAUDE",
@@ -275,11 +275,6 @@
       "category": "規制"
     },
     {
-      "word": "PLANS",
-      "count": 16,
-      "category": null
-    },
-    {
       "word": "APP",
       "count": 16,
       "category": null
@@ -295,11 +290,6 @@
       "category": null
     },
     {
-      "word": "TOKEN",
-      "count": 15,
-      "category": null
-    },
-    {
       "word": "OPENAI",
       "count": 15,
       "category": null
@@ -310,12 +300,17 @@
       "category": null
     },
     {
-      "word": "SECURITY",
-      "count": 14,
-      "category": "セキュリティ"
+      "word": "PLANS",
+      "count": 15,
+      "category": null
     },
     {
       "word": "UPGRADE",
+      "count": 14,
+      "category": null
+    },
+    {
+      "word": "TOKEN",
       "count": 14,
       "category": null
     },
@@ -333,6 +328,11 @@
       "word": "DEVELOPERS",
       "count": 14,
       "category": null
+    },
+    {
+      "word": "SECURITY",
+      "count": 13,
+      "category": "セキュリティ"
     }
   ],
   "stats": {
