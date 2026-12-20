@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T07:00:30.153Z",
+  "updated_at": "2026-12-20T07:14:42.474Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -25,18 +25,18 @@
       "symbol": "XRP",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 6,
-      "hype_score": 17,
-      "buzz_rank": 4
+      "news_count_24h": 7,
+      "hype_score": 14,
+      "buzz_rank": 3
     },
     {
       "coin_id": "solana",
       "symbol": "SOL",
       "reddit_posts_24h": 3,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 7,
-      "hype_score": 43,
-      "buzz_rank": 3
+      "news_count_24h": 6,
+      "hype_score": 50,
+      "buzz_rank": 4
     },
     {
       "coin_id": "dogecoin",
@@ -133,7 +133,7 @@
       "symbol": "BNB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 4,
+      "news_count_24h": 5,
       "hype_score": 0,
       "buzz_rank": 5
     },
@@ -230,18 +230,23 @@
       "category": null
     },
     {
+      "word": "PRICE",
+      "count": 17,
+      "category": "価格"
+    },
+    {
       "word": "STOCK",
       "count": 16,
       "category": null
     },
     {
-      "word": "PRICE",
-      "count": 16,
-      "category": "価格"
-    },
-    {
       "word": "NVIDIA",
       "count": 15,
+      "category": null
+    },
+    {
+      "word": "OPENAI",
+      "count": 13,
       "category": null
     },
     {
@@ -260,7 +265,7 @@
       "category": null
     },
     {
-      "word": "OPENAI",
+      "word": "BINANCE",
       "count": 12,
       "category": null
     },
@@ -290,7 +295,7 @@
       "category": null
     },
     {
-      "word": "BINANCE",
+      "word": "TARGET",
       "count": 11,
       "category": null
     },
@@ -323,11 +328,6 @@
       "word": "SECURITY",
       "count": 10,
       "category": "セキュリティ"
-    },
-    {
-      "word": "TARGET",
-      "count": 10,
-      "category": null
     },
     {
       "word": "CLAUDE",
