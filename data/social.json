@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T11:12:16.651Z",
+  "updated_at": "2026-12-20T11:21:13.224Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,8 +7,8 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 27,
-      "hype_score": 33,
+      "news_count_24h": 28,
+      "hype_score": 32,
       "buzz_rank": 1
     },
     {
@@ -16,9 +16,9 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 6,
+      "news_count_24h": 5,
       "hype_score": 0,
-      "buzz_rank": 3
+      "buzz_rank": 4
     },
     {
       "coin_id": "ripple",
@@ -36,16 +36,16 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 6,
       "hype_score": 50,
-      "buzz_rank": 4
+      "buzz_rank": 3
     },
     {
       "coin_id": "dogecoin",
       "symbol": "DOGE",
       "reddit_posts_24h": 2,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 1,
+      "news_count_24h": 0,
       "hype_score": 200,
-      "buzz_rank": 10
+      "buzz_rank": 11
     },
     {
       "coin_id": "cardano",
@@ -108,7 +108,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 1,
       "hype_score": 100,
-      "buzz_rank": 11
+      "buzz_rank": 10
     },
     {
       "coin_id": "near",
@@ -186,12 +186,12 @@
   "trend_words": [
     {
       "word": "QUANTUM",
-      "count": 48,
+      "count": 47,
       "category": null
     },
     {
       "word": "MILLION",
-      "count": 37,
+      "count": 39,
       "category": null
     },
     {
@@ -250,24 +250,19 @@
       "category": null
     },
     {
-      "word": "SOLANA",
+      "word": "RECORD",
       "count": 13,
       "category": null
     },
     {
-      "word": "RECORD",
-      "count": 13,
+      "word": "SOLANA",
+      "count": 12,
       "category": null
     },
     {
       "word": "GOOGLE",
       "count": 12,
       "category": null
-    },
-    {
-      "word": "SEC",
-      "count": 12,
-      "category": "規制"
     },
     {
       "word": "GEMINI",
@@ -288,6 +283,11 @@
       "word": "REPORTEDLY",
       "count": 11,
       "category": null
+    },
+    {
+      "word": "SEC",
+      "count": 11,
+      "category": "規制"
     },
     {
       "word": "SECURITY",
@@ -330,9 +330,9 @@
       "category": null
     },
     {
-      "word": "CEO",
+      "word": "ETF",
       "count": 8,
-      "category": null
+      "category": "ETF"
     }
   ],
   "stats": {
