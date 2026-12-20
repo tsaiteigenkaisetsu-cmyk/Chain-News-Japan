@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T22:16:20.383Z",
+  "updated_at": "2026-12-20T22:23:32.497Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,8 +7,8 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 25,
-      "hype_score": 36,
+      "news_count_24h": 26,
+      "hype_score": 35,
       "buzz_rank": 1
     },
     {
@@ -25,8 +25,8 @@
       "symbol": "XRP",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 8,
-      "hype_score": 13,
+      "news_count_24h": 9,
+      "hype_score": 11,
       "buzz_rank": 2
     },
     {
@@ -186,12 +186,17 @@
   "trend_words": [
     {
       "word": "QUANTUM",
-      "count": 24,
+      "count": 25,
       "category": null
     },
     {
       "word": "MILLION",
       "count": 19,
+      "category": null
+    },
+    {
+      "word": "POST",
+      "count": 14,
       "category": null
     },
     {
@@ -205,8 +210,8 @@
       "category": null
     },
     {
-      "word": "POST",
-      "count": 12,
+      "word": "DATA",
+      "count": 10,
       "category": null
     },
     {
@@ -220,8 +225,8 @@
       "category": null
     },
     {
-      "word": "DATA",
-      "count": 9,
+      "word": "STOCK",
+      "count": 8,
       "category": null
     },
     {
@@ -260,11 +265,6 @@
       "category": "価格"
     },
     {
-      "word": "STOCK",
-      "count": 7,
-      "category": null
-    },
-    {
       "word": "SOLANA",
       "count": 7,
       "category": null
@@ -273,6 +273,16 @@
       "word": "TERMINAL",
       "count": 7,
       "category": null
+    },
+    {
+      "word": "SEC",
+      "count": 6,
+      "category": "規制"
+    },
+    {
+      "word": "EXCHANGE",
+      "count": 6,
+      "category": "取引所"
     },
     {
       "word": "TRUMP",
@@ -300,16 +310,6 @@
       "category": null
     },
     {
-      "word": "EXCHANGE",
-      "count": 5,
-      "category": "取引所"
-    },
-    {
-      "word": "SEC",
-      "count": 5,
-      "category": "規制"
-    },
-    {
       "word": "WARNING",
       "count": 5,
       "category": null
@@ -320,17 +320,17 @@
       "category": null
     },
     {
+      "word": "UPGRADE",
+      "count": 4,
+      "category": null
+    },
+    {
       "word": "FOUNDER",
       "count": 4,
       "category": null
     },
     {
       "word": "CHRISTMAS",
-      "count": 4,
-      "category": null
-    },
-    {
-      "word": "INVESTORS",
       "count": 4,
       "category": null
     }
