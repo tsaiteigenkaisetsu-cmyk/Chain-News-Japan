@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T12:19:46.834Z",
+  "updated_at": "2026-12-21T12:35:44.455Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 44,
+      "news_count_24h": 46,
       "hype_score": 20,
       "buzz_rank": 1
     },
@@ -36,7 +36,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 6,
       "hype_score": 50,
-      "buzz_rank": 4
+      "buzz_rank": 5
     },
     {
       "coin_id": "dogecoin",
@@ -52,9 +52,9 @@
       "symbol": "ADA",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 5,
+      "news_count_24h": 7,
       "hype_score": 0,
-      "buzz_rank": 6
+      "buzz_rank": 4
     },
     {
       "coin_id": "avalanche-2",
@@ -70,7 +70,7 @@
       "symbol": "SHIB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 2,
+      "news_count_24h": 3,
       "hype_score": 0,
       "buzz_rank": 8
     },
@@ -135,7 +135,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 6,
       "hype_score": 0,
-      "buzz_rank": 5
+      "buzz_rank": 6
     },
     {
       "coin_id": "tron",
@@ -186,22 +186,22 @@
   "trend_words": [
     {
       "word": "QUANTUM",
-      "count": 27,
+      "count": 28,
       "category": null
     },
     {
       "word": "MILLION",
-      "count": 23,
-      "category": null
-    },
-    {
-      "word": "OPENAI",
-      "count": 13,
+      "count": 24,
       "category": null
     },
     {
       "word": "POST",
       "count": 13,
+      "category": null
+    },
+    {
+      "word": "OPENAI",
+      "count": 12,
       "category": null
     },
     {
@@ -232,6 +232,11 @@
     {
       "word": "DAYS",
       "count": 10,
+      "category": null
+    },
+    {
+      "word": "MOVE",
+      "count": 9,
       "category": null
     },
     {
@@ -270,6 +275,16 @@
       "category": null
     },
     {
+      "word": "SHIBA",
+      "count": 7,
+      "category": null
+    },
+    {
+      "word": "INU",
+      "count": 7,
+      "category": null
+    },
+    {
       "word": "CFTC",
       "count": 7,
       "category": null
@@ -285,22 +300,27 @@
       "category": null
     },
     {
-      "word": "DATA",
-      "count": 7,
-      "category": null
-    },
-    {
       "word": "TOKENIZED",
       "count": 7,
       "category": null
     },
     {
-      "word": "ONDO",
+      "word": "HIS",
       "count": 6,
       "category": null
     },
     {
-      "word": "MOVE",
+      "word": "KOREAN",
+      "count": 6,
+      "category": null
+    },
+    {
+      "word": "STABLECOIN",
+      "count": 6,
+      "category": null
+    },
+    {
+      "word": "ONDO",
       "count": 6,
       "category": null
     },
@@ -312,26 +332,6 @@
     {
       "word": "CONFIRMS",
       "count": 6,
-      "category": null
-    },
-    {
-      "word": "ETF",
-      "count": 6,
-      "category": "ETF"
-    },
-    {
-      "word": "SHIBA",
-      "count": 6,
-      "category": null
-    },
-    {
-      "word": "INU",
-      "count": 6,
-      "category": null
-    },
-    {
-      "word": "UPGRADE",
-      "count": 5,
       "category": null
     }
   ],
