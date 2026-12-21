@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T13:40:20.150Z",
+  "updated_at": "2026-12-21T13:50:12.659Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 53,
+      "news_count_24h": 54,
       "hype_score": 17,
       "buzz_rank": 1
     },
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 12,
+      "news_count_24h": 13,
       "hype_score": 0,
       "buzz_rank": 2
     },
@@ -186,7 +186,7 @@
   "trend_words": [
     {
       "word": "QUANTUM",
-      "count": 31,
+      "count": 32,
       "category": null
     },
     {
@@ -205,6 +205,11 @@
       "category": null
     },
     {
+      "word": "MOVE",
+      "count": 11,
+      "category": null
+    },
+    {
       "word": "BILLION",
       "count": 11,
       "category": null
@@ -212,11 +217,6 @@
     {
       "word": "COINBASE",
       "count": 11,
-      "category": null
-    },
-    {
-      "word": "MOVE",
-      "count": 10,
       "category": null
     },
     {
@@ -290,6 +290,16 @@
       "category": null
     },
     {
+      "word": "SATOSHI",
+      "count": 7,
+      "category": null
+    },
+    {
+      "word": "STOCK",
+      "count": 7,
+      "category": null
+    },
+    {
       "word": "HIS",
       "count": 7,
       "category": null
@@ -323,16 +333,6 @@
       "word": "TOKENIZED",
       "count": 7,
       "category": null
-    },
-    {
-      "word": "WALLET",
-      "count": 6,
-      "category": null
-    },
-    {
-      "word": "EXCHANGE",
-      "count": 6,
-      "category": "取引所"
     }
   ],
   "stats": {
