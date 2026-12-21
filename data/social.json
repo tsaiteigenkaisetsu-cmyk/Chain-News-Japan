@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T02:19:49.093Z",
+  "updated_at": "2026-12-21T02:33:21.104Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,8 +7,8 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 32,
-      "hype_score": 28,
+      "news_count_24h": 31,
+      "hype_score": 29,
       "buzz_rank": 1
     },
     {
@@ -63,7 +63,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 0,
       "hype_score": 0,
-      "buzz_rank": 11
+      "buzz_rank": 12
     },
     {
       "coin_id": "shiba-inu",
@@ -81,7 +81,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 0,
       "hype_score": 300,
-      "buzz_rank": 12
+      "buzz_rank": 13
     },
     {
       "coin_id": "chainlink",
@@ -90,7 +90,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 0,
       "hype_score": 0,
-      "buzz_rank": 13
+      "buzz_rank": 14
     },
     {
       "coin_id": "uniswap",
@@ -99,7 +99,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 0,
       "hype_score": 0,
-      "buzz_rank": 14
+      "buzz_rank": 15
     },
     {
       "coin_id": "litecoin",
@@ -126,7 +126,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 0,
       "hype_score": 0,
-      "buzz_rank": 15
+      "buzz_rank": 16
     },
     {
       "coin_id": "binancecoin",
@@ -142,9 +142,9 @@
       "symbol": "TRX",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 0,
+      "news_count_24h": 1,
       "hype_score": 0,
-      "buzz_rank": 16
+      "buzz_rank": 11
     },
     {
       "coin_id": "tether",
@@ -305,6 +305,16 @@
       "category": null
     },
     {
+      "word": "FALL",
+      "count": 4,
+      "category": null
+    },
+    {
+      "word": "BILL",
+      "count": 4,
+      "category": null
+    },
+    {
       "word": "CEO",
       "count": 4,
       "category": null
@@ -321,16 +331,6 @@
     },
     {
       "word": "WALLET",
-      "count": 4,
-      "category": null
-    },
-    {
-      "word": "DECEMBER",
-      "count": 4,
-      "category": null
-    },
-    {
-      "word": "STOCK",
       "count": 4,
       "category": null
     }
