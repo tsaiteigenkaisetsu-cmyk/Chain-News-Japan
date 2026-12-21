@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T16:40:43.879Z",
+  "updated_at": "2026-12-21T16:50:15.623Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 20,
+      "news_count_24h": 22,
       "hype_score": 0,
       "buzz_rank": 2
     },
@@ -25,8 +25,8 @@
       "symbol": "XRP",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 10,
-      "hype_score": 10,
+      "news_count_24h": 11,
+      "hype_score": 9,
       "buzz_rank": 3
     },
     {
@@ -200,14 +200,14 @@
       "category": null
     },
     {
+      "word": "PRICE",
+      "count": 13,
+      "category": "価格"
+    },
+    {
       "word": "POST",
       "count": 13,
       "category": null
-    },
-    {
-      "word": "PRICE",
-      "count": 12,
-      "category": "価格"
     },
     {
       "word": "COINBASE",
@@ -222,6 +222,16 @@
     {
       "word": "MOVE",
       "count": 11,
+      "category": null
+    },
+    {
+      "word": "BUYING",
+      "count": 10,
+      "category": null
+    },
+    {
+      "word": "BILLION",
+      "count": 10,
       "category": null
     },
     {
@@ -245,12 +255,7 @@
       "category": null
     },
     {
-      "word": "BUYING",
-      "count": 8,
-      "category": null
-    },
-    {
-      "word": "BILLION",
+      "word": "STOCK",
       "count": 8,
       "category": null
     },
@@ -275,17 +280,17 @@
       "category": null
     },
     {
+      "word": "BITMINE",
+      "count": 7,
+      "category": null
+    },
+    {
       "word": "WEEK",
       "count": 7,
       "category": null
     },
     {
       "word": "STRATEGY",
-      "count": 7,
-      "category": null
-    },
-    {
-      "word": "STOCK",
       "count": 7,
       "category": null
     },
@@ -315,22 +320,17 @@
       "category": null
     },
     {
-      "word": "SECURITY",
-      "count": 6,
-      "category": "セキュリティ"
-    },
-    {
-      "word": "PREDICTS",
+      "word": "TRUMP",
       "count": 6,
       "category": null
     },
     {
-      "word": "CARDANO",
+      "word": "LOSS",
       "count": 6,
       "category": null
     },
     {
-      "word": "CROSS",
+      "word": "WEEKLY",
       "count": 6,
       "category": null
     }
