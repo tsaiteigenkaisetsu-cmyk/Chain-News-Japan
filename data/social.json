@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T17:00:29.441Z",
+  "updated_at": "2026-12-21T17:12:19.814Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 67,
+      "news_count_24h": 69,
       "hype_score": 13,
       "buzz_rank": 1
     },
@@ -52,7 +52,7 @@
       "symbol": "ADA",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 9,
+      "news_count_24h": 11,
       "hype_score": 0,
       "buzz_rank": 4
     },
@@ -186,17 +186,22 @@
   "trend_words": [
     {
       "word": "QUANTUM",
-      "count": 30,
+      "count": 31,
       "category": null
     },
     {
       "word": "MILLION",
-      "count": 23,
+      "count": 25,
       "category": null
     },
     {
       "word": "OPENAI",
-      "count": 14,
+      "count": 15,
+      "category": null
+    },
+    {
+      "word": "COINBASE",
+      "count": 13,
       "category": null
     },
     {
@@ -210,7 +215,12 @@
       "category": null
     },
     {
-      "word": "COINBASE",
+      "word": "MOVE",
+      "count": 12,
+      "category": null
+    },
+    {
+      "word": "BILLION",
       "count": 11,
       "category": null
     },
@@ -220,17 +230,7 @@
       "category": "規制"
     },
     {
-      "word": "MOVE",
-      "count": 11,
-      "category": null
-    },
-    {
       "word": "BUYING",
-      "count": 10,
-      "category": null
-    },
-    {
-      "word": "BILLION",
       "count": 10,
       "category": null
     },
@@ -265,6 +265,16 @@
       "category": null
     },
     {
+      "word": "SATOSHI",
+      "count": 8,
+      "category": null
+    },
+    {
+      "word": "HIS",
+      "count": 8,
+      "category": null
+    },
+    {
       "word": "STOCK",
       "count": 8,
       "category": null
@@ -282,6 +292,16 @@
     {
       "word": "SENATE",
       "count": 8,
+      "category": null
+    },
+    {
+      "word": "TRADING",
+      "count": 7,
+      "category": null
+    },
+    {
+      "word": "STABLECOIN",
+      "count": 7,
       "category": null
     },
     {
@@ -305,16 +325,6 @@
       "category": null
     },
     {
-      "word": "SATOSHI",
-      "count": 7,
-      "category": null
-    },
-    {
-      "word": "HIS",
-      "count": 7,
-      "category": null
-    },
-    {
       "word": "CONFIRMS",
       "count": 7,
       "category": null
@@ -322,16 +332,6 @@
     {
       "word": "WARNS",
       "count": 7,
-      "category": null
-    },
-    {
-      "word": "DAYS",
-      "count": 7,
-      "category": null
-    },
-    {
-      "word": "FALLS",
-      "count": 6,
       "category": null
     }
   ],
