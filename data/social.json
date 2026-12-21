@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T16:00:11.678Z",
+  "updated_at": "2026-12-21T16:15:25.993Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 63,
+      "news_count_24h": 64,
       "hype_score": 14,
       "buzz_rank": 1
     },
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 18,
+      "news_count_24h": 20,
       "hype_score": 0,
       "buzz_rank": 2
     },
@@ -36,7 +36,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 8,
       "hype_score": 38,
-      "buzz_rank": 4
+      "buzz_rank": 5
     },
     {
       "coin_id": "dogecoin",
@@ -52,9 +52,9 @@
       "symbol": "ADA",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 8,
+      "news_count_24h": 9,
       "hype_score": 0,
-      "buzz_rank": 5
+      "buzz_rank": 4
     },
     {
       "coin_id": "avalanche-2",
@@ -186,12 +186,12 @@
   "trend_words": [
     {
       "word": "QUANTUM",
-      "count": 31,
+      "count": 30,
       "category": null
     },
     {
       "word": "MILLION",
-      "count": 22,
+      "count": 23,
       "category": null
     },
     {
@@ -201,7 +201,7 @@
     },
     {
       "word": "POST",
-      "count": 14,
+      "count": 13,
       "category": null
     },
     {
@@ -242,6 +242,11 @@
     {
       "word": "CFTC",
       "count": 9,
+      "category": null
+    },
+    {
+      "word": "BILLION",
+      "count": 8,
       "category": null
     },
     {
@@ -290,11 +295,6 @@
       "category": null
     },
     {
-      "word": "BILLION",
-      "count": 7,
-      "category": null
-    },
-    {
       "word": "CONFIRMS",
       "count": 7,
       "category": null
@@ -305,13 +305,23 @@
       "category": null
     },
     {
-      "word": "SOLANA",
+      "word": "DAYS",
       "count": 7,
       "category": null
     },
     {
-      "word": "DAYS",
-      "count": 7,
+      "word": "PREDICTS",
+      "count": 6,
+      "category": null
+    },
+    {
+      "word": "CARDANO",
+      "count": 6,
+      "category": null
+    },
+    {
+      "word": "CROSS",
+      "count": 6,
       "category": null
     },
     {
@@ -320,17 +330,7 @@
       "category": null
     },
     {
-      "word": "LEDGER",
-      "count": 6,
-      "category": null
-    },
-    {
       "word": "TRADING",
-      "count": 6,
-      "category": null
-    },
-    {
-      "word": "SHIBA",
       "count": 6,
       "category": null
     }
