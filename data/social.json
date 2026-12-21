@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T12:00:07.430Z",
+  "updated_at": "2026-12-21T12:19:46.834Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,8 +7,8 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 43,
-      "hype_score": 21,
+      "news_count_24h": 44,
+      "hype_score": 20,
       "buzz_rank": 1
     },
     {
@@ -34,9 +34,9 @@
       "symbol": "SOL",
       "reddit_posts_24h": 3,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 5,
-      "hype_score": 60,
-      "buzz_rank": 5
+      "news_count_24h": 6,
+      "hype_score": 50,
+      "buzz_rank": 4
     },
     {
       "coin_id": "dogecoin",
@@ -133,9 +133,9 @@
       "symbol": "BNB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 7,
+      "news_count_24h": 6,
       "hype_score": 0,
-      "buzz_rank": 4
+      "buzz_rank": 5
     },
     {
       "coin_id": "tron",
@@ -186,12 +186,12 @@
   "trend_words": [
     {
       "word": "QUANTUM",
-      "count": 26,
+      "count": 27,
       "category": null
     },
     {
       "word": "MILLION",
-      "count": 22,
+      "count": 23,
       "category": null
     },
     {
@@ -205,33 +205,38 @@
       "category": null
     },
     {
-      "word": "BILLION",
-      "count": 12,
-      "category": null
-    },
-    {
-      "word": "MARKET",
-      "count": 12,
-      "category": "相場"
-    },
-    {
       "word": "COINBASE",
       "count": 11,
       "category": null
     },
     {
-      "word": "TOKEN",
+      "word": "PRICE",
       "count": 11,
+      "category": "価格"
+    },
+    {
+      "word": "MARKET",
+      "count": 11,
+      "category": "相場"
+    },
+    {
+      "word": "TOKEN",
+      "count": 10,
       "category": null
     },
     {
-      "word": "PRICE",
+      "word": "BILLION",
       "count": 10,
-      "category": "価格"
+      "category": null
     },
     {
       "word": "DAYS",
       "count": 10,
+      "category": null
+    },
+    {
+      "word": "CEO",
+      "count": 9,
       "category": null
     },
     {
@@ -250,17 +255,7 @@
       "category": null
     },
     {
-      "word": "TOKENIZED",
-      "count": 9,
-      "category": null
-    },
-    {
       "word": "WARNS",
-      "count": 8,
-      "category": null
-    },
-    {
-      "word": "CEO",
       "count": 8,
       "category": null
     },
@@ -271,11 +266,6 @@
     },
     {
       "word": "BRIDGE",
-      "count": 8,
-      "category": null
-    },
-    {
-      "word": "DATA",
       "count": 8,
       "category": null
     },
@@ -295,8 +285,18 @@
       "category": null
     },
     {
-      "word": "TERMINAL",
+      "word": "DATA",
       "count": 7,
+      "category": null
+    },
+    {
+      "word": "TOKENIZED",
+      "count": 7,
+      "category": null
+    },
+    {
+      "word": "ONDO",
+      "count": 6,
       "category": null
     },
     {
@@ -330,7 +330,7 @@
       "category": null
     },
     {
-      "word": "CARDANO",
+      "word": "UPGRADE",
       "count": 5,
       "category": null
     }
