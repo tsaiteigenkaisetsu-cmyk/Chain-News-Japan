@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T10:30:30.908Z",
+  "updated_at": "2026-12-21T10:40:15.649Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 9,
+      "news_count_24h": 10,
       "hype_score": 0,
       "buzz_rank": 3
     },
@@ -34,8 +34,8 @@
       "symbol": "SOL",
       "reddit_posts_24h": 3,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 4,
-      "hype_score": 75,
+      "news_count_24h": 5,
+      "hype_score": 60,
       "buzz_rank": 5
     },
     {
@@ -52,7 +52,7 @@
       "symbol": "ADA",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 4,
+      "news_count_24h": 3,
       "hype_score": 0,
       "buzz_rank": 7
     },
@@ -70,7 +70,7 @@
       "symbol": "SHIB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 3,
+      "news_count_24h": 2,
       "hype_score": 0,
       "buzz_rank": 8
     },
@@ -215,6 +215,11 @@
       "category": null
     },
     {
+      "word": "PRICE",
+      "count": 10,
+      "category": "価格"
+    },
+    {
       "word": "DAYS",
       "count": 10,
       "category": null
@@ -225,14 +230,14 @@
       "category": null
     },
     {
-      "word": "WHY",
+      "word": "SOLANA",
       "count": 9,
       "category": null
     },
     {
-      "word": "PRICE",
+      "word": "WHY",
       "count": 9,
-      "category": "価格"
+      "category": null
     },
     {
       "word": "BINANCE",
@@ -250,11 +255,6 @@
       "category": null
     },
     {
-      "word": "SOLANA",
-      "count": 8,
-      "category": null
-    },
-    {
       "word": "BRIDGE",
       "count": 8,
       "category": null
@@ -262,6 +262,11 @@
     {
       "word": "DATA",
       "count": 8,
+      "category": null
+    },
+    {
+      "word": "WARNS",
+      "count": 7,
       "category": null
     },
     {
@@ -282,11 +287,6 @@
     {
       "word": "TERMINAL",
       "count": 7,
-      "category": null
-    },
-    {
-      "word": "WARNS",
-      "count": 6,
       "category": null
     },
     {
@@ -315,22 +315,22 @@
       "category": null
     },
     {
+      "word": "GALA",
+      "count": 5,
+      "category": null
+    },
+    {
+      "word": "AGAINST",
+      "count": 5,
+      "category": null
+    },
+    {
+      "word": "PREDICTS",
+      "count": 5,
+      "category": null
+    },
+    {
       "word": "ANTHROPIC",
-      "count": 5,
-      "category": null
-    },
-    {
-      "word": "ONDO",
-      "count": 5,
-      "category": null
-    },
-    {
-      "word": "FOUNDER",
-      "count": 5,
-      "category": null
-    },
-    {
-      "word": "REPORT",
       "count": 5,
       "category": null
     }
