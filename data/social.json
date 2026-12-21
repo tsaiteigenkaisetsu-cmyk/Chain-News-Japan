@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T10:40:15.649Z",
+  "updated_at": "2026-12-21T10:50:26.333Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -117,7 +117,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 1,
       "hype_score": 0,
-      "buzz_rank": 9
+      "buzz_rank": 10
     },
     {
       "coin_id": "matic-network",
@@ -142,9 +142,9 @@
       "symbol": "TRX",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 1,
+      "news_count_24h": 2,
       "hype_score": 0,
-      "buzz_rank": 10
+      "buzz_rank": 9
     },
     {
       "coin_id": "tether",
@@ -210,6 +210,11 @@
       "category": null
     },
     {
+      "word": "COINBASE",
+      "count": 11,
+      "category": null
+    },
+    {
       "word": "TOKEN",
       "count": 11,
       "category": null
@@ -245,13 +250,13 @@
       "category": null
     },
     {
-      "word": "COINBASE",
+      "word": "TOKENIZED",
       "count": 9,
       "category": null
     },
     {
-      "word": "TOKENIZED",
-      "count": 9,
+      "word": "CEO",
+      "count": 8,
       "category": null
     },
     {
@@ -270,9 +275,9 @@
       "category": null
     },
     {
-      "word": "CEO",
+      "word": "SEC",
       "count": 7,
-      "category": null
+      "category": "規制"
     },
     {
       "word": "BELOW",
@@ -290,6 +295,16 @@
       "category": null
     },
     {
+      "word": "MOVE",
+      "count": 6,
+      "category": null
+    },
+    {
+      "word": "CFTC",
+      "count": 6,
+      "category": null
+    },
+    {
       "word": "ETF",
       "count": 6,
       "category": "ETF"
@@ -298,11 +313,6 @@
       "word": "EXCHANGE",
       "count": 6,
       "category": "取引所"
-    },
-    {
-      "word": "SEC",
-      "count": 6,
-      "category": "規制"
     },
     {
       "word": "SHIBA",
@@ -315,22 +325,12 @@
       "category": null
     },
     {
+      "word": "KOREAN",
+      "count": 5,
+      "category": null
+    },
+    {
       "word": "GALA",
-      "count": 5,
-      "category": null
-    },
-    {
-      "word": "AGAINST",
-      "count": 5,
-      "category": null
-    },
-    {
-      "word": "PREDICTS",
-      "count": 5,
-      "category": null
-    },
-    {
-      "word": "ANTHROPIC",
       "count": 5,
       "category": null
     }
