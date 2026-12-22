@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T02:50:39.607Z",
+  "updated_at": "2026-12-22T03:00:13.384Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,8 +7,8 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 83,
-      "hype_score": 11,
+      "news_count_24h": 86,
+      "hype_score": 10,
       "buzz_rank": 1
     },
     {
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 26,
+      "news_count_24h": 27,
       "hype_score": 0,
       "buzz_rank": 2
     },
@@ -27,15 +27,15 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 11,
       "hype_score": 9,
-      "buzz_rank": 3
+      "buzz_rank": 5
     },
     {
       "coin_id": "solana",
       "symbol": "SOL",
       "reddit_posts_24h": 3,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 10,
-      "hype_score": 30,
+      "news_count_24h": 12,
+      "hype_score": 25,
       "buzz_rank": 4
     },
     {
@@ -52,9 +52,9 @@
       "symbol": "ADA",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 10,
+      "news_count_24h": 13,
       "hype_score": 0,
-      "buzz_rank": 5
+      "buzz_rank": 3
     },
     {
       "coin_id": "avalanche-2",
@@ -115,7 +115,7 @@
       "symbol": "NEAR",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 6,
+      "news_count_24h": 8,
       "hype_score": 0,
       "buzz_rank": 7
     },
@@ -133,7 +133,7 @@
       "symbol": "BNB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 9,
+      "news_count_24h": 10,
       "hype_score": 0,
       "buzz_rank": 6
     },
@@ -186,12 +186,12 @@
   "trend_words": [
     {
       "word": "QUANTUM",
-      "count": 33,
+      "count": 35,
       "category": null
     },
     {
       "word": "MILLION",
-      "count": 27,
+      "count": 32,
       "category": null
     },
     {
@@ -200,13 +200,18 @@
       "category": "価格"
     },
     {
+      "word": "BILLION",
+      "count": 18,
+      "category": null
+    },
+    {
       "word": "COINBASE",
       "count": 17,
       "category": null
     },
     {
       "word": "OPENAI",
-      "count": 16,
+      "count": 17,
       "category": null
     },
     {
@@ -215,13 +220,18 @@
       "category": null
     },
     {
-      "word": "BILLION",
+      "word": "FALLS",
       "count": 14,
       "category": null
     },
     {
-      "word": "FALLS",
-      "count": 14,
+      "word": "CEO",
+      "count": 13,
+      "category": null
+    },
+    {
+      "word": "BINANCE",
+      "count": 12,
       "category": null
     },
     {
@@ -230,18 +240,23 @@
       "category": "規制"
     },
     {
-      "word": "CEO",
+      "word": "ANTHROPIC",
       "count": 11,
       "category": null
     },
     {
-      "word": "BINANCE",
+      "word": "WARNS",
       "count": 11,
       "category": null
     },
     {
       "word": "BUYING",
       "count": 11,
+      "category": null
+    },
+    {
+      "word": "ONDO",
+      "count": 10,
       "category": null
     },
     {
@@ -255,7 +270,12 @@
       "category": null
     },
     {
-      "word": "WARNS",
+      "word": "SECURITY",
+      "count": 10,
+      "category": "セキュリティ"
+    },
+    {
+      "word": "POST",
       "count": 10,
       "category": null
     },
@@ -275,9 +295,24 @@
       "category": null
     },
     {
+      "word": "TOKEN",
+      "count": 9,
+      "category": null
+    },
+    {
+      "word": "PLANS",
+      "count": 9,
+      "category": null
+    },
+    {
       "word": "MARKET",
       "count": 9,
       "category": "相場"
+    },
+    {
+      "word": "TOWARD",
+      "count": 9,
+      "category": null
     },
     {
       "word": "BITMINE",
@@ -295,44 +330,9 @@
       "category": null
     },
     {
-      "word": "POST",
-      "count": 9,
-      "category": null
-    },
-    {
       "word": "45K",
       "count": 9,
       "category": null
-    },
-    {
-      "word": "ONDO",
-      "count": 9,
-      "category": null
-    },
-    {
-      "word": "HYPERLIQUID",
-      "count": 8,
-      "category": null
-    },
-    {
-      "word": "ETF",
-      "count": 8,
-      "category": "ETF"
-    },
-    {
-      "word": "ANTHROPIC",
-      "count": 8,
-      "category": null
-    },
-    {
-      "word": "BILL",
-      "count": 8,
-      "category": null
-    },
-    {
-      "word": "SECURITY",
-      "count": 8,
-      "category": "セキュリティ"
     }
   ],
   "stats": {
