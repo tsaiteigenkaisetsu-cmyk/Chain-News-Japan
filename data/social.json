@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T13:40:15.891Z",
+  "updated_at": "2026-12-22T13:50:35.200Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 98,
+      "news_count_24h": 99,
       "hype_score": 9,
       "buzz_rank": 1
     },
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 32,
+      "news_count_24h": 33,
       "hype_score": 0,
       "buzz_rank": 2
     },
@@ -186,7 +186,7 @@
   "trend_words": [
     {
       "word": "QUANTUM",
-      "count": 33,
+      "count": 35,
       "category": null
     },
     {
@@ -196,7 +196,7 @@
     },
     {
       "word": "PRICE",
-      "count": 25,
+      "count": 26,
       "category": "価格"
     },
     {
@@ -245,6 +245,11 @@
       "category": null
     },
     {
+      "word": "BITMINE",
+      "count": 13,
+      "category": null
+    },
+    {
       "word": "STOCK",
       "count": 13,
       "category": null
@@ -265,9 +270,14 @@
       "category": null
     },
     {
-      "word": "BITMINE",
+      "word": "POST",
       "count": 12,
       "category": null
+    },
+    {
+      "word": "MARKET",
+      "count": 12,
+      "category": "相場"
     },
     {
       "word": "WARNS",
@@ -300,11 +310,6 @@
       "category": "規制"
     },
     {
-      "word": "MARKET",
-      "count": 11,
-      "category": "相場"
-    },
-    {
       "word": "WALLET",
       "count": 11,
       "category": null
@@ -325,12 +330,7 @@
       "category": null
     },
     {
-      "word": "POST",
-      "count": 10,
-      "category": null
-    },
-    {
-      "word": "TOP",
+      "word": "BELOW",
       "count": 10,
       "category": null
     }
