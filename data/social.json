@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T10:14:51.957Z",
+  "updated_at": "2026-12-22T10:22:36.357Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 95,
+      "news_count_24h": 96,
       "hype_score": 9,
       "buzz_rank": 1
     },
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 30,
+      "news_count_24h": 31,
       "hype_score": 0,
       "buzz_rank": 2
     },
@@ -34,9 +34,9 @@
       "symbol": "SOL",
       "reddit_posts_24h": 3,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 11,
-      "hype_score": 27,
-      "buzz_rank": 3
+      "news_count_24h": 10,
+      "hype_score": 30,
+      "buzz_rank": 4
     },
     {
       "coin_id": "dogecoin",
@@ -54,7 +54,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 11,
       "hype_score": 0,
-      "buzz_rank": 4
+      "buzz_rank": 3
     },
     {
       "coin_id": "avalanche-2",
@@ -90,7 +90,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 7,
       "hype_score": 0,
-      "buzz_rank": 7
+      "buzz_rank": 8
     },
     {
       "coin_id": "uniswap",
@@ -115,9 +115,9 @@
       "symbol": "NEAR",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 7,
+      "news_count_24h": 8,
       "hype_score": 0,
-      "buzz_rank": 8
+      "buzz_rank": 7
     },
     {
       "coin_id": "matic-network",
@@ -133,7 +133,7 @@
       "symbol": "BNB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 8,
+      "news_count_24h": 9,
       "hype_score": 0,
       "buzz_rank": 6
     },
@@ -185,12 +185,12 @@
   ],
   "trend_words": [
     {
-      "word": "QUANTUM",
-      "count": 31,
+      "word": "MILLION",
+      "count": 30,
       "category": null
     },
     {
-      "word": "MILLION",
+      "word": "QUANTUM",
       "count": 30,
       "category": null
     },
@@ -201,16 +201,16 @@
     },
     {
       "word": "COINBASE",
+      "count": 18,
+      "category": null
+    },
+    {
+      "word": "BILLION",
       "count": 17,
       "category": null
     },
     {
       "word": "FALLS",
-      "count": 17,
-      "category": null
-    },
-    {
-      "word": "BILLION",
       "count": 16,
       "category": null
     },
@@ -220,13 +220,13 @@
       "category": null
     },
     {
-      "word": "CEO",
+      "word": "BINANCE",
       "count": 14,
       "category": null
     },
     {
-      "word": "BINANCE",
-      "count": 13,
+      "word": "CEO",
+      "count": 14,
       "category": null
     },
     {
@@ -250,6 +250,11 @@
       "category": null
     },
     {
+      "word": "SECURITY",
+      "count": 12,
+      "category": "セキュリティ"
+    },
+    {
       "word": "STOCK",
       "count": 12,
       "category": null
@@ -270,11 +275,6 @@
       "category": "規制"
     },
     {
-      "word": "SECURITY",
-      "count": 11,
-      "category": "セキュリティ"
-    },
-    {
       "word": "ONDO",
       "count": 11,
       "category": null
@@ -290,12 +290,12 @@
       "category": null
     },
     {
-      "word": "DEATH",
+      "word": "45K",
       "count": 10,
       "category": null
     },
     {
-      "word": "BELOW",
+      "word": "DEATH",
       "count": 10,
       "category": null
     },
@@ -307,6 +307,11 @@
     {
       "word": "CFTC",
       "count": 10,
+      "category": null
+    },
+    {
+      "word": "BILL",
+      "count": 9,
       "category": null
     },
     {
@@ -325,12 +330,7 @@
       "category": null
     },
     {
-      "word": "STABLECOIN",
-      "count": 9,
-      "category": null
-    },
-    {
-      "word": "TOKEN",
+      "word": "BELOW",
       "count": 9,
       "category": null
     }
