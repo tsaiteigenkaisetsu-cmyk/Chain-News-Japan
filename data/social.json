@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:22:07.187Z",
+  "updated_at": "2026-12-22T15:30:27.141Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 100,
+      "news_count_24h": 101,
       "hype_score": 9,
       "buzz_rank": 1
     },
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 30,
+      "news_count_24h": 31,
       "hype_score": 0,
       "buzz_rank": 2
     },
@@ -45,7 +45,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 0,
       "hype_score": 200,
-      "buzz_rank": 13
+      "buzz_rank": 14
     },
     {
       "coin_id": "cardano",
@@ -54,7 +54,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 9,
       "hype_score": 0,
-      "buzz_rank": 4
+      "buzz_rank": 5
     },
     {
       "coin_id": "avalanche-2",
@@ -63,7 +63,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 0,
       "hype_score": 0,
-      "buzz_rank": 14
+      "buzz_rank": 15
     },
     {
       "coin_id": "shiba-inu",
@@ -97,9 +97,9 @@
       "symbol": "UNI",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 0,
+      "news_count_24h": 1,
       "hype_score": 0,
-      "buzz_rank": 15
+      "buzz_rank": 13
     },
     {
       "coin_id": "litecoin",
@@ -115,9 +115,9 @@
       "symbol": "NEAR",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 9,
+      "news_count_24h": 10,
       "hype_score": 0,
-      "buzz_rank": 5
+      "buzz_rank": 4
     },
     {
       "coin_id": "matic-network",
@@ -185,12 +185,12 @@
   ],
   "trend_words": [
     {
-      "word": "MILLION",
-      "count": 37,
+      "word": "QUANTUM",
+      "count": 38,
       "category": null
     },
     {
-      "word": "QUANTUM",
+      "word": "MILLION",
       "count": 37,
       "category": null
     },
@@ -225,6 +225,21 @@
       "category": null
     },
     {
+      "word": "MARKET",
+      "count": 14,
+      "category": "相場"
+    },
+    {
+      "word": "45K",
+      "count": 14,
+      "category": null
+    },
+    {
+      "word": "BITMINE",
+      "count": 14,
+      "category": null
+    },
+    {
       "word": "STOCK",
       "count": 14,
       "category": null
@@ -255,16 +270,6 @@
       "category": null
     },
     {
-      "word": "MARKET",
-      "count": 13,
-      "category": "相場"
-    },
-    {
-      "word": "BITMINE",
-      "count": 13,
-      "category": null
-    },
-    {
       "word": "BILL",
       "count": 13,
       "category": null
@@ -276,11 +281,6 @@
     },
     {
       "word": "BINANCE",
-      "count": 13,
-      "category": null
-    },
-    {
-      "word": "45K",
       "count": 13,
       "category": null
     },
@@ -310,6 +310,11 @@
       "category": null
     },
     {
+      "word": "TOP",
+      "count": 11,
+      "category": null
+    },
+    {
       "word": "TOKEN",
       "count": 11,
       "category": null
@@ -328,11 +333,6 @@
       "word": "GPT",
       "count": 11,
       "category": null
-    },
-    {
-      "word": "SEC",
-      "count": 11,
-      "category": "規制"
     }
   ],
   "stats": {
