@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T10:40:33.068Z",
+  "updated_at": "2026-12-22T10:50:33.145Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 98,
+      "news_count_24h": 99,
       "hype_score": 9,
       "buzz_rank": 1
     },
@@ -25,9 +25,9 @@
       "symbol": "XRP",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 9,
-      "hype_score": 11,
-      "buzz_rank": 4
+      "news_count_24h": 8,
+      "hype_score": 13,
+      "buzz_rank": 6
     },
     {
       "coin_id": "solana",
@@ -36,7 +36,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 9,
       "hype_score": 33,
-      "buzz_rank": 5
+      "buzz_rank": 4
     },
     {
       "coin_id": "dogecoin",
@@ -88,9 +88,9 @@
       "symbol": "LINK",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 7,
+      "news_count_24h": 8,
       "hype_score": 0,
-      "buzz_rank": 8
+      "buzz_rank": 7
     },
     {
       "coin_id": "uniswap",
@@ -117,7 +117,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 8,
       "hype_score": 0,
-      "buzz_rank": 7
+      "buzz_rank": 8
     },
     {
       "coin_id": "matic-network",
@@ -135,7 +135,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 9,
       "hype_score": 0,
-      "buzz_rank": 6
+      "buzz_rank": 5
     },
     {
       "coin_id": "tron",
@@ -196,7 +196,7 @@
     },
     {
       "word": "PRICE",
-      "count": 21,
+      "count": 22,
       "category": "価格"
     },
     {
@@ -230,6 +230,16 @@
       "category": null
     },
     {
+      "word": "STOCK",
+      "count": 13,
+      "category": null
+    },
+    {
+      "word": "45K",
+      "count": 13,
+      "category": null
+    },
+    {
       "word": "PLANS",
       "count": 13,
       "category": null
@@ -250,17 +260,22 @@
       "category": null
     },
     {
+      "word": "WARNS",
+      "count": 12,
+      "category": null
+    },
+    {
+      "word": "ONDO",
+      "count": 12,
+      "category": null
+    },
+    {
       "word": "SECURITY",
       "count": 12,
       "category": "セキュリティ"
     },
     {
-      "word": "45K",
-      "count": 12,
-      "category": null
-    },
-    {
-      "word": "STOCK",
+      "word": "BILL",
       "count": 12,
       "category": null
     },
@@ -280,22 +295,7 @@
       "category": "規制"
     },
     {
-      "word": "BILL",
-      "count": 11,
-      "category": null
-    },
-    {
-      "word": "ONDO",
-      "count": 11,
-      "category": null
-    },
-    {
       "word": "BRIDGE",
-      "count": 11,
-      "category": null
-    },
-    {
-      "word": "WARNS",
       "count": 11,
       "category": null
     },
@@ -315,6 +315,11 @@
       "category": null
     },
     {
+      "word": "CHIP",
+      "count": 9,
+      "category": null
+    },
+    {
       "word": "MARKET",
       "count": 9,
       "category": "相場"
@@ -326,11 +331,6 @@
     },
     {
       "word": "WALLET",
-      "count": 9,
-      "category": null
-    },
-    {
-      "word": "BELOW",
       "count": 9,
       "category": null
     }
