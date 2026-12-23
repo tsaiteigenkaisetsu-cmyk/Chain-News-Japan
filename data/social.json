@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T15:50:59.295Z",
+  "updated_at": "2026-12-23T16:00:05.743Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -25,8 +25,8 @@
       "symbol": "XRP",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 10,
-      "hype_score": 10,
+      "news_count_24h": 11,
+      "hype_score": 9,
       "buzz_rank": 4
     },
     {
@@ -34,8 +34,8 @@
       "symbol": "SOL",
       "reddit_posts_24h": 3,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 8,
-      "hype_score": 38,
+      "news_count_24h": 9,
+      "hype_score": 33,
       "buzz_rank": 5
     },
     {
@@ -115,7 +115,7 @@
       "symbol": "NEAR",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 13,
+      "news_count_24h": 14,
       "hype_score": 0,
       "buzz_rank": 3
     },
@@ -186,7 +186,7 @@
   "trend_words": [
     {
       "word": "QUANTUM",
-      "count": 50,
+      "count": 49,
       "category": null
     },
     {
@@ -201,13 +201,18 @@
     },
     {
       "word": "ANTHROPIC",
-      "count": 31,
+      "count": 32,
       "category": null
     },
     {
       "word": "WHY",
       "count": 21,
       "category": null
+    },
+    {
+      "word": "MARKET",
+      "count": 20,
+      "category": "相場"
     },
     {
       "word": "POST",
@@ -218,11 +223,6 @@
       "word": "BILLION",
       "count": 20,
       "category": null
-    },
-    {
-      "word": "MARKET",
-      "count": 19,
-      "category": "相場"
     },
     {
       "word": "45K",
@@ -270,11 +270,6 @@
       "category": null
     },
     {
-      "word": "COINBASE",
-      "count": 15,
-      "category": null
-    },
-    {
       "word": "CLAUDE",
       "count": 14,
       "category": null
@@ -290,17 +285,22 @@
       "category": null
     },
     {
-      "word": "DOWN",
-      "count": 13,
-      "category": null
-    },
-    {
-      "word": "NETWORK",
-      "count": 12,
+      "word": "COINBASE",
+      "count": 14,
       "category": null
     },
     {
       "word": "SOLANA",
+      "count": 13,
+      "category": null
+    },
+    {
+      "word": "DOWN",
+      "count": 12,
+      "category": null
+    },
+    {
+      "word": "NETWORK",
       "count": 12,
       "category": null
     },
