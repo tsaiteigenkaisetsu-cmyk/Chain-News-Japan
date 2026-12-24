@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T21:00:33.062Z",
+  "updated_at": "2026-12-24T21:12:42.577Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 63,
+      "news_count_24h": 64,
       "hype_score": 14,
       "buzz_rank": 1
     },
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 23,
+      "news_count_24h": 20,
       "hype_score": 0,
       "buzz_rank": 2
     },
@@ -25,7 +25,7 @@
       "symbol": "XRP",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 17,
+      "news_count_24h": 18,
       "hype_score": 6,
       "buzz_rank": 3
     },
@@ -34,9 +34,9 @@
       "symbol": "SOL",
       "reddit_posts_24h": 3,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 7,
-      "hype_score": 43,
-      "buzz_rank": 5
+      "news_count_24h": 8,
+      "hype_score": 38,
+      "buzz_rank": 4
     },
     {
       "coin_id": "dogecoin",
@@ -117,7 +117,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 8,
       "hype_score": 0,
-      "buzz_rank": 4
+      "buzz_rank": 5
     },
     {
       "coin_id": "matic-network",
@@ -133,7 +133,7 @@
       "symbol": "BNB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 6,
+      "news_count_24h": 5,
       "hype_score": 0,
       "buzz_rank": 6
     },
@@ -186,7 +186,7 @@
   "trend_words": [
     {
       "word": "QUANTUM",
-      "count": 49,
+      "count": 46,
       "category": null
     },
     {
@@ -201,16 +201,11 @@
     },
     {
       "word": "ANTHROPIC",
-      "count": 26,
+      "count": 25,
       "category": null
     },
     {
       "word": "WHY",
-      "count": 19,
-      "category": null
-    },
-    {
-      "word": "POST",
       "count": 19,
       "category": null
     },
@@ -221,6 +216,11 @@
     },
     {
       "word": "TRADING",
+      "count": 17,
+      "category": null
+    },
+    {
+      "word": "POST",
       "count": 17,
       "category": null
     },
@@ -240,14 +240,19 @@
       "category": null
     },
     {
-      "word": "CLAUDE",
-      "count": 15,
-      "category": null
-    },
-    {
       "word": "WALLET",
       "count": 14,
       "category": null
+    },
+    {
+      "word": "CLAUDE",
+      "count": 14,
+      "category": null
+    },
+    {
+      "word": "RALLY",
+      "count": 13,
+      "category": "相場"
     },
     {
       "word": "CHINA",
@@ -255,17 +260,7 @@
       "category": null
     },
     {
-      "word": "RALLY",
-      "count": 12,
-      "category": "相場"
-    },
-    {
       "word": "PLANS",
-      "count": 12,
-      "category": null
-    },
-    {
-      "word": "CRYPTOGRAPHY",
       "count": 12,
       "category": null
     },
@@ -282,6 +277,16 @@
     {
       "word": "SOLANA",
       "count": 11,
+      "category": null
+    },
+    {
+      "word": "CRYPTOGRAPHY",
+      "count": 11,
+      "category": null
+    },
+    {
+      "word": "TARGETS",
+      "count": 10,
       "category": null
     },
     {
@@ -310,6 +315,11 @@
       "category": null
     },
     {
+      "word": "ETF",
+      "count": 9,
+      "category": "ETF"
+    },
+    {
       "word": "THAN",
       "count": 9,
       "category": null
@@ -321,16 +331,6 @@
     },
     {
       "word": "NETWORK",
-      "count": 9,
-      "category": null
-    },
-    {
-      "word": "AHEAD",
-      "count": 9,
-      "category": null
-    },
-    {
-      "word": "TARGETS",
       "count": 9,
       "category": null
     }
