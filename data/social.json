@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T09:00:24.053Z",
+  "updated_at": "2026-12-25T09:15:11.207Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 57,
+      "news_count_24h": 56,
       "hype_score": 16,
       "buzz_rank": 1
     },
@@ -25,7 +25,7 @@
       "symbol": "XRP",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 15,
+      "news_count_24h": 14,
       "hype_score": 7,
       "buzz_rank": 3
     },
@@ -45,7 +45,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 2,
       "hype_score": 100,
-      "buzz_rank": 8
+      "buzz_rank": 7
     },
     {
       "coin_id": "cardano",
@@ -72,7 +72,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 2,
       "hype_score": 0,
-      "buzz_rank": 9
+      "buzz_rank": 8
     },
     {
       "coin_id": "polkadot",
@@ -106,9 +106,9 @@
       "symbol": "LTC",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 3,
-      "hype_score": 33,
-      "buzz_rank": 7
+      "news_count_24h": 2,
+      "hype_score": 50,
+      "buzz_rank": 9
     },
     {
       "coin_id": "near",
@@ -206,7 +206,7 @@
     },
     {
       "word": "CHRISTMAS",
-      "count": 18,
+      "count": 19,
       "category": null
     },
     {
@@ -230,11 +230,6 @@
       "category": null
     },
     {
-      "word": "CHINA",
-      "count": 12,
-      "category": null
-    },
-    {
       "word": "PLANS",
       "count": 12,
       "category": null
@@ -245,9 +240,19 @@
       "category": null
     },
     {
+      "word": "MARKET",
+      "count": 11,
+      "category": "相場"
+    },
+    {
       "word": "RALLY",
       "count": 11,
       "category": "相場"
+    },
+    {
+      "word": "CHINA",
+      "count": 11,
+      "category": null
     },
     {
       "word": "HOW",
@@ -257,16 +262,6 @@
     {
       "word": "POST",
       "count": 11,
-      "category": null
-    },
-    {
-      "word": "MARKET",
-      "count": 10,
-      "category": "相場"
-    },
-    {
-      "word": "MINING",
-      "count": 10,
       "category": null
     },
     {
@@ -280,7 +275,12 @@
       "category": null
     },
     {
-      "word": "STOCK",
+      "word": "ETFS",
+      "count": 9,
+      "category": null
+    },
+    {
+      "word": "MINING",
       "count": 9,
       "category": null
     },
@@ -310,27 +310,27 @@
       "category": null
     },
     {
-      "word": "NVIDIA",
-      "count": 9,
-      "category": null
-    },
-    {
-      "word": "CLAUDE",
-      "count": 9,
-      "category": null
-    },
-    {
-      "word": "CRYPTOGRAPHY",
-      "count": 9,
-      "category": null
-    },
-    {
       "word": "GENIUS",
       "count": 8,
       "category": null
     },
     {
-      "word": "ETFS",
+      "word": "STOCK",
+      "count": 8,
+      "category": null
+    },
+    {
+      "word": "UPGRADE",
+      "count": 8,
+      "category": null
+    },
+    {
+      "word": "AHEAD",
+      "count": 8,
+      "category": null
+    },
+    {
+      "word": "TOKENIZED",
       "count": 8,
       "category": null
     }
