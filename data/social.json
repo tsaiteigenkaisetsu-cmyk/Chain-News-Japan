@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T19:00:15.169Z",
+  "updated_at": "2026-12-25T19:12:23.544Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 53,
+      "news_count_24h": 54,
       "hype_score": 17,
       "buzz_rank": 1
     },
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 13,
+      "news_count_24h": 12,
       "hype_score": 0,
       "buzz_rank": 3
     },
@@ -25,7 +25,7 @@
       "symbol": "XRP",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 18,
+      "news_count_24h": 17,
       "hype_score": 6,
       "buzz_rank": 2
     },
@@ -34,9 +34,9 @@
       "symbol": "SOL",
       "reddit_posts_24h": 3,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 2,
-      "hype_score": 150,
-      "buzz_rank": 6
+      "news_count_24h": 1,
+      "hype_score": 300,
+      "buzz_rank": 10
     },
     {
       "coin_id": "dogecoin",
@@ -45,7 +45,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 3,
       "hype_score": 67,
-      "buzz_rank": 4
+      "buzz_rank": 5
     },
     {
       "coin_id": "cardano",
@@ -54,7 +54,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 2,
       "hype_score": 0,
-      "buzz_rank": 7
+      "buzz_rank": 6
     },
     {
       "coin_id": "avalanche-2",
@@ -72,7 +72,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 2,
       "hype_score": 0,
-      "buzz_rank": 8
+      "buzz_rank": 7
     },
     {
       "coin_id": "polkadot",
@@ -117,7 +117,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 2,
       "hype_score": 0,
-      "buzz_rank": 9
+      "buzz_rank": 8
     },
     {
       "coin_id": "matic-network",
@@ -133,9 +133,9 @@
       "symbol": "BNB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 3,
+      "news_count_24h": 4,
       "hype_score": 0,
-      "buzz_rank": 5
+      "buzz_rank": 4
     },
     {
       "coin_id": "tron",
@@ -144,7 +144,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 2,
       "hype_score": 0,
-      "buzz_rank": 10
+      "buzz_rank": 9
     },
     {
       "coin_id": "tether",
@@ -191,17 +191,17 @@
     },
     {
       "word": "CHRISTMAS",
-      "count": 27,
+      "count": 28,
       "category": null
     },
     {
       "word": "QUANTUM",
-      "count": 26,
+      "count": 23,
       "category": null
     },
     {
       "word": "BILLION",
-      "count": 18,
+      "count": 20,
       "category": null
     },
     {
@@ -215,6 +215,11 @@
       "category": "相場"
     },
     {
+      "word": "COINBASE",
+      "count": 11,
+      "category": null
+    },
+    {
       "word": "STABLECOIN",
       "count": 11,
       "category": null
@@ -222,11 +227,6 @@
     {
       "word": "PLANS",
       "count": 11,
-      "category": null
-    },
-    {
-      "word": "COINBASE",
-      "count": 10,
       "category": null
     },
     {
@@ -245,9 +245,19 @@
       "category": null
     },
     {
+      "word": "MARKET",
+      "count": 9,
+      "category": "相場"
+    },
+    {
       "word": "ETF",
       "count": 9,
       "category": "ETF"
+    },
+    {
+      "word": "HACK",
+      "count": 8,
+      "category": "セキュリティ"
     },
     {
       "word": "50K",
@@ -255,19 +265,9 @@
       "category": null
     },
     {
-      "word": "MARKET",
-      "count": 8,
-      "category": "相場"
-    },
-    {
       "word": "SECURITY",
       "count": 8,
       "category": "セキュリティ"
-    },
-    {
-      "word": "UPGRADE",
-      "count": 8,
-      "category": null
     },
     {
       "word": "HIT",
@@ -280,12 +280,22 @@
       "category": null
     },
     {
-      "word": "WALL",
+      "word": "BINANCE",
       "count": 7,
       "category": null
     },
     {
-      "word": "SAFE",
+      "word": "EXPLOIT",
+      "count": 7,
+      "category": "セキュリティ"
+    },
+    {
+      "word": "UPGRADE",
+      "count": 7,
+      "category": null
+    },
+    {
+      "word": "WALL",
       "count": 7,
       "category": null
     },
@@ -305,11 +315,6 @@
       "category": null
     },
     {
-      "word": "CLAUDE",
-      "count": 7,
-      "category": null
-    },
-    {
       "word": "CHINA",
       "count": 7,
       "category": null
@@ -320,14 +325,9 @@
       "category": null
     },
     {
-      "word": "NETWORK",
-      "count": 7,
+      "word": "BIGGEST",
+      "count": 6,
       "category": null
-    },
-    {
-      "word": "HACK",
-      "count": 7,
-      "category": "セキュリティ"
     },
     {
       "word": "HYPERLIQUID",
