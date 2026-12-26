@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T17:30:34.111Z",
+  "updated_at": "2026-12-26T17:40:30.775Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 6,
+      "news_count_24h": 5,
       "hype_score": 0,
       "buzz_rank": 3
     },
@@ -25,8 +25,8 @@
       "symbol": "XRP",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 9,
-      "hype_score": 11,
+      "news_count_24h": 11,
+      "hype_score": 9,
       "buzz_rank": 2
     },
     {
@@ -34,8 +34,8 @@
       "symbol": "SOL",
       "reddit_posts_24h": 3,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 3,
-      "hype_score": 100,
+      "news_count_24h": 4,
+      "hype_score": 75,
       "buzz_rank": 4
     },
     {
@@ -191,8 +191,13 @@
     },
     {
       "word": "BILLION",
-      "count": 16,
+      "count": 17,
       "category": null
+    },
+    {
+      "word": "RALLY",
+      "count": 16,
+      "category": "相場"
     },
     {
       "word": "MILLION",
@@ -200,14 +205,14 @@
       "category": null
     },
     {
-      "word": "RALLY",
+      "word": "PRICE",
       "count": 15,
-      "category": "相場"
+      "category": "価格"
     },
     {
-      "word": "PRICE",
-      "count": 14,
-      "category": "価格"
+      "word": "RIPPLE",
+      "count": 10,
+      "category": null
     },
     {
       "word": "MARKET",
@@ -220,8 +225,8 @@
       "category": null
     },
     {
-      "word": "RIPPLE",
-      "count": 9,
+      "word": "SANTA",
+      "count": 8,
       "category": null
     },
     {
@@ -250,11 +255,6 @@
       "category": null
     },
     {
-      "word": "SANTA",
-      "count": 7,
-      "category": null
-    },
-    {
       "word": "ETF",
       "count": 7,
       "category": "ETF"
@@ -263,6 +263,11 @@
       "word": "SECURITY",
       "count": 7,
       "category": "セキュリティ"
+    },
+    {
+      "word": "LEDGER",
+      "count": 6,
+      "category": null
     },
     {
       "word": "DECEMBER",
@@ -277,6 +282,16 @@
     {
       "word": "TAPS",
       "count": 6,
+      "category": null
+    },
+    {
+      "word": "WEEKLY",
+      "count": 5,
+      "category": null
+    },
+    {
+      "word": "WHAT",
+      "count": 5,
       "category": null
     },
     {
@@ -310,28 +325,13 @@
       "category": null
     },
     {
-      "word": "LEDGER",
-      "count": 5,
-      "category": null
-    },
-    {
       "word": "SBI",
       "count": 5,
       "category": null
     },
     {
-      "word": "EXPLOIT",
-      "count": 5,
-      "category": "セキュリティ"
-    },
-    {
       "word": "WALL",
       "count": 5,
-      "category": null
-    },
-    {
-      "word": "MONEY",
-      "count": 4,
       "category": null
     }
   ],
