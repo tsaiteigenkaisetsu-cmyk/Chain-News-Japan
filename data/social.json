@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:17:06.462Z",
+  "updated_at": "2026-12-26T12:27:30.215Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -16,18 +16,18 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 9,
+      "news_count_24h": 8,
       "hype_score": 0,
-      "buzz_rank": 3
+      "buzz_rank": 2
     },
     {
       "coin_id": "ripple",
       "symbol": "XRP",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 10,
-      "hype_score": 10,
-      "buzz_rank": 2
+      "news_count_24h": 8,
+      "hype_score": 13,
+      "buzz_rank": 3
     },
     {
       "coin_id": "solana",
@@ -45,7 +45,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 1,
       "hype_score": 200,
-      "buzz_rank": 8
+      "buzz_rank": 7
     },
     {
       "coin_id": "cardano",
@@ -54,7 +54,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 1,
       "hype_score": 0,
-      "buzz_rank": 9
+      "buzz_rank": 8
     },
     {
       "coin_id": "avalanche-2",
@@ -99,7 +99,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 1,
       "hype_score": 0,
-      "buzz_rank": 10
+      "buzz_rank": 9
     },
     {
       "coin_id": "litecoin",
@@ -133,9 +133,9 @@
       "symbol": "BNB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 2,
+      "news_count_24h": 1,
       "hype_score": 0,
-      "buzz_rank": 7
+      "buzz_rank": 10
     },
     {
       "coin_id": "tron",
@@ -240,21 +240,6 @@
       "category": null
     },
     {
-      "word": "TRADING",
-      "count": 8,
-      "category": null
-    },
-    {
-      "word": "SECURITY",
-      "count": 8,
-      "category": "セキュリティ"
-    },
-    {
-      "word": "QUANTUM",
-      "count": 8,
-      "category": null
-    },
-    {
       "word": "RIPPLE",
       "count": 7,
       "category": null
@@ -270,7 +255,17 @@
       "category": "セキュリティ"
     },
     {
+      "word": "SECURITY",
+      "count": 7,
+      "category": "セキュリティ"
+    },
+    {
       "word": "WHY",
+      "count": 7,
+      "category": null
+    },
+    {
+      "word": "QUANTUM",
       "count": 7,
       "category": null
     },
@@ -326,6 +321,11 @@
     },
     {
       "word": "SBI",
+      "count": 5,
+      "category": null
+    },
+    {
+      "word": "TRADING",
       "count": 5,
       "category": null
     },
