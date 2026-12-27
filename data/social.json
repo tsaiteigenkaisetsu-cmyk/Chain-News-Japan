@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T10:00:02.705Z",
+  "updated_at": "2026-12-27T10:12:52.712Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,8 +7,8 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 23,
-      "hype_score": 39,
+      "news_count_24h": 22,
+      "hype_score": 41,
       "buzz_rank": 1
     },
     {
@@ -45,7 +45,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 2,
       "hype_score": 100,
-      "buzz_rank": 7
+      "buzz_rank": 8
     },
     {
       "coin_id": "cardano",
@@ -70,9 +70,9 @@
       "symbol": "SHIB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 2,
+      "news_count_24h": 3,
       "hype_score": 0,
-      "buzz_rank": 8
+      "buzz_rank": 7
     },
     {
       "coin_id": "polkadot",
@@ -195,6 +195,11 @@
       "category": null
     },
     {
+      "word": "COINBASE",
+      "count": 11,
+      "category": null
+    },
+    {
       "word": "RALLY",
       "count": 11,
       "category": "相場"
@@ -206,11 +211,6 @@
     },
     {
       "word": "MILLION",
-      "count": 10,
-      "category": null
-    },
-    {
-      "word": "COINBASE",
       "count": 10,
       "category": null
     },
@@ -252,6 +252,21 @@
     {
       "word": "BIGGEST",
       "count": 6,
+      "category": null
+    },
+    {
+      "word": "SHIBA",
+      "count": 5,
+      "category": null
+    },
+    {
+      "word": "INU",
+      "count": 5,
+      "category": null
+    },
+    {
+      "word": "WHALES",
+      "count": 5,
       "category": null
     },
     {
@@ -316,21 +331,6 @@
     },
     {
       "word": "BANK",
-      "count": 4,
-      "category": null
-    },
-    {
-      "word": "DATA",
-      "count": 4,
-      "category": null
-    },
-    {
-      "word": "YEARS",
-      "count": 4,
-      "category": null
-    },
-    {
-      "word": "ZCASH",
       "count": 4,
       "category": null
     }
