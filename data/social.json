@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T15:00:22.692Z",
+  "updated_at": "2026-12-27T15:11:53.540Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,8 +7,8 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 25,
-      "hype_score": 36,
+      "news_count_24h": 24,
+      "hype_score": 38,
       "buzz_rank": 1
     },
     {
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 11,
+      "news_count_24h": 12,
       "hype_score": 0,
       "buzz_rank": 2
     },
@@ -36,7 +36,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 5,
       "hype_score": 60,
-      "buzz_rank": 5
+      "buzz_rank": 6
     },
     {
       "coin_id": "dogecoin",
@@ -133,9 +133,9 @@
       "symbol": "BNB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 5,
+      "news_count_24h": 6,
       "hype_score": 0,
-      "buzz_rank": 6
+      "buzz_rank": 5
     },
     {
       "coin_id": "tron",
@@ -185,14 +185,14 @@
   ],
   "trend_words": [
     {
+      "word": "PRICE",
+      "count": 17,
+      "category": "価格"
+    },
+    {
       "word": "BILLION",
       "count": 17,
       "category": null
-    },
-    {
-      "word": "PRICE",
-      "count": 15,
-      "category": "価格"
     },
     {
       "word": "CHRISTMAS",
@@ -235,12 +235,17 @@
       "category": "相場"
     },
     {
-      "word": "STOCK",
+      "word": "ZCASH",
       "count": 5,
       "category": null
     },
     {
-      "word": "ETFS",
+      "word": "ZEC",
+      "count": 5,
+      "category": null
+    },
+    {
+      "word": "STOCK",
       "count": 5,
       "category": null
     },
@@ -280,6 +285,21 @@
       "category": null
     },
     {
+      "word": "WEEK",
+      "count": 4,
+      "category": null
+    },
+    {
+      "word": "TRADING",
+      "count": 4,
+      "category": null
+    },
+    {
+      "word": "THEIR",
+      "count": 4,
+      "category": null
+    },
+    {
       "word": "PROPOSED",
       "count": 4,
       "category": null
@@ -310,27 +330,7 @@
       "category": null
     },
     {
-      "word": "DOGECOIN",
-      "count": 4,
-      "category": null
-    },
-    {
-      "word": "SOLANA",
-      "count": 4,
-      "category": null
-    },
-    {
-      "word": "WENT",
-      "count": 4,
-      "category": null
-    },
-    {
-      "word": "SPOT",
-      "count": 4,
-      "category": null
-    },
-    {
-      "word": "LIDO",
+      "word": "ETFS",
       "count": 4,
       "category": null
     }
