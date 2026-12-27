@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T14:00:13.340Z",
+  "updated_at": "2026-12-27T14:12:34.942Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,8 +7,8 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 25,
-      "hype_score": 36,
+      "news_count_24h": 24,
+      "hype_score": 38,
       "buzz_rank": 1
     },
     {
@@ -52,9 +52,9 @@
       "symbol": "ADA",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 0,
+      "news_count_24h": 1,
       "hype_score": 0,
-      "buzz_rank": 10
+      "buzz_rank": 9
     },
     {
       "coin_id": "avalanche-2",
@@ -99,7 +99,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 1,
       "hype_score": 0,
-      "buzz_rank": 9
+      "buzz_rank": 10
     },
     {
       "coin_id": "litecoin",
@@ -230,11 +230,6 @@
       "category": null
     },
     {
-      "word": "DOGECOIN",
-      "count": 5,
-      "category": null
-    },
-    {
       "word": "SECURITY",
       "count": 5,
       "category": "セキュリティ"
@@ -270,6 +265,11 @@
       "category": null
     },
     {
+      "word": "PROPOSED",
+      "count": 4,
+      "category": null
+    },
+    {
       "word": "OWN",
       "count": 4,
       "category": null
@@ -281,6 +281,11 @@
     },
     {
       "word": "WHY",
+      "count": 4,
+      "category": null
+    },
+    {
+      "word": "DOGECOIN",
       "count": 4,
       "category": null
     },
@@ -326,11 +331,6 @@
     },
     {
       "word": "TAG",
-      "count": 4,
-      "category": null
-    },
-    {
-      "word": "WARNS",
       "count": 4,
       "category": null
     }
