@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:17:54.548Z",
+  "updated_at": "2026-12-27T12:28:47.954Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,8 +7,8 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 22,
-      "hype_score": 41,
+      "news_count_24h": 23,
+      "hype_score": 39,
       "buzz_rank": 1
     },
     {
@@ -34,8 +34,8 @@
       "symbol": "SOL",
       "reddit_posts_24h": 3,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 4,
-      "hype_score": 75,
+      "news_count_24h": 5,
+      "hype_score": 60,
       "buzz_rank": 6
     },
     {
@@ -43,8 +43,8 @@
       "symbol": "DOGE",
       "reddit_posts_24h": 2,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 3,
-      "hype_score": 67,
+      "news_count_24h": 4,
+      "hype_score": 50,
       "buzz_rank": 7
     },
     {
@@ -190,14 +190,14 @@
       "category": null
     },
     {
+      "word": "PRICE",
+      "count": 14,
+      "category": "価格"
+    },
+    {
       "word": "CHRISTMAS",
       "count": 14,
       "category": null
-    },
-    {
-      "word": "PRICE",
-      "count": 12,
-      "category": "価格"
     },
     {
       "word": "MILLION",
@@ -215,11 +215,6 @@
       "category": "相場"
     },
     {
-      "word": "RIPPLE",
-      "count": 7,
-      "category": null
-    },
-    {
       "word": "SECURITY",
       "count": 6,
       "category": "セキュリティ"
@@ -235,12 +230,7 @@
       "category": "セキュリティ"
     },
     {
-      "word": "BINANCE",
-      "count": 6,
-      "category": null
-    },
-    {
-      "word": "STABLECOIN",
+      "word": "RIPPLE",
       "count": 6,
       "category": null
     },
@@ -250,8 +240,8 @@
       "category": "相場"
     },
     {
-      "word": "BIGGEST",
-      "count": 6,
+      "word": "DOGECOIN",
+      "count": 5,
       "category": null
     },
     {
@@ -270,11 +260,6 @@
       "category": null
     },
     {
-      "word": "JAN",
-      "count": 5,
-      "category": null
-    },
-    {
       "word": "BURN",
       "count": 5,
       "category": null
@@ -285,7 +270,12 @@
       "category": null
     },
     {
-      "word": "SBI",
+      "word": "BINANCE",
+      "count": 5,
+      "category": null
+    },
+    {
+      "word": "STABLECOIN",
       "count": 5,
       "category": null
     },
@@ -295,12 +285,17 @@
       "category": null
     },
     {
-      "word": "SPOT",
+      "word": "BIGGEST",
+      "count": 5,
+      "category": null
+    },
+    {
+      "word": "SOLANA",
       "count": 4,
       "category": null
     },
     {
-      "word": "DOGECOIN",
+      "word": "SPOT",
       "count": 4,
       "category": null
     },
@@ -321,6 +316,11 @@
     },
     {
       "word": "HYPERLIQUID",
+      "count": 4,
+      "category": null
+    },
+    {
+      "word": "JAN",
       "count": 4,
       "category": null
     },
