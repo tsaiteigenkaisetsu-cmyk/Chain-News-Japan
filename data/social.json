@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T06:00:03.019Z",
+  "updated_at": "2026-12-27T06:20:45.761Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -36,7 +36,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 2,
       "hype_score": 150,
-      "buzz_rank": 5
+      "buzz_rank": 6
     },
     {
       "coin_id": "dogecoin",
@@ -45,7 +45,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 2,
       "hype_score": 100,
-      "buzz_rank": 6
+      "buzz_rank": 7
     },
     {
       "coin_id": "cardano",
@@ -72,7 +72,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 2,
       "hype_score": 0,
-      "buzz_rank": 7
+      "buzz_rank": 8
     },
     {
       "coin_id": "polkadot",
@@ -88,9 +88,9 @@
       "symbol": "LINK",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 2,
+      "news_count_24h": 4,
       "hype_score": 0,
-      "buzz_rank": 8
+      "buzz_rank": 5
     },
     {
       "coin_id": "uniswap",
@@ -201,8 +201,13 @@
     },
     {
       "word": "MILLION",
-      "count": 12,
+      "count": 11,
       "category": null
+    },
+    {
+      "word": "PRICE",
+      "count": 10,
+      "category": "価格"
     },
     {
       "word": "COINBASE",
@@ -215,24 +220,14 @@
       "category": null
     },
     {
-      "word": "PRICE",
-      "count": 9,
-      "category": "価格"
-    },
-    {
-      "word": "MARKET",
-      "count": 9,
-      "category": "相場"
-    },
-    {
-      "word": "ETFS",
-      "count": 9,
-      "category": null
-    },
-    {
       "word": "SANTA",
       "count": 8,
       "category": null
+    },
+    {
+      "word": "MARKET",
+      "count": 8,
+      "category": "相場"
     },
     {
       "word": "50K",
@@ -246,6 +241,11 @@
     },
     {
       "word": "HIT",
+      "count": 7,
+      "category": null
+    },
+    {
+      "word": "ETFS",
       "count": 7,
       "category": null
     },
@@ -275,6 +275,16 @@
       "category": null
     },
     {
+      "word": "EXPLOIT",
+      "count": 5,
+      "category": "セキュリティ"
+    },
+    {
+      "word": "DOWN",
+      "count": 5,
+      "category": null
+    },
+    {
       "word": "PREDICTS",
       "count": 5,
       "category": null
@@ -300,6 +310,16 @@
       "category": null
     },
     {
+      "word": "JAN",
+      "count": 4,
+      "category": null
+    },
+    {
+      "word": "DATA",
+      "count": 4,
+      "category": null
+    },
+    {
       "word": "YEARS",
       "count": 4,
       "category": null
@@ -311,26 +331,6 @@
     },
     {
       "word": "CHINA",
-      "count": 4,
-      "category": null
-    },
-    {
-      "word": "DOWN",
-      "count": 4,
-      "category": null
-    },
-    {
-      "word": "ZCASH",
-      "count": 4,
-      "category": null
-    },
-    {
-      "word": "ZEC",
-      "count": 4,
-      "category": null
-    },
-    {
-      "word": "SHIBA",
       "count": 4,
       "category": null
     }
