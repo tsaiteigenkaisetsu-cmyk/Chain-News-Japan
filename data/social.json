@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T20:00:29.249Z",
+  "updated_at": "2026-12-28T20:13:33.959Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,8 +7,8 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 84,
-      "hype_score": 11,
+      "news_count_24h": 87,
+      "hype_score": 10,
       "buzz_rank": 1
     },
     {
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 18,
+      "news_count_24h": 17,
       "hype_score": 0,
       "buzz_rank": 2
     },
@@ -63,7 +63,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 0,
       "hype_score": 0,
-      "buzz_rank": 15
+      "buzz_rank": 14
     },
     {
       "coin_id": "shiba-inu",
@@ -81,7 +81,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 0,
       "hype_score": 300,
-      "buzz_rank": 16
+      "buzz_rank": 15
     },
     {
       "coin_id": "chainlink",
@@ -106,9 +106,9 @@
       "symbol": "LTC",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 1,
+      "news_count_24h": 0,
       "hype_score": 100,
-      "buzz_rank": 13
+      "buzz_rank": 16
     },
     {
       "coin_id": "near",
@@ -117,7 +117,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 7,
       "hype_score": 0,
-      "buzz_rank": 5
+      "buzz_rank": 4
     },
     {
       "coin_id": "matic-network",
@@ -126,16 +126,16 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 1,
       "hype_score": 0,
-      "buzz_rank": 14
+      "buzz_rank": 13
     },
     {
       "coin_id": "binancecoin",
       "symbol": "BNB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 8,
+      "news_count_24h": 7,
       "hype_score": 0,
-      "buzz_rank": 4
+      "buzz_rank": 5
     },
     {
       "coin_id": "tron",
@@ -186,7 +186,7 @@
   "trend_words": [
     {
       "word": "MILLION",
-      "count": 31,
+      "count": 32,
       "category": null
     },
     {
@@ -196,12 +196,12 @@
     },
     {
       "word": "BILLION",
-      "count": 27,
+      "count": 26,
       "category": null
     },
     {
       "word": "CHRISTMAS",
-      "count": 18,
+      "count": 19,
       "category": null
     },
     {
@@ -215,12 +215,22 @@
       "category": "相場"
     },
     {
+      "word": "COINBASE",
+      "count": 13,
+      "category": null
+    },
+    {
       "word": "HIT",
       "count": 13,
       "category": null
     },
     {
       "word": "QUANTUM",
+      "count": 12,
+      "category": null
+    },
+    {
+      "word": "STOCK",
       "count": 12,
       "category": null
     },
@@ -240,18 +250,18 @@
       "category": null
     },
     {
+      "word": "STRATEGY",
+      "count": 11,
+      "category": null
+    },
+    {
       "word": "BINANCE",
       "count": 11,
       "category": null
     },
     {
-      "word": "STOCK",
-      "count": 11,
-      "category": null
-    },
-    {
-      "word": "COINBASE",
-      "count": 11,
+      "word": "BUYS",
+      "count": 10,
       "category": null
     },
     {
@@ -261,11 +271,6 @@
     },
     {
       "word": "CUBA",
-      "count": 10,
-      "category": null
-    },
-    {
-      "word": "STRATEGY",
       "count": 10,
       "category": null
     },
@@ -285,6 +290,11 @@
       "category": null
     },
     {
+      "word": "MOVE",
+      "count": 9,
+      "category": null
+    },
+    {
       "word": "USERS",
       "count": 9,
       "category": null
@@ -300,8 +310,8 @@
       "category": null
     },
     {
-      "word": "BUYS",
-      "count": 9,
+      "word": "YOUR",
+      "count": 8,
       "category": null
     },
     {
@@ -321,16 +331,6 @@
     },
     {
       "word": "WALLETS",
-      "count": 8,
-      "category": null
-    },
-    {
-      "word": "MOVE",
-      "count": 8,
-      "category": null
-    },
-    {
-      "word": "RIPPLE",
       "count": 8,
       "category": null
     }
