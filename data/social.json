@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T09:19:32.201Z",
+  "updated_at": "2026-12-28T09:33:28.654Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,8 +7,8 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 58,
-      "hype_score": 16,
+      "news_count_24h": 60,
+      "hype_score": 15,
       "buzz_rank": 1
     },
     {
@@ -36,7 +36,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 6,
       "hype_score": 50,
-      "buzz_rank": 5
+      "buzz_rank": 4
     },
     {
       "coin_id": "dogecoin",
@@ -133,9 +133,9 @@
       "symbol": "BNB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 7,
+      "news_count_24h": 6,
       "hype_score": 0,
-      "buzz_rank": 4
+      "buzz_rank": 5
     },
     {
       "coin_id": "tron",
@@ -186,18 +186,18 @@
   "trend_words": [
     {
       "word": "BILLION",
-      "count": 21,
+      "count": 22,
       "category": null
-    },
-    {
-      "word": "RALLY",
-      "count": 19,
-      "category": "相場"
     },
     {
       "word": "MILLION",
       "count": 19,
       "category": null
+    },
+    {
+      "word": "RALLY",
+      "count": 18,
+      "category": "相場"
     },
     {
       "word": "PRICE",
@@ -210,13 +210,13 @@
       "category": null
     },
     {
-      "word": "CHINA",
+      "word": "COINBASE",
       "count": 11,
       "category": null
     },
     {
-      "word": "COINBASE",
-      "count": 10,
+      "word": "CHINA",
+      "count": 11,
       "category": null
     },
     {
@@ -267,6 +267,11 @@
     {
       "word": "BINANCE",
       "count": 8,
+      "category": null
+    },
+    {
+      "word": "GOX",
+      "count": 7,
       "category": null
     },
     {
@@ -328,11 +333,6 @@
       "word": "USERS",
       "count": 6,
       "category": null
-    },
-    {
-      "word": "EXPLOIT",
-      "count": 6,
-      "category": "セキュリティ"
     }
   ],
   "stats": {
