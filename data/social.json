@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T14:40:19.511Z",
+  "updated_at": "2026-12-28T14:50:25.612Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 68,
+      "news_count_24h": 69,
       "hype_score": 13,
       "buzz_rank": 1
     },
@@ -25,7 +25,7 @@
       "symbol": "XRP",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 16,
+      "news_count_24h": 17,
       "hype_score": 6,
       "buzz_rank": 2
     },
@@ -70,9 +70,9 @@
       "symbol": "SHIB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 4,
+      "news_count_24h": 3,
       "hype_score": 0,
-      "buzz_rank": 7
+      "buzz_rank": 11
     },
     {
       "coin_id": "polkadot",
@@ -90,7 +90,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 4,
       "hype_score": 0,
-      "buzz_rank": 8
+      "buzz_rank": 7
     },
     {
       "coin_id": "uniswap",
@@ -99,7 +99,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 4,
       "hype_score": 0,
-      "buzz_rank": 9
+      "buzz_rank": 8
     },
     {
       "coin_id": "litecoin",
@@ -117,7 +117,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 4,
       "hype_score": 0,
-      "buzz_rank": 10
+      "buzz_rank": 9
     },
     {
       "coin_id": "matic-network",
@@ -144,7 +144,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 4,
       "hype_score": 0,
-      "buzz_rank": 11
+      "buzz_rank": 10
     },
     {
       "coin_id": "tether",
@@ -196,18 +196,23 @@
     },
     {
       "word": "PRICE",
-      "count": 22,
+      "count": 24,
       "category": "価格"
     },
     {
       "word": "CHRISTMAS",
-      "count": 17,
+      "count": 18,
       "category": null
     },
     {
       "word": "RALLY",
       "count": 16,
       "category": "相場"
+    },
+    {
+      "word": "HIT",
+      "count": 13,
+      "category": null
     },
     {
       "word": "WHY",
@@ -217,11 +222,6 @@
     {
       "word": "CHINA",
       "count": 12,
-      "category": null
-    },
-    {
-      "word": "HIT",
-      "count": 11,
       "category": null
     },
     {
@@ -270,6 +270,16 @@
       "category": null
     },
     {
+      "word": "WHAT",
+      "count": 8,
+      "category": null
+    },
+    {
+      "word": "HOW",
+      "count": 8,
+      "category": null
+    },
+    {
       "word": "CHIP",
       "count": 8,
       "category": null
@@ -300,6 +310,11 @@
       "category": null
     },
     {
+      "word": "YOU",
+      "count": 7,
+      "category": null
+    },
+    {
       "word": "MOVE",
       "count": 7,
       "category": null
@@ -310,27 +325,12 @@
       "category": null
     },
     {
-      "word": "WHAT",
-      "count": 7,
-      "category": null
-    },
-    {
       "word": "LEDGER",
       "count": 7,
       "category": null
     },
     {
       "word": "RISK",
-      "count": 7,
-      "category": null
-    },
-    {
-      "word": "WALLETS",
-      "count": 7,
-      "category": null
-    },
-    {
-      "word": "SHIBA",
       "count": 7,
       "category": null
     }
