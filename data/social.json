@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T14:00:30.998Z",
+  "updated_at": "2026-12-28T14:15:12.699Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,8 +7,8 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 62,
-      "hype_score": 15,
+      "news_count_24h": 64,
+      "hype_score": 14,
       "buzz_rank": 1
     },
     {
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 11,
+      "news_count_24h": 12,
       "hype_score": 0,
       "buzz_rank": 3
     },
@@ -45,14 +45,14 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 4,
       "hype_score": 50,
-      "buzz_rank": 7
+      "buzz_rank": 6
     },
     {
       "coin_id": "cardano",
       "symbol": "ADA",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 2,
+      "news_count_24h": 1,
       "hype_score": 0,
       "buzz_rank": 12
     },
@@ -70,9 +70,9 @@
       "symbol": "SHIB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 5,
+      "news_count_24h": 4,
       "hype_score": 0,
-      "buzz_rank": 6
+      "buzz_rank": 7
     },
     {
       "coin_id": "polkadot",
@@ -185,29 +185,29 @@
   ],
   "trend_words": [
     {
+      "word": "MILLION",
+      "count": 26,
+      "category": null
+    },
+    {
       "word": "BILLION",
       "count": 26,
       "category": null
     },
     {
-      "word": "MILLION",
-      "count": 24,
-      "category": null
+      "word": "PRICE",
+      "count": 20,
+      "category": "価格"
     },
     {
-      "word": "PRICE",
-      "count": 19,
-      "category": "価格"
+      "word": "RALLY",
+      "count": 16,
+      "category": "相場"
     },
     {
       "word": "CHRISTMAS",
       "count": 16,
       "category": null
-    },
-    {
-      "word": "RALLY",
-      "count": 15,
-      "category": "相場"
     },
     {
       "word": "WHY",
@@ -265,6 +265,11 @@
       "category": null
     },
     {
+      "word": "STOCK",
+      "count": 8,
+      "category": null
+    },
+    {
       "word": "QUANTUM",
       "count": 8,
       "category": null
@@ -287,6 +292,11 @@
     {
       "word": "OPENAI",
       "count": 8,
+      "category": null
+    },
+    {
+      "word": "CAME",
+      "count": 7,
       "category": null
     },
     {
@@ -323,16 +333,6 @@
       "word": "MARKET",
       "count": 7,
       "category": "相場"
-    },
-    {
-      "word": "DOGECOIN",
-      "count": 7,
-      "category": null
-    },
-    {
-      "word": "HOW",
-      "count": 7,
-      "category": null
     }
   ],
   "stats": {
