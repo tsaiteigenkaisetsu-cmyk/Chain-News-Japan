@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T16:40:22.569Z",
+  "updated_at": "2026-12-29T16:50:27.539Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 28,
+      "news_count_24h": 31,
       "hype_score": 0,
       "buzz_rank": 2
     },
@@ -27,16 +27,16 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 8,
       "hype_score": 13,
-      "buzz_rank": 3
+      "buzz_rank": 4
     },
     {
       "coin_id": "solana",
       "symbol": "SOL",
       "reddit_posts_24h": 3,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 8,
-      "hype_score": 38,
-      "buzz_rank": 4
+      "news_count_24h": 7,
+      "hype_score": 43,
+      "buzz_rank": 6
     },
     {
       "coin_id": "dogecoin",
@@ -88,7 +88,7 @@
       "symbol": "LINK",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 6,
+      "news_count_24h": 7,
       "hype_score": 0,
       "buzz_rank": 7
     },
@@ -97,9 +97,9 @@
       "symbol": "UNI",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 4,
+      "news_count_24h": 5,
       "hype_score": 0,
-      "buzz_rank": 9
+      "buzz_rank": 8
     },
     {
       "coin_id": "litecoin",
@@ -115,9 +115,9 @@
       "symbol": "NEAR",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 6,
+      "news_count_24h": 5,
       "hype_score": 0,
-      "buzz_rank": 8
+      "buzz_rank": 9
     },
     {
       "coin_id": "matic-network",
@@ -133,9 +133,9 @@
       "symbol": "BNB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 8,
+      "news_count_24h": 9,
       "hype_score": 0,
-      "buzz_rank": 5
+      "buzz_rank": 3
     },
     {
       "coin_id": "tron",
@@ -144,7 +144,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 8,
       "hype_score": 0,
-      "buzz_rank": 6
+      "buzz_rank": 5
     },
     {
       "coin_id": "tether",
@@ -190,18 +190,18 @@
       "category": null
     },
     {
-      "word": "QUANTUM",
-      "count": 29,
+      "word": "BILLION",
+      "count": 32,
       "category": null
     },
     {
-      "word": "BILLION",
-      "count": 29,
+      "word": "QUANTUM",
+      "count": 31,
       "category": null
     },
     {
       "word": "PRICE",
-      "count": 27,
+      "count": 26,
       "category": "価格"
     },
     {
@@ -235,12 +235,32 @@
       "category": "相場"
     },
     {
-      "word": "KOREA",
+      "word": "STOCK",
       "count": 16,
       "category": null
     },
     {
       "word": "MINING",
+      "count": 16,
+      "category": null
+    },
+    {
+      "word": "KOREA",
+      "count": 16,
+      "category": null
+    },
+    {
+      "word": "USERS",
+      "count": 15,
+      "category": null
+    },
+    {
+      "word": "DATA",
+      "count": 15,
+      "category": null
+    },
+    {
+      "word": "BINANCE",
       "count": 15,
       "category": null
     },
@@ -250,22 +270,7 @@
       "category": null
     },
     {
-      "word": "DATA",
-      "count": 14,
-      "category": null
-    },
-    {
-      "word": "BINANCE",
-      "count": 14,
-      "category": null
-    },
-    {
-      "word": "STOCK",
-      "count": 14,
-      "category": null
-    },
-    {
-      "word": "USERS",
+      "word": "PLANS",
       "count": 14,
       "category": null
     },
@@ -275,7 +280,17 @@
       "category": null
     },
     {
+      "word": "END",
+      "count": 13,
+      "category": null
+    },
+    {
       "word": "WHY",
+      "count": 13,
+      "category": null
+    },
+    {
+      "word": "GEMINI",
       "count": 13,
       "category": null
     },
@@ -285,9 +300,29 @@
       "category": null
     },
     {
-      "word": "PLANS",
+      "word": "WEEK",
       "count": 12,
       "category": null
+    },
+    {
+      "word": "ZCASH",
+      "count": 12,
+      "category": null
+    },
+    {
+      "word": "ETFS",
+      "count": 12,
+      "category": null
+    },
+    {
+      "word": "POST",
+      "count": 12,
+      "category": null
+    },
+    {
+      "word": "BREACH",
+      "count": 12,
+      "category": "セキュリティ"
     },
     {
       "word": "MOVE",
@@ -297,41 +332,6 @@
     {
       "word": "LAW",
       "count": 12,
-      "category": null
-    },
-    {
-      "word": "CHINA",
-      "count": 12,
-      "category": null
-    },
-    {
-      "word": "ZCASH",
-      "count": 11,
-      "category": null
-    },
-    {
-      "word": "WEEK",
-      "count": 11,
-      "category": null
-    },
-    {
-      "word": "BREACH",
-      "count": 11,
-      "category": "セキュリティ"
-    },
-    {
-      "word": "SINCE",
-      "count": 11,
-      "category": null
-    },
-    {
-      "word": "BUYS",
-      "count": 11,
-      "category": null
-    },
-    {
-      "word": "EXCHANGES",
-      "count": 11,
       "category": null
     }
   ],
