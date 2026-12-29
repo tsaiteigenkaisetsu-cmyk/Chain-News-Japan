@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T17:40:35.658Z",
+  "updated_at": "2026-12-29T17:50:43.492Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 84,
+      "news_count_24h": 85,
       "hype_score": 11,
       "buzz_rank": 1
     },
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 31,
+      "news_count_24h": 32,
       "hype_score": 0,
       "buzz_rank": 2
     },
@@ -54,16 +54,16 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 1,
       "hype_score": 0,
-      "buzz_rank": 12
+      "buzz_rank": 13
     },
     {
       "coin_id": "avalanche-2",
       "symbol": "AVAX",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 1,
+      "news_count_24h": 2,
       "hype_score": 0,
-      "buzz_rank": 13
+      "buzz_rank": 11
     },
     {
       "coin_id": "shiba-inu",
@@ -72,7 +72,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 2,
       "hype_score": 0,
-      "buzz_rank": 11
+      "buzz_rank": 12
     },
     {
       "coin_id": "polkadot",
@@ -186,7 +186,7 @@
   "trend_words": [
     {
       "word": "MILLION",
-      "count": 44,
+      "count": 45,
       "category": null
     },
     {
@@ -285,6 +285,11 @@
       "category": null
     },
     {
+      "word": "CHINA",
+      "count": 13,
+      "category": null
+    },
+    {
       "word": "WHY",
       "count": 13,
       "category": null
@@ -300,37 +305,32 @@
       "category": null
     },
     {
+      "word": "STABLECOIN",
+      "count": 12,
+      "category": null
+    },
+    {
+      "word": "OPENAI",
+      "count": 12,
+      "category": null
+    },
+    {
+      "word": "ANTHROPIC",
+      "count": 12,
+      "category": null
+    },
+    {
+      "word": "EXCHANGE",
+      "count": 12,
+      "category": "取引所"
+    },
+    {
       "word": "WEEK",
       "count": 12,
       "category": null
     },
     {
       "word": "ETFS",
-      "count": 12,
-      "category": null
-    },
-    {
-      "word": "POST",
-      "count": 12,
-      "category": null
-    },
-    {
-      "word": "BREACH",
-      "count": 12,
-      "category": "セキュリティ"
-    },
-    {
-      "word": "MOVE",
-      "count": 12,
-      "category": null
-    },
-    {
-      "word": "LAW",
-      "count": 12,
-      "category": null
-    },
-    {
-      "word": "CHINA",
       "count": 12,
       "category": null
     }
