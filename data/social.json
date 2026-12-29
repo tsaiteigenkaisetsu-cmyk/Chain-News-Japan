@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T12:18:51.830Z",
+  "updated_at": "2026-12-29T12:35:19.274Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,8 +7,8 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 72,
-      "hype_score": 13,
+      "news_count_24h": 74,
+      "hype_score": 12,
       "buzz_rank": 1
     },
     {
@@ -25,8 +25,8 @@
       "symbol": "XRP",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 8,
-      "hype_score": 13,
+      "news_count_24h": 9,
+      "hype_score": 11,
       "buzz_rank": 3
     },
     {
@@ -45,7 +45,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 2,
       "hype_score": 100,
-      "buzz_rank": 9
+      "buzz_rank": 10
     },
     {
       "coin_id": "cardano",
@@ -54,7 +54,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 2,
       "hype_score": 0,
-      "buzz_rank": 10
+      "buzz_rank": 11
     },
     {
       "coin_id": "avalanche-2",
@@ -70,9 +70,9 @@
       "symbol": "SHIB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 2,
+      "news_count_24h": 3,
       "hype_score": 0,
-      "buzz_rank": 11
+      "buzz_rank": 9
     },
     {
       "coin_id": "polkadot",
@@ -186,21 +186,21 @@
   "trend_words": [
     {
       "word": "MILLION",
-      "count": 34,
-      "category": null
-    },
-    {
-      "word": "PRICE",
-      "count": 27,
-      "category": "価格"
-    },
-    {
-      "word": "CHRISTMAS",
-      "count": 25,
+      "count": 35,
       "category": null
     },
     {
       "word": "BILLION",
+      "count": 26,
+      "category": null
+    },
+    {
+      "word": "PRICE",
+      "count": 26,
+      "category": "価格"
+    },
+    {
+      "word": "CHRISTMAS",
       "count": 25,
       "category": null
     },
@@ -225,9 +225,9 @@
       "category": null
     },
     {
-      "word": "RALLY",
+      "word": "STOCK",
       "count": 15,
-      "category": "相場"
+      "category": null
     },
     {
       "word": "STRATEGY",
@@ -235,14 +235,9 @@
       "category": null
     },
     {
-      "word": "STOCK",
+      "word": "RALLY",
       "count": 14,
-      "category": null
-    },
-    {
-      "word": "WEEK",
-      "count": 14,
-      "category": null
+      "category": "相場"
     },
     {
       "word": "KOREA",
@@ -251,6 +246,11 @@
     },
     {
       "word": "USERS",
+      "count": 13,
+      "category": null
+    },
+    {
+      "word": "WEEK",
       "count": 13,
       "category": null
     },
@@ -267,6 +267,11 @@
     {
       "word": "CUBA",
       "count": 12,
+      "category": null
+    },
+    {
+      "word": "DATA",
+      "count": 11,
       "category": null
     },
     {
@@ -320,17 +325,12 @@
       "category": null
     },
     {
-      "word": "DATA",
-      "count": 10,
-      "category": null
-    },
-    {
       "word": "TRUMP",
       "count": 10,
       "category": null
     },
     {
-      "word": "YOUR",
+      "word": "ADDS",
       "count": 9,
       "category": null
     }
