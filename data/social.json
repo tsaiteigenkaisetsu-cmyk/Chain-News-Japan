@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T08:40:20.445Z",
+  "updated_at": "2026-12-30T08:50:37.865Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -27,16 +27,16 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 13,
       "hype_score": 8,
-      "buzz_rank": 3
+      "buzz_rank": 4
     },
     {
       "coin_id": "solana",
       "symbol": "SOL",
       "reddit_posts_24h": 3,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 12,
-      "hype_score": 25,
-      "buzz_rank": 4
+      "news_count_24h": 14,
+      "hype_score": 21,
+      "buzz_rank": 3
     },
     {
       "coin_id": "dogecoin",
@@ -133,7 +133,7 @@
       "symbol": "BNB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 8,
+      "news_count_24h": 9,
       "hype_score": 0,
       "buzz_rank": 6
     },
@@ -206,7 +206,7 @@
     },
     {
       "word": "PRICE",
-      "count": 26,
+      "count": 27,
       "category": "価格"
     },
     {
@@ -216,7 +216,7 @@
     },
     {
       "word": "MARKET",
-      "count": 22,
+      "count": 23,
       "category": "相場"
     },
     {
@@ -245,6 +245,21 @@
       "category": null
     },
     {
+      "word": "SOLANA",
+      "count": 16,
+      "category": null
+    },
+    {
+      "word": "EXCHANGE",
+      "count": 15,
+      "category": "取引所"
+    },
+    {
+      "word": "BINANCE",
+      "count": 15,
+      "category": null
+    },
+    {
       "word": "ETFS",
       "count": 15,
       "category": null
@@ -252,11 +267,6 @@
     {
       "word": "CHRISTMAS",
       "count": 15,
-      "category": null
-    },
-    {
-      "word": "SOLANA",
-      "count": 14,
       "category": null
     },
     {
@@ -268,11 +278,6 @@
       "word": "END",
       "count": 14,
       "category": null
-    },
-    {
-      "word": "EXCHANGE",
-      "count": 14,
-      "category": "取引所"
     },
     {
       "word": "HOW",
@@ -290,13 +295,13 @@
       "category": null
     },
     {
-      "word": "BINANCE",
+      "word": "MINING",
       "count": 14,
       "category": null
     },
     {
-      "word": "MINING",
-      "count": 14,
+      "word": "SINCE",
+      "count": 13,
       "category": null
     },
     {
@@ -326,11 +331,6 @@
     },
     {
       "word": "PAYMENTS",
-      "count": 13,
-      "category": null
-    },
-    {
-      "word": "HIT",
       "count": 13,
       "category": null
     }
