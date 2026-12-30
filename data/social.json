@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T11:30:19.385Z",
+  "updated_at": "2026-12-30T11:40:35.121Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 75,
+      "news_count_24h": 74,
       "hype_score": 12,
       "buzz_rank": 1
     },
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 30,
+      "news_count_24h": 31,
       "hype_score": 0,
       "buzz_rank": 2
     },
@@ -45,7 +45,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 4,
       "hype_score": 50,
-      "buzz_rank": 7
+      "buzz_rank": 8
     },
     {
       "coin_id": "cardano",
@@ -117,7 +117,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 4,
       "hype_score": 0,
-      "buzz_rank": 8
+      "buzz_rank": 9
     },
     {
       "coin_id": "matic-network",
@@ -142,9 +142,9 @@
       "symbol": "TRX",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 4,
+      "news_count_24h": 5,
       "hype_score": 0,
-      "buzz_rank": 9
+      "buzz_rank": 7
     },
     {
       "coin_id": "tether",
@@ -240,6 +240,11 @@
       "category": null
     },
     {
+      "word": "EXCHANGE",
+      "count": 17,
+      "category": "取引所"
+    },
+    {
       "word": "SOUTH",
       "count": 17,
       "category": null
@@ -268,11 +273,6 @@
       "word": "JUDGE",
       "count": 16,
       "category": null
-    },
-    {
-      "word": "EXCHANGE",
-      "count": 16,
-      "category": "取引所"
     },
     {
       "word": "PAYMENTS",
@@ -305,6 +305,11 @@
       "category": null
     },
     {
+      "word": "THAN",
+      "count": 13,
+      "category": null
+    },
+    {
       "word": "KALSHI",
       "count": 13,
       "category": null
@@ -327,11 +332,6 @@
     {
       "word": "HOW",
       "count": 13,
-      "category": null
-    },
-    {
-      "word": "THAN",
-      "count": 12,
       "category": null
     }
   ],
