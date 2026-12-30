@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T21:00:19.323Z",
+  "updated_at": "2026-12-30T21:13:14.875Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 49,
+      "news_count_24h": 50,
       "hype_score": 18,
       "buzz_rank": 1
     },
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 22,
+      "news_count_24h": 23,
       "hype_score": 0,
       "buzz_rank": 2
     },
@@ -34,8 +34,8 @@
       "symbol": "SOL",
       "reddit_posts_24h": 3,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 20,
-      "hype_score": 15,
+      "news_count_24h": 21,
+      "hype_score": 14,
       "buzz_rank": 3
     },
     {
@@ -43,8 +43,8 @@
       "symbol": "DOGE",
       "reddit_posts_24h": 2,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 7,
-      "hype_score": 29,
+      "news_count_24h": 8,
+      "hype_score": 25,
       "buzz_rank": 6
     },
     {
@@ -186,12 +186,12 @@
   "trend_words": [
     {
       "word": "MILLION",
-      "count": 47,
+      "count": 46,
       "category": null
     },
     {
       "word": "COINBASE",
-      "count": 38,
+      "count": 37,
       "category": null
     },
     {
@@ -216,13 +216,8 @@
     },
     {
       "word": "USERS",
-      "count": 21,
+      "count": 20,
       "category": null
-    },
-    {
-      "word": "MARKET",
-      "count": 19,
-      "category": "相場"
     },
     {
       "word": "ZCASH",
@@ -235,6 +230,11 @@
       "category": "セキュリティ"
     },
     {
+      "word": "MARKET",
+      "count": 18,
+      "category": "相場"
+    },
+    {
       "word": "PRICE",
       "count": 18,
       "category": "価格"
@@ -245,8 +245,8 @@
       "category": null
     },
     {
-      "word": "JUDGE",
-      "count": 18,
+      "word": "ETFS",
+      "count": 17,
       "category": null
     },
     {
@@ -270,8 +270,8 @@
       "category": null
     },
     {
-      "word": "ETFS",
-      "count": 16,
+      "word": "JUDGE",
+      "count": 17,
       "category": null
     },
     {
@@ -290,16 +290,6 @@
       "category": null
     },
     {
-      "word": "CHRISTMAS",
-      "count": 14,
-      "category": null
-    },
-    {
-      "word": "PAYMENTS",
-      "count": 14,
-      "category": null
-    },
-    {
       "word": "SIGNS",
       "count": 13,
       "category": null
@@ -310,8 +300,18 @@
       "category": null
     },
     {
-      "word": "TRADE",
+      "word": "CHRISTMAS",
       "count": 13,
+      "category": null
+    },
+    {
+      "word": "PAYMENTS",
+      "count": 13,
+      "category": null
+    },
+    {
+      "word": "MINING",
+      "count": 12,
       "category": null
     },
     {
@@ -330,9 +330,9 @@
       "category": null
     },
     {
-      "word": "EXPLOIT",
+      "word": "BLOCKS",
       "count": 12,
-      "category": "セキュリティ"
+      "category": null
     }
   ],
   "stats": {
