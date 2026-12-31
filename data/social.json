@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T15:00:33.093Z",
+  "updated_at": "2026-12-31T15:13:39.024Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 69,
+      "news_count_24h": 68,
       "hype_score": 13,
       "buzz_rank": 1
     },
@@ -27,16 +27,16 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 9,
       "hype_score": 11,
-      "buzz_rank": 3
+      "buzz_rank": 4
     },
     {
       "coin_id": "solana",
       "symbol": "SOL",
       "reddit_posts_24h": 3,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 9,
-      "hype_score": 33,
-      "buzz_rank": 4
+      "news_count_24h": 8,
+      "hype_score": 38,
+      "buzz_rank": 5
     },
     {
       "coin_id": "dogecoin",
@@ -115,9 +115,9 @@
       "symbol": "NEAR",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 9,
+      "news_count_24h": 10,
       "hype_score": 0,
-      "buzz_rank": 5
+      "buzz_rank": 3
     },
     {
       "coin_id": "matic-network",
@@ -133,7 +133,7 @@
       "symbol": "BNB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 3,
+      "news_count_24h": 4,
       "hype_score": 0,
       "buzz_rank": 10
     },
@@ -186,12 +186,12 @@
   "trend_words": [
     {
       "word": "MILLION",
-      "count": 41,
+      "count": 40,
       "category": null
     },
     {
       "word": "COINBASE",
-      "count": 33,
+      "count": 32,
       "category": null
     },
     {
@@ -201,16 +201,16 @@
     },
     {
       "word": "BILLION",
-      "count": 27,
-      "category": null
-    },
-    {
-      "word": "STOCK",
-      "count": 24,
+      "count": 26,
       "category": null
     },
     {
       "word": "SOLANA",
+      "count": 23,
+      "category": null
+    },
+    {
+      "word": "STOCK",
       "count": 23,
       "category": null
     },
@@ -255,18 +255,23 @@
       "category": null
     },
     {
-      "word": "ETFS",
-      "count": 16,
-      "category": null
-    },
-    {
       "word": "HACK",
       "count": 16,
       "category": "セキュリティ"
     },
     {
+      "word": "ETFS",
+      "count": 15,
+      "category": null
+    },
+    {
       "word": "KALSHI",
       "count": 15,
+      "category": null
+    },
+    {
+      "word": "BINANCE",
+      "count": 14,
       "category": null
     },
     {
@@ -275,12 +280,12 @@
       "category": null
     },
     {
-      "word": "POST",
+      "word": "JAN",
       "count": 13,
       "category": null
     },
     {
-      "word": "BINANCE",
+      "word": "POST",
       "count": 13,
       "category": null
     },
@@ -292,11 +297,6 @@
     {
       "word": "FALL",
       "count": 13,
-      "category": null
-    },
-    {
-      "word": "DATA",
-      "count": 12,
       "category": null
     },
     {
@@ -315,16 +315,6 @@
       "category": "セキュリティ"
     },
     {
-      "word": "JANUARY",
-      "count": 12,
-      "category": null
-    },
-    {
-      "word": "JAN",
-      "count": 12,
-      "category": null
-    },
-    {
       "word": "TRADING",
       "count": 12,
       "category": null
@@ -332,6 +322,16 @@
     {
       "word": "BLOCKS",
       "count": 12,
+      "category": null
+    },
+    {
+      "word": "DATA",
+      "count": 11,
+      "category": null
+    },
+    {
+      "word": "TAO",
+      "count": 11,
       "category": null
     }
   ],
