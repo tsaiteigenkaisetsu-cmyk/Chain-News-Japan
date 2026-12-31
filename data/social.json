@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T11:30:21.735Z",
+  "updated_at": "2026-12-31T11:40:34.270Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 70,
+      "news_count_24h": 71,
       "hype_score": 13,
       "buzz_rank": 1
     },
@@ -25,9 +25,9 @@
       "symbol": "XRP",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 10,
-      "hype_score": 10,
-      "buzz_rank": 3
+      "news_count_24h": 9,
+      "hype_score": 11,
+      "buzz_rank": 5
     },
     {
       "coin_id": "solana",
@@ -36,7 +36,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 10,
       "hype_score": 30,
-      "buzz_rank": 4
+      "buzz_rank": 3
     },
     {
       "coin_id": "dogecoin",
@@ -54,7 +54,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 2,
       "hype_score": 0,
-      "buzz_rank": 12
+      "buzz_rank": 11
     },
     {
       "coin_id": "avalanche-2",
@@ -72,7 +72,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 4,
       "hype_score": 0,
-      "buzz_rank": 8
+      "buzz_rank": 9
     },
     {
       "coin_id": "polkadot",
@@ -106,8 +106,8 @@
       "symbol": "LTC",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 3,
-      "hype_score": 33,
+      "news_count_24h": 4,
+      "hype_score": 25,
       "buzz_rank": 10
     },
     {
@@ -117,7 +117,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 10,
       "hype_score": 0,
-      "buzz_rank": 5
+      "buzz_rank": 4
     },
     {
       "coin_id": "matic-network",
@@ -133,18 +133,18 @@
       "symbol": "BNB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 4,
+      "news_count_24h": 5,
       "hype_score": 0,
-      "buzz_rank": 9
+      "buzz_rank": 8
     },
     {
       "coin_id": "tron",
       "symbol": "TRX",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 3,
+      "news_count_24h": 2,
       "hype_score": 0,
-      "buzz_rank": 11
+      "buzz_rank": 12
     },
     {
       "coin_id": "tether",
@@ -195,13 +195,13 @@
       "category": null
     },
     {
-      "word": "BILLION",
+      "word": "QUANTUM",
       "count": 32,
       "category": null
     },
     {
-      "word": "QUANTUM",
-      "count": 31,
+      "word": "BILLION",
+      "count": 32,
       "category": null
     },
     {
@@ -223,6 +223,11 @@
       "word": "SECURITY",
       "count": 19,
       "category": "セキュリティ"
+    },
+    {
+      "word": "WALLET",
+      "count": 17,
+      "category": null
     },
     {
       "word": "BITTENSOR",
@@ -255,19 +260,9 @@
       "category": null
     },
     {
-      "word": "WALLET",
-      "count": 16,
-      "category": null
-    },
-    {
       "word": "USERS",
       "count": 16,
       "category": null
-    },
-    {
-      "word": "MARKET",
-      "count": 15,
-      "category": "相場"
     },
     {
       "word": "PLANS",
@@ -280,6 +275,11 @@
       "category": null
     },
     {
+      "word": "BINANCE",
+      "count": 14,
+      "category": null
+    },
+    {
       "word": "FALL",
       "count": 14,
       "category": null
@@ -288,6 +288,11 @@
       "word": "MINUTES",
       "count": 14,
       "category": null
+    },
+    {
+      "word": "MARKET",
+      "count": 14,
+      "category": "相場"
     },
     {
       "word": "TRADING",
@@ -310,7 +315,7 @@
       "category": null
     },
     {
-      "word": "BINANCE",
+      "word": "PERPETUALS",
       "count": 13,
       "category": null
     },
@@ -328,11 +333,6 @@
       "word": "JANUARY",
       "count": 12,
       "category": null
-    },
-    {
-      "word": "RALLY",
-      "count": 12,
-      "category": "相場"
     }
   ],
   "stats": {
