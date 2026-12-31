@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T21:00:38.642Z",
+  "updated_at": "2026-12-31T21:12:20.206Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 72,
+      "news_count_24h": 70,
       "hype_score": 13,
       "buzz_rank": 1
     },
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 20,
+      "news_count_24h": 19,
       "hype_score": 0,
       "buzz_rank": 2
     },
@@ -25,8 +25,8 @@
       "symbol": "XRP",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 10,
-      "hype_score": 10,
+      "news_count_24h": 9,
+      "hype_score": 11,
       "buzz_rank": 3
     },
     {
@@ -34,17 +34,17 @@
       "symbol": "SOL",
       "reddit_posts_24h": 3,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 4,
-      "hype_score": 75,
-      "buzz_rank": 8
+      "news_count_24h": 3,
+      "hype_score": 100,
+      "buzz_rank": 9
     },
     {
       "coin_id": "dogecoin",
       "symbol": "DOGE",
       "reddit_posts_24h": 2,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 3,
-      "hype_score": 67,
+      "news_count_24h": 2,
+      "hype_score": 100,
       "buzz_rank": 10
     },
     {
@@ -72,7 +72,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 4,
       "hype_score": 0,
-      "buzz_rank": 9
+      "buzz_rank": 8
     },
     {
       "coin_id": "polkadot",
@@ -235,19 +235,24 @@
       "category": null
     },
     {
+      "word": "STOCK",
+      "count": 15,
+      "category": null
+    },
+    {
       "word": "SECURITY",
       "count": 15,
       "category": "セキュリティ"
     },
     {
+      "word": "WHY",
+      "count": 14,
+      "category": null
+    },
+    {
       "word": "RALLY",
       "count": 14,
       "category": "相場"
-    },
-    {
-      "word": "STOCK",
-      "count": 14,
-      "category": null
     },
     {
       "word": "USERS",
@@ -262,11 +267,6 @@
     {
       "word": "ETFS",
       "count": 14,
-      "category": null
-    },
-    {
-      "word": "WHY",
-      "count": 13,
       "category": null
     },
     {
@@ -288,6 +288,11 @@
       "word": "EXPLOIT",
       "count": 12,
       "category": "セキュリティ"
+    },
+    {
+      "word": "TEST",
+      "count": 11,
+      "category": null
     },
     {
       "word": "BINANCE",
@@ -326,11 +331,6 @@
     },
     {
       "word": "UPGRADE",
-      "count": 10,
-      "category": null
-    },
-    {
-      "word": "TRADING",
       "count": 10,
       "category": null
     }
