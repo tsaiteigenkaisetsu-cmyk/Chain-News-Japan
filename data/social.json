@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T19:12:20.687Z",
+  "updated_at": "2026-12-31T19:20:38.167Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 71,
+      "news_count_24h": 72,
       "hype_score": 13,
       "buzz_rank": 1
     },
@@ -25,8 +25,8 @@
       "symbol": "XRP",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 9,
-      "hype_score": 11,
+      "news_count_24h": 10,
+      "hype_score": 10,
       "buzz_rank": 4
     },
     {
@@ -185,23 +185,28 @@
   ],
   "trend_words": [
     {
-      "word": "MILLION",
-      "count": 32,
+      "word": "COINBASE",
+      "count": 30,
       "category": null
     },
     {
-      "word": "COINBASE",
-      "count": 29,
+      "word": "MILLION",
+      "count": 30,
       "category": null
     },
     {
       "word": "QUANTUM",
-      "count": 26,
+      "count": 27,
       "category": null
     },
     {
       "word": "BILLION",
       "count": 20,
+      "category": null
+    },
+    {
+      "word": "STOCK",
+      "count": 19,
       "category": null
     },
     {
@@ -215,9 +220,9 @@
       "category": null
     },
     {
-      "word": "STOCK",
-      "count": 18,
-      "category": null
+      "word": "PRICE",
+      "count": 17,
+      "category": "価格"
     },
     {
       "word": "WALLET",
@@ -225,19 +230,14 @@
       "category": null
     },
     {
-      "word": "SECURITY",
-      "count": 17,
-      "category": "セキュリティ"
-    },
-    {
       "word": "ZCASH",
       "count": 17,
       "category": null
     },
     {
-      "word": "PRICE",
+      "word": "SECURITY",
       "count": 16,
-      "category": "価格"
+      "category": "セキュリティ"
     },
     {
       "word": "STABLECOIN",
@@ -275,6 +275,11 @@
       "category": null
     },
     {
+      "word": "DATA",
+      "count": 12,
+      "category": null
+    },
+    {
       "word": "FED",
       "count": 12,
       "category": null
@@ -300,16 +305,6 @@
       "category": "セキュリティ"
     },
     {
-      "word": "DATA",
-      "count": 11,
-      "category": null
-    },
-    {
-      "word": "WHAT",
-      "count": 11,
-      "category": null
-    },
-    {
       "word": "TRADING",
       "count": 11,
       "category": null
@@ -317,6 +312,11 @@
     {
       "word": "TAO",
       "count": 11,
+      "category": null
+    },
+    {
+      "word": "WHAT",
+      "count": 10,
       "category": null
     },
     {
