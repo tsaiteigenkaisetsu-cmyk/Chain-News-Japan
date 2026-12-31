@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:00:22.972Z",
+  "updated_at": "2026-12-31T12:19:09.270Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 70,
+      "news_count_24h": 72,
       "hype_score": 13,
       "buzz_rank": 1
     },
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 21,
+      "news_count_24h": 20,
       "hype_score": 0,
       "buzz_rank": 2
     },
@@ -72,7 +72,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 4,
       "hype_score": 0,
-      "buzz_rank": 9
+      "buzz_rank": 8
     },
     {
       "coin_id": "polkadot",
@@ -108,7 +108,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 4,
       "hype_score": 25,
-      "buzz_rank": 10
+      "buzz_rank": 9
     },
     {
       "coin_id": "near",
@@ -133,9 +133,9 @@
       "symbol": "BNB",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 5,
+      "news_count_24h": 3,
       "hype_score": 0,
-      "buzz_rank": 8
+      "buzz_rank": 10
     },
     {
       "coin_id": "tron",
@@ -186,12 +186,12 @@
   "trend_words": [
     {
       "word": "MILLION",
-      "count": 48,
+      "count": 47,
       "category": null
     },
     {
       "word": "COINBASE",
-      "count": 35,
+      "count": 34,
       "category": null
     },
     {
@@ -201,12 +201,12 @@
     },
     {
       "word": "BILLION",
-      "count": 32,
+      "count": 30,
       "category": null
     },
     {
       "word": "STOCK",
-      "count": 26,
+      "count": 25,
       "category": null
     },
     {
@@ -250,11 +250,6 @@
       "category": null
     },
     {
-      "word": "HACK",
-      "count": 17,
-      "category": "セキュリティ"
-    },
-    {
       "word": "PRICE",
       "count": 17,
       "category": "価格"
@@ -263,6 +258,11 @@
       "word": "JUDGE",
       "count": 17,
       "category": null
+    },
+    {
+      "word": "HACK",
+      "count": 16,
+      "category": "セキュリティ"
     },
     {
       "word": "PLANS",
@@ -276,11 +276,6 @@
     },
     {
       "word": "BINANCE",
-      "count": 14,
-      "category": null
-    },
-    {
-      "word": "FALL",
       "count": 14,
       "category": null
     },
@@ -300,22 +295,27 @@
       "category": null
     },
     {
-      "word": "POST",
-      "count": 14,
-      "category": null
-    },
-    {
       "word": "DATA",
       "count": 14,
       "category": null
     },
     {
-      "word": "KOREA",
-      "count": 14,
+      "word": "JANUARY",
+      "count": 13,
       "category": null
     },
     {
       "word": "PERPETUALS",
+      "count": 13,
+      "category": null
+    },
+    {
+      "word": "FALL",
+      "count": 13,
+      "category": null
+    },
+    {
+      "word": "POST",
       "count": 13,
       "category": null
     },
@@ -325,12 +325,12 @@
       "category": null
     },
     {
-      "word": "JAN",
-      "count": 12,
+      "word": "KOREA",
+      "count": 13,
       "category": null
     },
     {
-      "word": "JANUARY",
+      "word": "JAN",
       "count": 12,
       "category": null
     }
