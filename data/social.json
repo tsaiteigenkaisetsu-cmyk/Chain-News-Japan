@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T16:30:06.669Z",
+  "updated_at": "2026-12-31T16:40:25.918Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -34,9 +34,9 @@
       "symbol": "SOL",
       "reddit_posts_24h": 3,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 7,
-      "hype_score": 43,
-      "buzz_rank": 5
+      "news_count_24h": 6,
+      "hype_score": 50,
+      "buzz_rank": 6
     },
     {
       "coin_id": "dogecoin",
@@ -90,7 +90,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 7,
       "hype_score": 0,
-      "buzz_rank": 6
+      "buzz_rank": 5
     },
     {
       "coin_id": "uniswap",
@@ -195,18 +195,18 @@
       "category": null
     },
     {
+      "word": "STOCK",
+      "count": 24,
+      "category": null
+    },
+    {
       "word": "QUANTUM",
       "count": 24,
       "category": null
     },
     {
-      "word": "STOCK",
-      "count": 23,
-      "category": null
-    },
-    {
       "word": "BILLION",
-      "count": 23,
+      "count": 22,
       "category": null
     },
     {
@@ -240,14 +240,14 @@
       "category": null
     },
     {
-      "word": "JUDGE",
-      "count": 17,
-      "category": null
-    },
-    {
       "word": "PRICE",
       "count": 16,
       "category": "価格"
+    },
+    {
+      "word": "JUDGE",
+      "count": 16,
+      "category": null
     },
     {
       "word": "USERS",
@@ -260,17 +260,17 @@
       "category": "セキュリティ"
     },
     {
-      "word": "KALSHI",
-      "count": 15,
-      "category": null
-    },
-    {
       "word": "PERPETUALS",
       "count": 14,
       "category": null
     },
     {
       "word": "ETFS",
+      "count": 14,
+      "category": null
+    },
+    {
+      "word": "KALSHI",
       "count": 14,
       "category": null
     },
@@ -298,6 +298,11 @@
       "word": "BLOCKS",
       "count": 12,
       "category": null
+    },
+    {
+      "word": "RALLY",
+      "count": 11,
+      "category": "相場"
     },
     {
       "word": "FED",
@@ -328,11 +333,6 @@
       "word": "AAVE",
       "count": 11,
       "category": null
-    },
-    {
-      "word": "MARKET",
-      "count": 10,
-      "category": "相場"
     }
   ],
   "stats": {
