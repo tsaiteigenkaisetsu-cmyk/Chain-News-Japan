@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T08:00:07.595Z",
+  "updated_at": "2026-12-31T08:18:19.041Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 22,
+      "news_count_24h": 23,
       "hype_score": 0,
       "buzz_rank": 2
     },
@@ -25,9 +25,9 @@
       "symbol": "XRP",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 11,
-      "hype_score": 9,
-      "buzz_rank": 4
+      "news_count_24h": 10,
+      "hype_score": 10,
+      "buzz_rank": 5
     },
     {
       "coin_id": "solana",
@@ -54,7 +54,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 2,
       "hype_score": 0,
-      "buzz_rank": 10
+      "buzz_rank": 11
     },
     {
       "coin_id": "avalanche-2",
@@ -88,7 +88,7 @@
       "symbol": "LINK",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 4,
+      "news_count_24h": 5,
       "hype_score": 0,
       "buzz_rank": 8
     },
@@ -106,9 +106,9 @@
       "symbol": "LTC",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 2,
-      "hype_score": 50,
-      "buzz_rank": 11
+      "news_count_24h": 3,
+      "hype_score": 33,
+      "buzz_rank": 10
     },
     {
       "coin_id": "near",
@@ -117,7 +117,7 @@
       "reddit_engagement_24h": 0,
       "news_count_24h": 11,
       "hype_score": 0,
-      "buzz_rank": 5
+      "buzz_rank": 4
     },
     {
       "coin_id": "matic-network",
@@ -186,7 +186,7 @@
   "trend_words": [
     {
       "word": "MILLION",
-      "count": 45,
+      "count": 46,
       "category": null
     },
     {
@@ -235,6 +235,16 @@
       "category": "価格"
     },
     {
+      "word": "HACK",
+      "count": 17,
+      "category": "セキュリティ"
+    },
+    {
+      "word": "WALLET",
+      "count": 17,
+      "category": null
+    },
+    {
       "word": "USERS",
       "count": 17,
       "category": null
@@ -250,14 +260,9 @@
       "category": null
     },
     {
-      "word": "WALLET",
+      "word": "BITTENSOR",
       "count": 16,
       "category": null
-    },
-    {
-      "word": "HACK",
-      "count": 16,
-      "category": "セキュリティ"
     },
     {
       "word": "ETFS",
@@ -270,17 +275,12 @@
       "category": null
     },
     {
+      "word": "SIGNS",
+      "count": 15,
+      "category": null
+    },
+    {
       "word": "POST",
-      "count": 15,
-      "category": null
-    },
-    {
-      "word": "KOREA",
-      "count": 15,
-      "category": null
-    },
-    {
-      "word": "BITTENSOR",
       "count": 15,
       "category": null
     },
@@ -290,13 +290,13 @@
       "category": null
     },
     {
-      "word": "SOUTH",
+      "word": "KOREA",
       "count": 14,
       "category": null
     },
     {
-      "word": "SIGNS",
-      "count": 14,
+      "word": "SOUTH",
+      "count": 13,
       "category": null
     },
     {
@@ -320,17 +320,17 @@
       "category": null
     },
     {
-      "word": "AAVE",
+      "word": "THAN",
       "count": 12,
       "category": null
+    },
+    {
+      "word": "RALLY",
+      "count": 12,
+      "category": "相場"
     },
     {
       "word": "TRADING",
-      "count": 12,
-      "category": null
-    },
-    {
-      "word": "GOOGLE",
       "count": 12,
       "category": null
     }
