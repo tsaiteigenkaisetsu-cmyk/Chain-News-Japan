@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T16:30:25.188Z",
+  "updated_at": "2027-01-01T16:40:23.566Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,8 +7,8 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 48,
-      "hype_score": 19,
+      "news_count_24h": 50,
+      "hype_score": 18,
       "buzz_rank": 1
     },
     {
@@ -200,13 +200,18 @@
       "category": "価格"
     },
     {
+      "word": "STOCK",
+      "count": 14,
+      "category": null
+    },
+    {
       "word": "DATA",
       "count": 13,
       "category": null
     },
     {
-      "word": "STOCK",
-      "count": 13,
+      "word": "WHY",
+      "count": 12,
       "category": null
     },
     {
@@ -225,6 +230,11 @@
       "category": null
     },
     {
+      "word": "MARKET",
+      "count": 11,
+      "category": "相場"
+    },
+    {
       "word": "USERS",
       "count": 11,
       "category": null
@@ -240,18 +250,13 @@
       "category": null
     },
     {
-      "word": "COINBASE",
-      "count": 11,
-      "category": null
-    },
-    {
-      "word": "WHY",
-      "count": 11,
-      "category": null
-    },
-    {
       "word": "FALL",
       "count": 11,
+      "category": null
+    },
+    {
+      "word": "MILLION",
+      "count": 10,
       "category": null
     },
     {
@@ -275,9 +280,9 @@
       "category": null
     },
     {
-      "word": "MARKET",
+      "word": "COINBASE",
       "count": 10,
-      "category": "相場"
+      "category": null
     },
     {
       "word": "SECURITY",
@@ -285,9 +290,14 @@
       "category": "セキュリティ"
     },
     {
-      "word": "MILLION",
-      "count": 10,
+      "word": "ANNUAL",
+      "count": 9,
       "category": null
+    },
+    {
+      "word": "RALLY",
+      "count": 9,
+      "category": "相場"
     },
     {
       "word": "TRUMP",
@@ -322,16 +332,6 @@
     {
       "word": "MINUTES",
       "count": 9,
-      "category": null
-    },
-    {
-      "word": "BITTENSOR",
-      "count": 9,
-      "category": null
-    },
-    {
-      "word": "HOW",
-      "count": 8,
       "category": null
     }
   ],
