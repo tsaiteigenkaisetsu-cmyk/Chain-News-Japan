@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T00:00:02.298Z",
+  "updated_at": "2027-01-02T00:30:15.057Z",
   "reddit_enabled": true,
   "coins": [
     {
@@ -7,8 +7,8 @@
       "symbol": "BTC",
       "reddit_posts_24h": 9,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 42,
-      "hype_score": 21,
+      "news_count_24h": 41,
+      "hype_score": 22,
       "buzz_rank": 1
     },
     {
@@ -16,7 +16,7 @@
       "symbol": "ETH",
       "reddit_posts_24h": 0,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 12,
+      "news_count_24h": 11,
       "hype_score": 0,
       "buzz_rank": 2
     },
@@ -25,8 +25,8 @@
       "symbol": "XRP",
       "reddit_posts_24h": 1,
       "reddit_engagement_24h": 0,
-      "news_count_24h": 8,
-      "hype_score": 13,
+      "news_count_24h": 7,
+      "hype_score": 14,
       "buzz_rank": 3
     },
     {
@@ -215,9 +215,14 @@
       "category": null
     },
     {
-      "word": "PRICE",
-      "count": 12,
-      "category": "価格"
+      "word": "WHAT",
+      "count": 11,
+      "category": null
+    },
+    {
+      "word": "MARKET",
+      "count": 11,
+      "category": "相場"
     },
     {
       "word": "DATA",
@@ -225,22 +230,17 @@
       "category": null
     },
     {
+      "word": "PRICE",
+      "count": 11,
+      "category": "価格"
+    },
+    {
       "word": "ETFS",
       "count": 10,
       "category": null
     },
     {
-      "word": "MARKET",
-      "count": 10,
-      "category": "相場"
-    },
-    {
       "word": "USERS",
-      "count": 10,
-      "category": null
-    },
-    {
-      "word": "WHAT",
       "count": 10,
       "category": null
     },
@@ -250,7 +250,7 @@
       "category": null
     },
     {
-      "word": "ZCASH",
+      "word": "HERE",
       "count": 9,
       "category": null
     },
@@ -285,17 +285,17 @@
       "category": null
     },
     {
+      "word": "ZCASH",
+      "count": 8,
+      "category": null
+    },
+    {
       "word": "HOW",
       "count": 8,
       "category": null
     },
     {
       "word": "PRIVACY",
-      "count": 8,
-      "category": null
-    },
-    {
-      "word": "HERE",
       "count": 8,
       "category": null
     },
